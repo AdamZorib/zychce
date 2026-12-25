@@ -636,7 +636,7 @@ Stąd w 1326 roku szło się drogą do Żychc. [1](https://polona.pl/preview/a
 
 Po 1920 roku leżała już w Niemczech. Stąd szli żołnierze 1 września 1939 roku. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-18-2025.pdf)
 
-**Kroniki okolicy** [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Żychce na mapie z 1940 roku
 
