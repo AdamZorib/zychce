@@ -98,19 +98,19 @@ W lutym 1862 roku ten pruski oficer popłynął do Ameryki, na wojnę Północ
 
 ![Heros von Borcke](assets/borcke.webp)
 
-Właściciel Żychc od 1867 roku. Odbitka z 1914 roku, Biblioteka Kongresu, domena publiczna, Wikimedia Commons. [84](https://commons.wikimedia.org/wiki/File:Heros-Borcke-2.jpg)
+Właściciel Żychc od 1867 roku. Odbitka z 1914 roku, Biblioteka Kongresu, domena publiczna, Wikimedia Commons. [85](https://commons.wikimedia.org/wiki/File:Heros-Borcke-2.jpg)
 
 Jesienią 1867 roku gazety podały wiadomość o ślubie: rotmistrz von Borcke z Żychc i Magdalena Honig z Gralewa. [22](https://www.digitale-sammlungen.de/de/view/bsb10526059?page=632) [21](https://www.digitale-sammlungen.de/de/view/bsb10932793?page=1045) W 1874 roku był już tutejszym wójtem i urzędnikiem stanu cywilnego. Zapisywał więc urodzenia, śluby i zgony. W zastępstwie robił to rachmistrz Klaucke. [23](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) W 1877 roku zapisał się do towarzystwa historycznego w Kwidzynie. [24](https://www.digitale-sammlungen.de/de/view/bsb11355752?page=184) Rok później wybrano go do dziewięcioosobowego zarządu nowej prowincji, Prus Zachodnich. [25](https://www.digitale-sammlungen.de/de/view/bsb11364465?page=53)
 
-Wspomnienia z Ameryki napisał po angielsku. W 1877 roku, gdy był panem na Żychcach, wyszły w Berlinie po niemiecku. Tytuł znaczy „Dwa lata w siodle i naprzeciw wroga”. [80](https://archive.org/details/zweijahreimsatt00borcgoog)
+Wspomnienia z Ameryki napisał po angielsku. W 1877 roku, gdy był panem na Żychcach, wyszły w Berlinie po niemiecku. Tytuł znaczy „Dwa lata w siodle i naprzeciw wroga”. [81](https://archive.org/details/zweijahreimsatt00borcgoog)
 
 ### Raki dla księcia
 
-We wrześniu 1875 roku koło Chojnic ćwiczyła kawaleria. Na manewry przyjechał książę Fryderyk Karol, pruski feldmarszałek. Lubił raki. Borcke zamówił je więc u kaszubskiego rybaka ze Swornychgaci. Rybak łowił w rzece Chocinie i trzymał raki w zamkniętej skrzyni, zanurzonej w wodzie. W dniu przyjazdu księcia przyszedł ze złą wiadomością. W nocy ktoś ukradł całą skrzynię. [79](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+We wrześniu 1875 roku koło Chojnic ćwiczyła kawaleria. Na manewry przyjechał książę Fryderyk Karol, pruski feldmarszałek. Lubił raki. Borcke zamówił je więc u kaszubskiego rybaka ze Swornychgaci. Rybak łowił w rzece Chocinie i trzymał raki w zamkniętej skrzyni, zanurzonej w wodzie. W dniu przyjazdu księcia przyszedł ze złą wiadomością. W nocy ktoś ukradł całą skrzynię. [80](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
-Zagadka wyjaśniła się tego samego dnia. Mieszkaniec tej samej wsi sprzedał duże raki gospodarzowi, u którego książę mieszkał w Chojnicach. Tak trafiły na stół księcia. Kiedy poznał całą historię, roześmiał się: „świeże raki, dobre raki!”. [79](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+Zagadka wyjaśniła się tego samego dnia. Mieszkaniec tej samej wsi sprzedał duże raki gospodarzowi, u którego książę mieszkał w Chojnicach. Tak trafiły na stół księcia. Kiedy poznał całą historię, roześmiał się: „świeże raki, dobre raki!”. [80](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
-7 września książę przyjechał do Żychc. Dom był niewielki i miał niskie sufity. W gabinecie wisiał portret księcia, a pod nim portret amerykańskiego generała Stuarta. Książę uznał, że powinno być odwrotnie. O kawie powiedział: „Taką kawę pije się tylko na Wschodzie i w Sichts”. Został do dziesiątej wieczorem. [79](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+7 września książę przyjechał do Żychc. Dom był niewielki i miał niskie sufity. W gabinecie wisiał portret księcia, a pod nim portret amerykańskiego generała Stuarta. Książę uznał, że powinno być odwrotnie. O kawie powiedział: „Taką kawę pije się tylko na Wschodzie i w Sichts”. Został do dziesiątej wieczorem. [80](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
 ### Głosowali nie tam, gdzie trzeba
 
@@ -158,7 +158,7 @@ W lutym 1893 roku gospodarz Hasse z Jonek chciał zaorać kawałek drogi z N
 
 ### Kamienie w Konarzynach
 
-W czerwcu 1900 roku grupa młodych mężczyzn napadła w Konarzynach na [sklep żydowskiego kupca](https://adamzorib.github.io/konarzyny/#sklep). Było to trzy miesiące po niewyjaśnionym zabójstwie gimnazjalisty w Chojnicach. Winą niesłusznie obarczano Żydów. W październiku sąd skazał za niszczenie mienia między innymi robotnika z Żychc i robotnika z tutejszej cegielni. Pierwszy dostał trzy i pół miesiąca więzienia, drugi cztery. Gazeta napisała, że także w Konarzynach wołano „hep, hep!” i rzucano kamieniami. Tak wołano wtedy na Żydów. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
+W czerwcu 1900 roku grupa młodych mężczyzn napadła w Konarzynach na [sklep żydowskiego kupca](https://adamzorib.github.io/konarzyny/#sklep). Było to trzy miesiące po niewyjaśnionym zabójstwie gimnazjalisty w Chojnicach. Winą niesłusznie obarczano Żydów. W październiku sąd skazał za niszczenie mienia między innymi robotnika z Żychc i robotnika z tutejszej cegielni. Pierwszy dostał trzy i pół miesiąca więzienia, drugi cztery. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) W styczniu 1901 roku ten drugi dostał jeszcze tydzień, bo dwa razy uderzył laską syna kupca. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) Gazeta napisała, że także w Konarzynach wołano „hep, hep!” i rzucano kamieniami. Tak wołano wtedy na Żydów. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
 
 ### Dwa języki
 
@@ -174,7 +174,7 @@ W indeksie niemieckich list strat z lat 1914–1918 znaleźliśmy dziewięciu 
 
 ## 1918–1939 · Baron, który został wójtem
 
-Granica z Niemcami stanęła tuż za jeziorem. [82](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Majątek kupił polski baron z bawarskim nazwiskiem. Sprzedawał ziemniaki do Francji. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
+Granica z Niemcami stanęła tuż za jeziorem. [83](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Majątek kupił polski baron z bawarskim nazwiskiem. Sprzedawał ziemniaki do Francji. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
 
 ### Major Petersdorff
 
@@ -182,7 +182,7 @@ Adolf von Petersdorff, właściciel Żychc, służył w wojnę w sztabie w Gd
 
 ### Za jeziorem Niemcy
 
-W marcu 1920 roku międzynarodowa komisja przyznała Żychce Polsce, po protestach okolicznych Kaszubów. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Granica poszła tuż za zachodnim brzegiem jeziora. Majątek Neuhof, po polsku Nowy Dwór, został w Niemczech, tak jak pobliska [Nowa Wieś](https://adamzorib.github.io/nowa-wies/). [82](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
+W marcu 1920 roku międzynarodowa komisja przyznała Żychce Polsce, po protestach okolicznych Kaszubów. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Granica poszła tuż za zachodnim brzegiem jeziora. Majątek Neuhof, po polsku Nowy Dwór, został w Niemczech, tak jak pobliska [Nowa Wieś](https://adamzorib.github.io/nowa-wies/). [83](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
 
 W 1921 roku cały obszar dworski z osadami miał 561 mieszkańców. Siedmiu podało się za Niemców. [45](https://archive.org/details/skorowidzmiejsco11pola)
 
@@ -362,11 +362,11 @@ W 2024 roku ściany dwóch przystanków wyklejono zdjęciami. Jest na nich daw
 
 ### „Szkoda o tym mówić”
 
-W 2016 roku Gabriela Niemojowska, najmłodsza córka barona, wspominała Żychce w swoim mieszkaniu w Sopocie. Ojciec zabrał ją raz na jezioro i złapał wielkiego suma. Kilka lat wcześniej pojechała zobaczyć dom. „Ruina i błoto w koło, nawet tego wielkiego komina już nie było”. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Zmarła w 2022 roku. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
+W 2016 roku Gabriela Niemojowska, najmłodsza córka barona, wspominała Żychce w swoim mieszkaniu w Sopocie. Ojciec zabrał ją raz na jezioro i złapał wielkiego suma. Kilka lat wcześniej pojechała zobaczyć dom. „Ruina i błoto w koło, nawet tego wielkiego komina już nie było”. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Zmarła w 2022 roku. [82](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
 
 ### Czego nie wiemy
 
-Nie wiemy, kiedy zbudowano dwór ani co z niego dziś zostało. Gazeta z 1937 roku pisała, że dwór ma ponad trzysta lat, ale nie podała dowodu. [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792) Nie wiemy, gdzie stała szkoła i kiedy ją zamknięto. Jej kronika się zachowała, ale jeszcze jej nie czytaliśmy. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Nie znamy nazwisk wszystkich osadników z 1936 roku. Nie znaleźliśmy też umowy, na mocy której Heros von Borcke kupił majątek. W 1893 roku wydał książkę, w której opisał wizytę księcia. Znamy ją tylko z artykułu. [79](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+Nie wiemy, kiedy zbudowano dwór ani co z niego dziś zostało. Gazeta z 1937 roku pisała, że dwór ma ponad trzysta lat, ale nie podała dowodu. [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792) Nie wiemy, gdzie stała szkoła i kiedy ją zamknięto. Jej kronika się zachowała, ale jeszcze jej nie czytaliśmy. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Nie znamy nazwisk wszystkich osadników z 1936 roku. Nie znaleźliśmy też umowy, na mocy której Heros von Borcke kupił majątek. W 1893 roku wydał książkę, w której opisał wizytę księcia. Znamy ją tylko z artykułu. [80](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
 ## Kalendarium
 
@@ -402,7 +402,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1867** — Heros von Borcke kupuje Żychce. [20](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
-**7 IX 1875** — Książę Fryderyk Karol w gościnie u Borckego. [79](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+**7 IX 1875** — Książę Fryderyk Karol w gościnie u Borckego. [80](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
 **20 X 1876** — Dzięgiel głosuje w Żychcach. [28](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=984)
 
@@ -582,11 +582,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Gdzie szukać śladów rodziny?
 
-Szukaj zestawu *Sichts, Kreis Schlochau*. W starszych papierach są też formy *Zychce*, *Sichtz* i *Szickczie*. Po kaszubsku wieś to *Żëchce*. [83](https://www.openstreetmap.org/#map=15/53.8451/17.3587)
+Szukaj zestawu *Sichts, Kreis Schlochau*. W starszych papierach są też formy *Zychce*, *Sichtz* i *Szickczie*. Po kaszubsku wieś to *Żëchce*. [84](https://www.openstreetmap.org/#map=15/53.8451/17.3587)
 
 W Żychcach był urząd stanu cywilnego. W 1874 roku prowadził go Heros von Borcke. [23](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) Katolicy należeli do parafii w [Konarzynach](https://adamzorib.github.io/konarzyny/), ewangelicy do [Sąpolna](https://adamzorib.github.io/sapolno/). [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) Do dóbr liczono też osady, między innymi Rowistę, Popielewo, Kępinę i Jonki. [45](https://archive.org/details/skorowidzmiejsco11pola) Gdzie dziś leżą księgi, najlepiej zapytać w archiwum i w parafii.
 
-Wspólne dla wszystkich miejscowości pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [85](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich miejscowości pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [86](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -644,7 +644,7 @@ Idziemy znad jeziora, przez dwór, na skrzyżowanie. Część miejsc może być 
 
 ### Dawna granica ()
 
-Linia z kresek i kropek na lewym skraju mapy. Od 1920 roku za nią były Niemcy. [82](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
+Linia z kresek i kropek na lewym skraju mapy. Od 1920 roku za nią były Niemcy. [83](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
 
 ### Jezioro (Sichtser See)
 
@@ -652,17 +652,17 @@ W 1937 roku łowiono tu węgorza, leszcza, sandacza i sieję. [52](https://ar
 
 ### Dwór i podwórze ()
 
-Długie budynki wokół podwórza, obok park. [82](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) W październiku 1939 roku matka z córkami podjechała tu od kuchni. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf)
+Długie budynki wokół podwórza, obok park. [83](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) W październiku 1939 roku matka z córkami podjechała tu od kuchni. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf)
 
 ### Skrzyżowanie ()
 
-Tu schodzą się drogi z Konarzyn, z lasu i z Osad. [82](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
+Tu schodzą się drogi z Konarzyn, z lasu i z Osad. [83](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
 
 ## Sichts im Kreis Schlochau
 
 Żychce, deutsch Sichts, wird 1326 als Dorf „Zychcza“ an der Grenze der Güter Sampohl und Konarzyn erwähnt. [1](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) 1570 zahlten zehn adlige Besitzer Steuern, acht von ihnen nannten sich nach dem Dorf. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573) 1644 übergab der Schlochauer Hauptmann Jakob Weiher dem Michael Schüdig einen abgebrannten Krug „in dem dorffe Sigze“. [8](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-1867 kaufte Heros von Borcke das Gut. Er hatte im Amerikanischen Bürgerkrieg auf der Seite der Südstaaten gekämpft. [20](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Um 1880 folgte die Familie von Petersdorff. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) 1920 kam Sichts zu Polen, die Grenze verlief am Westufer des Sees. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) [82](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) 1922 erwarb Baron Tadeusz Lerchenfeld das Gut. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) Seine Frau Maria beschrieb in ihrem Tagebuch den Herbst 1939 und die Vertreibung am 12. Januar 1940. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-15-2024.pdf)
+1867 kaufte Heros von Borcke das Gut. Er hatte im Amerikanischen Bürgerkrieg auf der Seite der Südstaaten gekämpft. [20](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Um 1880 folgte die Familie von Petersdorff. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) 1920 kam Sichts zu Polen, die Grenze verlief am Westufer des Sees. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) [83](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) 1922 erwarb Baron Tadeusz Lerchenfeld das Gut. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) Seine Frau Maria beschrieb in ihrem Tagebuch den Herbst 1939 und die Vertreibung am 12. Januar 1940. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-15-2024.pdf)
 
 Einwohner des Gutsbezirks: 545 im Jahr 1871, 588 im Jahr 1905 und 619 im Jahr 1910. [40](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) 1905 sprachen 331 Polnisch und 256 Deutsch. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
 
@@ -906,25 +906,28 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 78. [Gmina Konarzyny: oświetlenie Żychc i ścieżki rowerowej do Żychckich Osad, 19 lipca 2021](https://www.konarzyny.pl/inwestycje/budowa-oswietlenia-ulicznego-z-miejscowosci-zychce-oraz-oswietlenia-sciezki-rowerowej-do-miejscowosci-zychckie-osady/) · PL  
    Lampy we wsi i wzdłuż ścieżki do Osad — Sprawdzono ze źródłem · XII 2026
 
-79. [Daniel Adamczyk, Przyjacielska wizyta księcia Fryderyka Karola w Żychcach, „Osorya” nr 1 (20) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf) · PL  
+79. [Thorner Zeitung, nr 8, 10 I 1901, wiadomość z Chojnic z 7 stycznia](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) · DE  
+   Drugi wyrok na robotnika z cegielni w Żychcach: tydzień więzienia za dwa uderzenia laską. — Tekst rozpoznany maszynowo · odczyt XII 2026
+
+80. [Daniel Adamczyk, Przyjacielska wizyta księcia Fryderyka Karola w Żychcach, „Osorya” nr 1 (20) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf) · PL  
    Od s. 4. Artykuł streszcza i cytuje książkę Herosa von Borckego „Mit Prinz Friedrich Karl”, Berlin 1893. Samej książki nie czytaliśmy. — Sprawdzono ze źródłem · XII 2026
 
-80. [Heros von Borcke, Zwei Jahre im Sattel und am Feinde, tom 1, Berlin 1877](https://archive.org/details/zweijahreimsatt00borcgoog) · DE  
+81. [Heros von Borcke, Zwei Jahre im Sattel und am Feinde, tom 1, Berlin 1877](https://archive.org/details/zweijahreimsatt00borcgoog) · DE  
    Karta tytułowa i przedmowy: przekład z angielskiego, tłumacz podpułkownik Kaehler. Tekstu książki nie czytaliśmy. — Odczyt ze skanu · XII 2026
 
-81. [„Osorya” nr 3 (6) 2022](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf) · PL  
+82. [„Osorya” nr 3 (6) 2022](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf) · PL  
    Wiadomość o śmierci Gabrieli Niemojowskiej z domu Lerchenfeld 14 czerwca 2022 roku. — Sprawdzono ze źródłem · XII 2026
 
-82. [Meßtischblatt 1∶25 000, arkusz 2170 Sampohl, 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) · MAPA  
+83. [Meßtischblatt 1∶25 000, arkusz 2170 Sampohl, 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) · MAPA  
    Sichts nad jeziorem Sichtser See, dwór z parkiem, linia dawnej granicy na zachodnim brzegu. Egzemplarz z kolekcji Uniwersytetu Alberty. Mapa okolicy jest złożona z tego arkusza i z sąsiednich. — Odczyt ze skanu · XII 2026
 
-83. [OpenStreetMap, mapa Żychc i okolicy](https://www.openstreetmap.org/#map=15/53.8451/17.3587) · MAPA  
+84. [OpenStreetMap, mapa Żychc i okolicy](https://www.openstreetmap.org/#map=15/53.8451/17.3587) · MAPA  
    Dzisiejsze nazwy jezior i osad, nazwa kaszubska wsi, naniesione przez wolontariuszy. © autorzy OpenStreetMap, licencja ODbL. — Sprawdzono ze źródłem · XII 2026
 
-84. [Heros von Borcke, fotografia z XIX wieku, odbitka E. O. Wigginsa zastrzeżona w 1914 roku, Biblioteka Kongresu, domena publiczna](https://commons.wikimedia.org/wiki/File:Heros-Borcke-2.jpg) · FOTO  
+85. [Heros von Borcke, fotografia z XIX wieku, odbitka E. O. Wigginsa zastrzeżona w 1914 roku, Biblioteka Kongresu, domena publiczna](https://commons.wikimedia.org/wiki/File:Heros-Borcke-2.jpg) · FOTO  
    Mężczyzna z wąsami i brodą, w krótkiej kurtce wojskowej, z szablą i kapeluszem w ręce. — Sprawdzono ze źródłem · XII 2026
 
-85. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+86. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
