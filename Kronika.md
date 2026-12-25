@@ -74,6 +74,16 @@ W 1789 roku wieś liczyła dwadzieścia [dymów](https://adamzorib.github.io/c
 
 Mapa z pomiarów z lat 1796–1802. Między Neuhoff, czyli Nowym Dworem, a Sichts płynie struga. [14](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
+### Nauczyciel na dwa lata
+
+Szkoła w Żychcach działała co najmniej od 1841 roku. 22 lipca urząd zatrudnił w niej Joachima Kopala, katolika. Dostał umowę na dwa lata. [91](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=738) Pięć lat później uczył tu ewangelik, Ferdinand Freymark. Najpierw miał umowę na trzy lata, a po półtora roku dostał posadę na stałe. [92](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=394) [93](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=171)
+
+![Umowa na dwa lata](assets/u_kopal1841.webp)
+
+Lista zatrudnionych nauczycieli. Pod numerem 10 Joachim Kopal z Żychc, „na dwa lata”. [91](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=738)
+
+Nauczyciela wybierał dwór. [94](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=136) Miejsce bywało wolne: w 1860, 1864 i 1876 roku urząd ogłaszał, że Żychce szukają nauczyciela. [94](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=136) [95](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=110) [97](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=414) Eduard Mielke zdał egzamin w maju 1869 roku. Miał wtedy dziewiętnaście lat. Zaczynał właśnie tutaj, a w 1870 roku uczył już w Gdańsku. [96](https://www.digitale-sammlungen.de/de/view/bsb11351735?page=30)
+
 ### Organista i wdowa
 
 13 sierpnia 1844 roku organista z Konarzyn Anton Tandecki i wdowa Rosalia Depka z Żychc podpisali w Człuchowie umowę przed ślubem. Rosalia była z domu Rolbiecka. [16](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=635) Prawie sto lat wcześniej podobne nazwisko nosiła pani z karczmy. Czy to jedna rodzina, nie wiemy.
@@ -144,7 +154,7 @@ Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy pow
 
 ### Nauczyciel, który badał burze
 
-W 1887 roku w szkole było pięćdziesięcioro ośmioro uczniów, jedna klasa i jeden nauczyciel. Ernst Gohr miał dwadzieścia dwa lata. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Szkoła była ewangelicka, choć większość mieszkańców stanowili katolicy. [42](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) Gdzie uczyły się dzieci katolickie, spis szkół nie mówi.
+W 1887 roku w szkole było pięćdziesięcioro ośmioro uczniów, jedna klasa i jeden nauczyciel. Ernst Gohr miał dwadzieścia dwa lata. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Szkoła była ewangelicka, choć większość mieszkańców stanowili katolicy. [42](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) W 1866 roku chodziło do niej także dwadzieścioro pięcioro dzieci katolickich. [90](https://www.digitale-sammlungen.de/de/view/bsb11158774?page=119) Najpewniej za czasów Gohra też uczyły się tu razem z ewangelickimi.
 
 Od 1888 roku Gohr zastępował też urzędnika stanu cywilnego. [31](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=209) Mierzył deszcz dla instytutu w Berlinie. [35](https://www.digitale-sammlungen.de/de/view/bsb11795961?page=57) Napisał nawet pracę o tym, którędy burze wędrują nad jeziorami i nad zakolem Wisły. Dostał za nią pierwszą nagrodę. Czy pisał ją jeszcze w Żychcach, nie wiemy, bo potem uczył w Konarzynach i przez ponad dwadzieścia lat w Guttau pod Toruniem. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533)
 
@@ -161,6 +171,16 @@ Muzeum w Gdańsku odsyła szkołom wypchane zwierzęta. W trzecim zdaniu są �
 ### Gospodarz zaorze drogę
 
 W lutym 1893 roku gospodarz Hasse z Jonek chciał zaorać kawałek drogi z Niepszczołąga do Zielonej Chociny. Ten kawałek szedł przez jego pole. Ludzie mieli odtąd jeździć przez Jonki. Wójt z Żychc, Reichenau, dał sąsiadom cztery tygodnie na sprzeciw. [36](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=177) Reichenau dzierżawił wtedy majątek. On też mierzył deszcz. [34](https://www.digitale-sammlungen.de/de/view/bsb11521874?page=42)
+
+### Ziemniak „Cud świata”
+
+We wrześniu 1895 roku gazeta opisała zebranie rolników z powiatu. Pan von Petersdorff z Żychc zapytał, czy ktoś już sadził ziemniaki odmiany „Weltwunder”, czyli „Cud świata”. Chciał wiedzieć, czy mają dość skrobi. Pytał najpewniej z myślą o gorzelni. Rolnik z [Przechlewa](https://adamzorib.github.io/przechlewo/) odpowiedział, że skrobi jest mniej, ale plon tak duży, że się opłaca. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+
+![„Cud świata”](assets/u_weltwunder1895.webp)
+
+Pan von Petersdorff z Żychc pyta o odmianę ziemniaka „Weltwunder”. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+
+Rok później Petersdorff był na krótkiej liście tych, którzy chcieli sprawdzać nawozy na piaszczystej ziemi. W planie były łubin, żyto i ziemniaki. [99](https://www.digitale-sammlungen.de/de/view/bsb11795089?page=182) Czy próby się odbyły, nie wiemy. Czterdzieści lat później z Żychc wysyłano ziemniaki do Francji i Belgii. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
 
 ### Kamienie w Konarzynach
 
@@ -402,6 +422,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1817** — Jan Grzanka-Żychcki oddaje ojcowiznę Józefowi Żyndzie. [12](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
+**22 VII 1841** — Szkoła w Żychcach ma nauczyciela na dwa lata. [91](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=738)
+
 **13 VIII 1844** — Umowa przedślubna organisty i wdowy z Żychc. [16](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=635)
 
 **19 X 1858** — Albert Segler ucieka z aresztu w Chojnicach. [17](https://www.digitale-sammlungen.de/de/view/bsb10687612?page=117)
@@ -425,6 +447,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **28 II 1893** — Ogłoszenie o drodze, którą gospodarz chce zaorać. [36](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=177)
 
 **1894** — Muzeum pisze o wypchanych zwierzętach dla szkoły. [37](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301)
+
+**IX 1895** — Petersdorff pyta o ziemniaka „Cud świata”. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 **17 VI 1900** — Napad na sklep w Konarzynach. Wśród skazanych dwaj ludzie z Żychc. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
 
@@ -533,6 +557,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Anton Tandecki** — organista z Konarzyn
 
 **Albert Segler** — uciekł z aresztu w 1858 roku
+
+**Joachim Kopal** — nauczyciel, 1841 rok
+
+**Ferdinand Freymark** — nauczyciel od 1846 roku
+
+**Eduard Mielke** — nauczyciel, zaczynał tu w 1869 roku
 
 **Jakob Segler** — właściciel, zmarł przed 1866 rokiem
 
@@ -946,6 +976,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) · DE  
    S. 90: 31 VIII 1887: jezioro w Sichts. S. 91: 2 IX, torfowe jezioro dwa kilometry na południe. — Odczyt ze skanu · XII 2026
+
+90. [Bonifaciusbuch, 1873, s. 104 i 109](https://www.digitale-sammlungen.de/de/view/bsb11158774?page=119) · DE  
+   Spis protestanckich szkół, do których chodziły dzieci katolickie, według danych z 1866 roku: w Żychcach dwadzieścioro pięcioro. — Odczyt ze skanu · XII 2026
+
+91. [„Amtsblatt” rejencji w Kwidzynie, 1841, s. 320](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=738) · DE  
+   Nauczyciel Joachim Kopal zatrudniony w Żychcach na dwa lata, 22 lipca 1841 roku. — Odczyt ze skanu · XII 2026
+
+92. [„Amtsblatt” rejencji w Kwidzynie, 1846, s. 116](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=394) · DE  
+   Nauczyciel Ferdinand Freymark zatrudniony w Żychcach na trzy lata, 14 marca 1846 roku. — Odczyt ze skanu · XII 2026
+
+93. [„Amtsblatt” rejencji w Kwidzynie, 1848, s. 31](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=171) · DE  
+   Freymark zatwierdzony na stałe 20 października 1847 roku. — Odczyt ze skanu · XII 2026
+
+94. [„Amtsblatt” rejencji w Kwidzynie, 1860, s. 88](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=136) · DE  
+   Wolna posada nauczyciela. Wybiera go dwór. — Odczyt ze skanu · XII 2026
+
+95. [„Amtsblatt” rejencji w Kwidzynie, 1864](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=110) · DE  
+   Posada nauczyciela wolna od 1 maja 1864 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+96. [Sprawozdanie królewskiego gimnazjum w Gdańsku z roku szkolnego 1876/77, s. 26](https://www.digitale-sammlungen.de/de/view/bsb11351735?page=30) · DE  
+   Nauczyciel Eduard Mielke zaczynał w Żychcach w 1869 roku. — Odczyt ze skanu · XII 2026
+
+97. [„Amtsblatt” rejencji w Kwidzynie, 1876, s. 220](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=414) · DE  
+   Posada nauczyciela wolna od 1 października 1876 roku. Obsadza ją dwór. — Odczyt ze skanu · XII 2026
+
+98. [„Der Gesellige”, nr 229, 29 września 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
+   Pan von Petersdorff pyta na zebraniu rolników o ziemniaki „Weltwunder”. — Odczyt ze skanu · XII 2026
+
+99. [Neuere Erfahrungen auf dem Gebiete des Düngerwesens, 1896, s. 172](https://www.digitale-sammlungen.de/de/view/bsb11795089?page=182) · DE  
+   Lista chętnych do prób z nawozami na piaskach, na czwartym miejscu von Petersdorf z Żychc. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
