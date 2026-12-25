@@ -138,6 +138,10 @@ Sąd nie uwierzył. Kujawskiego aresztowano od razu. Przyznał się i powiedzia
 
 Gdańska gazeta o procesie dwóch ludzi z Żychc. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689363/page/n1/mode/1up)
 
+### Profesor nad jeziorem
+
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 31 sierpnia zbadał jezioro w Żychcach. Zapisał między innymi brzeżycę, małą roślinę czystej wody, i moczarkę, która przywędrowała z Ameryki. 2 września wrócił i obejrzał jeszcze torfowe jeziorko dwa kilometry na południe od wsi. [89](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102)
+
 ### Nauczyciel, który badał burze
 
 W 1887 roku w szkole było pięćdziesięcioro ośmioro uczniów, jedna klasa i jeden nauczyciel. Ernst Gohr miał dwadzieścia dwa lata. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Szkoła była ewangelicka, choć większość mieszkańców stanowili katolicy. [42](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) Gdzie uczyły się dzieci katolickie, spis szkół nie mówi.
@@ -939,6 +943,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [„Osorya” nr 1 (1), 2021](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) · PL  
    Obchody odsieczy wiedeńskiej w 1933 roku i aleja lip w Brzeźnie, baron Tadeusz Lerchenfeld. — Opracowanie wtórne · odczyt XII 2026
+
+89. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) · DE  
+   S. 90: 31 VIII 1887: jezioro w Sichts. S. 91: 2 IX, torfowe jezioro dwa kilometry na południe. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
