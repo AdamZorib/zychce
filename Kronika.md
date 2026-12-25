@@ -64,7 +64,7 @@ Starostwo dzieliło lasy na barcie, czyli okręgi, w których hodowano pszczoł
 
 ## 1772–1880 · Oficer, który walczył w Ameryce
 
-Pod pruskimi rządami dawna szlachta traciła ziemię po kawałku. W 1867 roku właścicielem został człowiek, którego kula trafiła w szyję w Wirginii. [12](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [20](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+Pod pruskimi rządami dawna szlachta traciła ziemię po kawałku. W 1867 roku właścicielem został człowiek, którego kula trafiła w szyję w Wirginii. [12](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 ### Ostatnia ojcowizna
 
@@ -90,283 +90,287 @@ Po śmierci Jakoba Seglera majątek wystawiono na sprzedaż. Sąd oszacował dob
 
 Ogłoszenie sądu w Człuchowie. Dobra „Zychce Nr. 2” oszacowano na 81 795 talarów, 15 srebrnych groszy i 9 fenigów. [18](https://www.digitale-sammlungen.de/de/view/bsb10486491?page=190)
 
+Latem 1866 roku Prusy walczyły z Austrią. 28 lipca na liście rannych wydrukowano: muszkieter Adam Roschek z Sichts, rana głowy. [20](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=154) Nazwisko brzmi jak przydomek Różek z 1641 roku. Czy to ta sama rodzina, nie wiemy.
+
 ### Heros von Borcke
 
-Właśnie w 1867 roku Żychce kupił Johann Heros von Borcke. [20](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Najpewniej od Seglerów, ale umowy nie znaleźliśmy. Był po trzydziestce i miał prawie dwa metry wzrostu. Heros to było jedno z jego czterech imion. [20](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Po niemiecku znaczy „bohater”.
+Właśnie w 1867 roku Żychce kupił Johann Heros von Borcke. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Najpewniej od Seglerów, ale umowy nie znaleźliśmy. Był po trzydziestce i miał prawie dwa metry wzrostu. Heros to było jedno z jego czterech imion. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Po niemiecku znaczy „bohater”.
 
-W lutym 1862 roku ten pruski oficer popłynął do Ameryki, na wojnę Północy z Południem. Walczył po stronie Południa, które broniło niewolnictwa. Po drodze ostrzelano statek i stracił papiery. Nie znał angielskiego. Generał Stuart i tak go przyjął. 19 czerwca 1863 roku pod Middleburgiem kula przeszła mu przez kark i płuco. Przeżył. [20](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+W lutym 1862 roku ten pruski oficer popłynął do Ameryki, na wojnę Północy z Południem. Walczył po stronie Południa, które broniło niewolnictwa. Po drodze ostrzelano statek i stracił papiery. Nie znał angielskiego. Generał Stuart i tak go przyjął. 19 czerwca 1863 roku pod Middleburgiem kula przeszła mu przez kark i płuco. Przeżył. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 ![Heros von Borcke](assets/borcke.webp)
 
-Właściciel Żychc od 1867 roku. Odbitka z 1914 roku, Biblioteka Kongresu, domena publiczna, Wikimedia Commons. [85](https://commons.wikimedia.org/wiki/File:Heros-Borcke-2.jpg)
+Właściciel Żychc od 1867 roku. Odbitka z 1914 roku, Biblioteka Kongresu, domena publiczna, Wikimedia Commons. [86](https://commons.wikimedia.org/wiki/File:Heros-Borcke-2.jpg)
 
-Jesienią 1867 roku gazety podały wiadomość o ślubie: rotmistrz von Borcke z Żychc i Magdalena Honig z Gralewa. [22](https://www.digitale-sammlungen.de/de/view/bsb10526059?page=632) [21](https://www.digitale-sammlungen.de/de/view/bsb10932793?page=1045) W 1874 roku był już tutejszym wójtem i urzędnikiem stanu cywilnego. Zapisywał więc urodzenia, śluby i zgony. W zastępstwie robił to rachmistrz Klaucke. [23](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) W 1877 roku zapisał się do towarzystwa historycznego w Kwidzynie. [24](https://www.digitale-sammlungen.de/de/view/bsb11355752?page=184) Rok później wybrano go do dziewięcioosobowego zarządu nowej prowincji, Prus Zachodnich. [25](https://www.digitale-sammlungen.de/de/view/bsb11364465?page=53)
+Jesienią 1867 roku gazety podały wiadomość o ślubie: rotmistrz von Borcke z Żychc i Magdalena Honig z Gralewa. [23](https://www.digitale-sammlungen.de/de/view/bsb10526059?page=632) [22](https://www.digitale-sammlungen.de/de/view/bsb10932793?page=1045) W 1874 roku był już tutejszym wójtem i urzędnikiem stanu cywilnego. Zapisywał więc urodzenia, śluby i zgony. W zastępstwie robił to rachmistrz Klaucke. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) W 1877 roku zapisał się do towarzystwa historycznego w Kwidzynie. [25](https://www.digitale-sammlungen.de/de/view/bsb11355752?page=184) Rok później wybrano go do dziewięcioosobowego zarządu nowej prowincji, Prus Zachodnich. [26](https://www.digitale-sammlungen.de/de/view/bsb11364465?page=53)
 
-Wspomnienia z Ameryki napisał po angielsku. W 1877 roku, gdy był panem na Żychcach, wyszły w Berlinie po niemiecku. Tytuł znaczy „Dwa lata w siodle i naprzeciw wroga”. [81](https://archive.org/details/zweijahreimsatt00borcgoog)
+Wspomnienia z Ameryki napisał po angielsku. W 1877 roku, gdy był panem na Żychcach, wyszły w Berlinie po niemiecku. Tytuł znaczy „Dwa lata w siodle i naprzeciw wroga”. [82](https://archive.org/details/zweijahreimsatt00borcgoog)
 
 ### Raki dla księcia
 
-We wrześniu 1875 roku koło Chojnic ćwiczyła kawaleria. Na manewry przyjechał książę Fryderyk Karol, pruski feldmarszałek. Lubił raki. Borcke zamówił je więc u kaszubskiego rybaka ze Swornychgaci. Rybak łowił w rzece Chocinie i trzymał raki w zamkniętej skrzyni, zanurzonej w wodzie. W dniu przyjazdu księcia przyszedł ze złą wiadomością. W nocy ktoś ukradł całą skrzynię. [80](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+We wrześniu 1875 roku koło Chojnic ćwiczyła kawaleria. Na manewry przyjechał książę Fryderyk Karol, pruski feldmarszałek. Lubił raki. Borcke zamówił je więc u kaszubskiego rybaka ze Swornychgaci. Rybak łowił w rzece Chocinie i trzymał raki w zamkniętej skrzyni, zanurzonej w wodzie. W dniu przyjazdu księcia przyszedł ze złą wiadomością. W nocy ktoś ukradł całą skrzynię. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
-Zagadka wyjaśniła się tego samego dnia. Mieszkaniec tej samej wsi sprzedał duże raki gospodarzowi, u którego książę mieszkał w Chojnicach. Tak trafiły na stół księcia. Kiedy poznał całą historię, roześmiał się: „świeże raki, dobre raki!”. [80](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+Zagadka wyjaśniła się tego samego dnia. Mieszkaniec tej samej wsi sprzedał duże raki gospodarzowi, u którego książę mieszkał w Chojnicach. Tak trafiły na stół księcia. Kiedy poznał całą historię, roześmiał się: „świeże raki, dobre raki!”. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
-7 września książę przyjechał do Żychc. Dom był niewielki i miał niskie sufity. W gabinecie wisiał portret księcia, a pod nim portret amerykańskiego generała Stuarta. Książę uznał, że powinno być odwrotnie. O kawie powiedział: „Taką kawę pije się tylko na Wschodzie i w Sichts”. Został do dziesiątej wieczorem. [80](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+7 września książę przyjechał do Żychc. Dom był niewielki i miał niskie sufity. W gabinecie wisiał portret księcia, a pod nim portret amerykańskiego generała Stuarta. Książę uznał, że powinno być odwrotnie. O kawie powiedział: „Taką kawę pije się tylko na Wschodzie i w Sichts”. Został do dziesiątej wieczorem. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
 ### Głosowali nie tam, gdzie trzeba
 
-W październiku 1876 roku wybierano posłów. Mieszkańcom Dzięgla kazano głosować w Żychcach, choć należeli do Zielonej Chociny. Wynik oprotestowało 146 wyborców z okręgu, który obejmował powiaty chojnicki, tucholski i człuchowski. Mówili o sobie: partia niemieckich i polskich katolików. Pisali, że granice obwodów ułożono „ze stanowiska partii”, na ich szkodę. Sprawę Dzięgla wytknęła komisja sejmu w Berlinie. Landrat odpowiedział jej, że do Żychc jest bliżej i droga lepsza. [28](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=984)
+W październiku 1876 roku wybierano posłów. Mieszkańcom Dzięgla kazano głosować w Żychcach, choć należeli do Zielonej Chociny. Wynik oprotestowało 146 wyborców z okręgu, który obejmował powiaty chojnicki, tucholski i człuchowski. Mówili o sobie: partia niemieckich i polskich katolików. Pisali, że granice obwodów ułożono „ze stanowiska partii”, na ich szkodę. Sprawę Dzięgla wytknęła komisja sejmu w Berlinie. Landrat odpowiedział jej, że do Żychc jest bliżej i droga lepsza. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=984)
 
-W marcu 1878 roku komisja uznała, że głosowanie w obwodzie Żychc i w obwodzie Zielonej Chociny było nieważne. Wybrano w nich dziewięciu elektorów, czyli ludzi, którzy dopiero wybierali posłów. Posłom to nie zaszkodziło. Większość mieli i bez tych głosów, więc komisja radziła uznać ich wybór. [28](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=984)
+W marcu 1878 roku komisja uznała, że głosowanie w obwodzie Żychc i w obwodzie Zielonej Chociny było nieważne. Wybrano w nich dziewięciu elektorów, czyli ludzi, którzy dopiero wybierali posłów. Posłom to nie zaszkodziło. Większość mieli i bez tych głosów, więc komisja radziła uznać ich wybór. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=984)
 
 ### Dwie siostry
 
-Około 1880 roku Borcke wyjechał. W sejmiku prowincji zastąpił go pan von Münchow z [Gockowa](https://adamzorib.github.io/gockowo/). [26](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=222) Majątek kupił wtedy Constantin von Petersdorff. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Żona Borckego, Magdalena, zmarła w 1883 roku. Dwa lata później wdowiec ożenił się z jej młodszą siostrą, Tony. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) [27](https://www.digitale-sammlungen.de/de/view/bsb11499992?page=282) Ich brat Konrad Honig miał sąsiednie [Sąpolno](https://adamzorib.github.io/sapolno/). [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) Borcke umarł w Berlinie w 1895 roku, od skutków rany sprzed trzydziestu dwóch lat. [20](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+Około 1880 roku Borcke wyjechał. W sejmiku prowincji zastąpił go pan von Münchow z [Gockowa](https://adamzorib.github.io/gockowo/). [27](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=222) Majątek kupił wtedy Constantin von Petersdorff. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Żona Borckego, Magdalena, zmarła w 1883 roku. Dwa lata później wdowiec ożenił się z jej młodszą siostrą, Tony. [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) [28](https://www.digitale-sammlungen.de/de/view/bsb11499992?page=282) Ich brat Konrad Honig miał sąsiednie [Sąpolno](https://adamzorib.github.io/sapolno/). [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) Borcke umarł w Berlinie w 1895 roku, od skutków rany sprzed trzydziestu dwóch lat. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 ## 1880–1918 · Palacz, nauczyciel i czaszka tura
 
-Żychce nie były osobną gminą, tylko obszarem dworskim. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) Dwór miał gorzelnię i cegielnię. [37](https://archive.org/details/WestPrussia-AddressBooks) Była też szkoła z jednym nauczycielem. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+Żychce nie były osobną gminą, tylko obszarem dworskim. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) Dwór miał gorzelnię i cegielnię. [38](https://archive.org/details/WestPrussia-AddressBooks) Była też szkoła z jednym nauczycielem. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
 ### Fałszywe alibi
 
-Gorzelnik Gustav Zube i jego brat Robert mieli sprawę o polowanie bez prawa. Trzech świadków widziało ich 6 września 1885 roku koło Godziszewa, na południe od Gdańska. Gustav wezwał na pomoc swojego palacza, Josefa Kujawskiego. 15 listopada 1886 roku palacz przysiągł w sądzie, że tamtego dnia szef był w Żychcach, osiem mil dalej. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689363/page/n1/mode/1up)
+Gorzelnik Gustav Zube i jego brat Robert mieli sprawę o polowanie bez prawa. Trzech świadków widziało ich 6 września 1885 roku koło Godziszewa, na południe od Gdańska. Gustav wezwał na pomoc swojego palacza, Josefa Kujawskiego. 15 listopada 1886 roku palacz przysiągł w sądzie, że tamtego dnia szef był w Żychcach, osiem mil dalej. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689363/page/n1/mode/1up)
 
-Sąd nie uwierzył. Kujawskiego aresztowano od razu. Przyznał się i powiedział, że namówił go przełożony. Gorzelnik odpowiedział, że palacz sam się zgłosił. W maju 1887 roku Kujawski dostał rok ciężkiego więzienia, a Zube trzy lata. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689363/page/n1/mode/1up) Za samo kłusowanie bracia mieli zapłacić po pięćdziesiąt marek. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689363/page/n1/mode/1up)
+Sąd nie uwierzył. Kujawskiego aresztowano od razu. Przyznał się i powiedział, że namówił go przełożony. Gorzelnik odpowiedział, że palacz sam się zgłosił. W maju 1887 roku Kujawski dostał rok ciężkiego więzienia, a Zube trzy lata. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689363/page/n1/mode/1up) Za samo kłusowanie bracia mieli zapłacić po pięćdziesiąt marek. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689363/page/n1/mode/1up)
 
 ![Palacz i gorzelnik](assets/przysiega-1887.webp)
 
-Gdańska gazeta o procesie dwóch ludzi z Żychc. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689363/page/n1/mode/1up)
+Gdańska gazeta o procesie dwóch ludzi z Żychc. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689363/page/n1/mode/1up)
 
 ### Nauczyciel, który badał burze
 
-W 1887 roku w szkole było pięćdziesięcioro ośmioro uczniów, jedna klasa i jeden nauczyciel. Ernst Gohr miał dwadzieścia dwa lata. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Szkoła była ewangelicka, choć większość mieszkańców stanowili katolicy. [41](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) Gdzie uczyły się dzieci katolickie, spis szkół nie mówi.
+W 1887 roku w szkole było pięćdziesięcioro ośmioro uczniów, jedna klasa i jeden nauczyciel. Ernst Gohr miał dwadzieścia dwa lata. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Szkoła była ewangelicka, choć większość mieszkańców stanowili katolicy. [42](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) Gdzie uczyły się dzieci katolickie, spis szkół nie mówi.
 
-Od 1888 roku Gohr zastępował też urzędnika stanu cywilnego. [30](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=209) Mierzył deszcz dla instytutu w Berlinie. [34](https://www.digitale-sammlungen.de/de/view/bsb11795961?page=57) Napisał nawet pracę o tym, którędy burze wędrują nad jeziorami i nad zakolem Wisły. Dostał za nią pierwszą nagrodę. Czy pisał ją jeszcze w Żychcach, nie wiemy, bo potem uczył w Konarzynach i przez ponad dwadzieścia lat w Guttau pod Toruniem. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533)
+Od 1888 roku Gohr zastępował też urzędnika stanu cywilnego. [31](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=209) Mierzył deszcz dla instytutu w Berlinie. [35](https://www.digitale-sammlungen.de/de/view/bsb11795961?page=57) Napisał nawet pracę o tym, którędy burze wędrują nad jeziorami i nad zakolem Wisły. Dostał za nią pierwszą nagrodę. Czy pisał ją jeszcze w Żychcach, nie wiemy, bo potem uczył w Konarzynach i przez ponad dwadzieścia lat w Guttau pod Toruniem. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533)
 
-Nad rzeką Chociną znalazł czaszkę tura. To wielki dziki wół, który dawno wyginął. Czaszka trafiła do muzeum w Gdańsku. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533) Gdzie ją dokładnie znalazł i kiedy, gazeta nie podała.
+Nad rzeką Chociną znalazł czaszkę tura. To wielki dziki wół, który dawno wyginął. Czaszka trafiła do muzeum w Gdańsku. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533) Gdzie ją dokładnie znalazł i kiedy, gazeta nie podała.
 
 ### Zwierzęta wracają wypchane
 
-Muzeum w Gdańsku robiło szkołom przysługę. Kto przysłał świeżą skórę zwierzęcia, dostawał ją z powrotem wypchaną, jeśli się dało. Za darmo. W sprawozdaniu z 1894 roku jest i szkoła z Żychc. [36](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301) Co przysłała, nie napisano. Zapewne zajął się tym Gohr, który uczył tu wtedy i współpracował z muzeum. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533)
+Muzeum w Gdańsku robiło szkołom przysługę. Kto przysłał świeżą skórę zwierzęcia, dostawał ją z powrotem wypchaną, jeśli się dało. Za darmo. W sprawozdaniu z 1894 roku jest i szkoła z Żychc. [37](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301) Co przysłała, nie napisano. Zapewne zajął się tym Gohr, który uczył tu wtedy i współpracował z muzeum. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533)
 
 ![„Ausgestopft zurück”](assets/ptaki-szkola-1894.webp)
 
-Muzeum w Gdańsku odsyła szkołom wypchane zwierzęta. W trzecim zdaniu są Żychce: „Sichts bei Gr. Konarczyn”. [36](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301)
+Muzeum w Gdańsku odsyła szkołom wypchane zwierzęta. W trzecim zdaniu są Żychce: „Sichts bei Gr. Konarczyn”. [37](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301)
 
 ### Gospodarz zaorze drogę
 
-W lutym 1893 roku gospodarz Hasse z Jonek chciał zaorać kawałek drogi z Niepszczołąga do Zielonej Chociny. Ten kawałek szedł przez jego pole. Ludzie mieli odtąd jeździć przez Jonki. Wójt z Żychc, Reichenau, dał sąsiadom cztery tygodnie na sprzeciw. [35](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=177) Reichenau dzierżawił wtedy majątek. On też mierzył deszcz. [33](https://www.digitale-sammlungen.de/de/view/bsb11521874?page=42)
+W lutym 1893 roku gospodarz Hasse z Jonek chciał zaorać kawałek drogi z Niepszczołąga do Zielonej Chociny. Ten kawałek szedł przez jego pole. Ludzie mieli odtąd jeździć przez Jonki. Wójt z Żychc, Reichenau, dał sąsiadom cztery tygodnie na sprzeciw. [36](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=177) Reichenau dzierżawił wtedy majątek. On też mierzył deszcz. [34](https://www.digitale-sammlungen.de/de/view/bsb11521874?page=42)
 
 ### Kamienie w Konarzynach
 
-W czerwcu 1900 roku grupa młodych mężczyzn napadła w Konarzynach na [sklep żydowskiego kupca](https://adamzorib.github.io/konarzyny/#sklep). Było to trzy miesiące po niewyjaśnionym zabójstwie gimnazjalisty w Chojnicach. Winą niesłusznie obarczano Żydów. W październiku sąd skazał za niszczenie mienia między innymi robotnika z Żychc i robotnika z tutejszej cegielni. Pierwszy dostał trzy i pół miesiąca więzienia, drugi cztery. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) W styczniu 1901 roku ten drugi dostał jeszcze tydzień, bo dwa razy uderzył laską syna kupca. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) Gazeta napisała, że także w Konarzynach wołano „hep, hep!” i rzucano kamieniami. Tak wołano wtedy na Żydów. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
+W czerwcu 1900 roku grupa młodych mężczyzn napadła w Konarzynach na [sklep żydowskiego kupca](https://adamzorib.github.io/konarzyny/#sklep). Było to trzy miesiące po niewyjaśnionym zabójstwie gimnazjalisty w Chojnicach. Winą niesłusznie obarczano Żydów. W październiku sąd skazał za niszczenie mienia między innymi robotnika z Żychc i robotnika z tutejszej cegielni. Pierwszy dostał trzy i pół miesiąca więzienia, drugi cztery. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) W styczniu 1901 roku ten drugi dostał jeszcze tydzień, bo dwa razy uderzył laską syna kupca. [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) Gazeta napisała, że także w Konarzynach wołano „hep, hep!” i rzucano kamieniami. Tak wołano wtedy na Żydów. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
 
 ### Dwa języki
 
-W 1905 roku dobra z osadami miały 588 mieszkańców. 331 podało język polski, 256 niemiecki, a jedna osoba dwa języki. Polski podali sami katolicy. Ale 128 katolików mówiło po niemiecku, dokładnie tylu, ilu było ewangelików. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) Pięć lat później polski zapisano u 384 osób, niemiecki u 235. Rubryka „kaszubski” została pusta. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) Czy nikt tu nie mówił po kaszubsku, czy zapisano to jako polski, spis nie wyjaśnia.
+W 1905 roku dobra z osadami miały 588 mieszkańców. 331 podało język polski, 256 niemiecki, a jedna osoba dwa języki. Polski podali sami katolicy. Ale 128 katolików mówiło po niemiecku, dokładnie tylu, ilu było ewangelików. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) Pięć lat później polski zapisano u 384 osób, niemiecki u 235. Rubryka „kaszubski” została pusta. [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) Czy nikt tu nie mówił po kaszubsku, czy zapisano to jako polski, spis nie wyjaśnia.
 
 ![Wiersz 138](assets/jezyk-1905.webp)
 
-Spis ludności: wyznanie i język mieszkańców Żychc. Złożone z dwóch stron tabeli. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
+Spis ludności: wyznanie i język mieszkańców Żychc. Złożone z dwóch stron tabeli. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
 
 ### Listy strat
 
-W indeksie niemieckich list strat z lat 1914–1918 znaleźliśmy dziewięciu poległych i zmarłych z Żychc. To August Glizinski, Ferdinand Remus, Robert Fahr, Theodor Drewitzki, Albert Stoltmann, Erwin Zube, Paul Kanthack, Martin Milkowsky i Johann Gliszinski. [39](https://doi.org/10.5281/zenodo.18330751) Lista może być niepełna.
+W indeksie niemieckich list strat z lat 1914–1918 znaleźliśmy dziewięciu poległych i zmarłych z Żychc. To August Glizinski, Ferdinand Remus, Robert Fahr, Theodor Drewitzki, Albert Stoltmann, Erwin Zube, Paul Kanthack, Martin Milkowsky i Johann Gliszinski. [40](https://doi.org/10.5281/zenodo.18330751) Lista może być niepełna.
 
 ## 1918–1939 · Baron, który został wójtem
 
-Granica z Niemcami stanęła tuż za jeziorem. [83](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Majątek kupił polski baron z bawarskim nazwiskiem. Sprzedawał ziemniaki do Francji. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
+Granica z Niemcami stanęła tuż za jeziorem. [84](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Majątek kupił polski baron z bawarskim nazwiskiem. Sprzedawał ziemniaki do Francji. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
 
 ### Major Petersdorff
 
-Adolf von Petersdorff, właściciel Żychc, służył w wojnę w sztabie w Gdańsku. W listopadzie 1918 roku, gdy w Niemczech wybuchła rewolucja, został ciężko poturbowany w zamieszkach. Umarł w Żychcach 3 grudnia. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
+Adolf von Petersdorff, właściciel Żychc, służył w wojnę w sztabie w Gdańsku. W listopadzie 1918 roku, gdy w Niemczech wybuchła rewolucja, został ciężko poturbowany w zamieszkach. Umarł w Żychcach 3 grudnia. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
 
 ### Za jeziorem Niemcy
 
-W marcu 1920 roku międzynarodowa komisja przyznała Żychce Polsce, po protestach okolicznych Kaszubów. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Granica poszła tuż za zachodnim brzegiem jeziora. Majątek Neuhof, po polsku Nowy Dwór, został w Niemczech, tak jak pobliska [Nowa Wieś](https://adamzorib.github.io/nowa-wies/). [83](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
+W marcu 1920 roku międzynarodowa komisja przyznała Żychce Polsce, po protestach okolicznych Kaszubów. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Granica poszła tuż za zachodnim brzegiem jeziora. Majątek Neuhof, po polsku Nowy Dwór, został w Niemczech, tak jak pobliska [Nowa Wieś](https://adamzorib.github.io/nowa-wies/). [84](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
 
-W 1921 roku cały obszar dworski z osadami miał 561 mieszkańców. Siedmiu podało się za Niemców. [45](https://archive.org/details/skorowidzmiejsco11pola)
+W 1921 roku cały obszar dworski z osadami miał 561 mieszkańców. Siedmiu podało się za Niemców. [46](https://archive.org/details/skorowidzmiejsco11pola)
 
 ### Tadeusz Lerchenfeld
 
-W 1922 roku Hans, syn majora, sprzedał majątek. Kupił go baron Tadeusz Lerchenfeld. Urodził się w Bydgoszczy, ale do Żychc przeniósł się z majątku Chomiąża Szlachecka w powiecie żnińskim. Kupił tysiąc hektarów z jeziorem, stawami i gorzelnią. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) Ród pochodził z Bawarii, ale od dawna był polski. [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792) W szkole Tadeusz należał do tajnego polskiego kółka. W powstaniu wielkopolskim był komendantem Żnina. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
+W 1922 roku Hans, syn majora, sprzedał majątek. Kupił go baron Tadeusz Lerchenfeld. Urodził się w Bydgoszczy, ale do Żychc przeniósł się z majątku Chomiąża Szlachecka w powiecie żnińskim. Kupił tysiąc hektarów z jeziorem, stawami i gorzelnią. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) Ród pochodził z Bawarii, ale od dawna był polski. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792) W szkole Tadeusz należał do tajnego polskiego kółka. W powstaniu wielkopolskim był komendantem Żnina. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
 
 ![Tadeusz Lerchenfeld](assets/1937_baron.webp)
 
-Portret z „Dnia Bydgoskiego”. W podpisie odznaczenia i urzędy. [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
+Portret z „Dnia Bydgoskiego”. W podpisie odznaczenia i urzędy. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
 
-Przez trzynaście lat był wójtem gminy Konarzyny. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792) W 1928 roku gazeta z Chojnic kpiła z jego planów politycznych. Pisała, że „jako baron” nie może przecież zostać na uboczu. [49](https://archive.org/details/kpbc.umk.pl.KM_01052_1928_033_269706)
+Przez trzynaście lat był wójtem gminy Konarzyny. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792) W 1928 roku gazeta z Chojnic kpiła z jego planów politycznych. Pisała, że „jako baron” nie może przecież zostać na uboczu. [50](https://archive.org/details/kpbc.umk.pl.KM_01052_1928_033_269706)
+
+W 1933 roku baron urządził w [Brzeźnie Szlacheckim](https://adamzorib.github.io/brzezno-szlacheckie/#lipy1933) obchody 250 lat od bitwy pod Wiedniem. Z jego pomysłu posadzono tam aleję lip. [88](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) Rośnie do dziś.
 
 ### Lampiony dla wojewody
 
-4 marca 1925 roku wojewoda objeżdżał pogranicze. Był w Borzyszkowach, potem w dworze w Żychcach, a stamtąd ruszył do Konarzyn. Przed samochodami jechało dziewięciu jeźdźców. Przy ulicy stały dziewczęta w bieli, z chorągiewkami. Pod plebanią witał go baron. Potem na sali uczennice śpiewały po kaszubsku. Wieczorem wojewoda odjechał do Chojnic przy świetle setek lampionów. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
+4 marca 1925 roku wojewoda objeżdżał pogranicze. Był w Borzyszkowach, potem w dworze w Żychcach, a stamtąd ruszył do Konarzyn. Przed samochodami jechało dziewięciu jeźdźców. Przy ulicy stały dziewczęta w bieli, z chorągiewkami. Pod plebanią witał go baron. Potem na sali uczennice śpiewały po kaszubsku. Wieczorem wojewoda odjechał do Chojnic przy świetle setek lampionów. [47](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
 
 ![Przez Żychce do Konarzyn](assets/1925_wojewoda.webp)
 
-„Dziennik Pomorski” o drugim dniu podróży wojewody. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
+„Dziennik Pomorski” o drugim dniu podróży wojewody. [47](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
 
 ### Szesnaścioro z daleka
 
-W grudniu 1925 roku szkoła miała dwie sale, dwóch nauczycieli i sześćdziesięcioro dwoje dzieci. Uczono po polsku. Większość mieszkała blisko, ale szesnaścioro miało do szkoły ponad trzy kilometry. [47](https://polona.pl/preview/57566861-a888-42e8-a21e-d64af1b670f9) W jedną stronę.
+W grudniu 1925 roku szkoła miała dwie sale, dwóch nauczycieli i sześćdziesięcioro dwoje dzieci. Uczono po polsku. Większość mieszkała blisko, ale szesnaścioro miało do szkoły ponad trzy kilometry. [48](https://polona.pl/preview/57566861-a888-42e8-a21e-d64af1b670f9) W jedną stronę.
 
 ### Czarna Róża szuka Stokrotki
 
-We wrześniu 1932 roku „Moje Pisemko”, gazetka dla dzieci, odpowiedziało na listy. „Czarnej Róży” spodobała się powieść „Trzy Kamienie”. Redakcja się cieszyła. Pod spodem było ogłoszenie: „Czarna Róża (Basia Lerchenfeld, lat 13, Żychce, pow. Chojnice, pocz. Konarzyny) pragnie korespondować ze Stokrotką”. [50](https://polona.pl/preview/3199e826-dad9-4cc2-ae5c-20a3c887e653) Czy Stokrotka odpisała, nie wiemy. Basia wróci w tej kronice siedem lat później, na koniu.
+We wrześniu 1932 roku „Moje Pisemko”, gazetka dla dzieci, odpowiedziało na listy. „Czarnej Róży” spodobała się powieść „Trzy Kamienie”. Redakcja się cieszyła. Pod spodem było ogłoszenie: „Czarna Róża (Basia Lerchenfeld, lat 13, Żychce, pow. Chojnice, pocz. Konarzyny) pragnie korespondować ze Stokrotką”. [51](https://polona.pl/preview/3199e826-dad9-4cc2-ae5c-20a3c887e653) Czy Stokrotka odpisała, nie wiemy. Basia wróci w tej kronice siedem lat później, na koniu.
 
 ![Czarna Róża](assets/1932_czarnaroza.webp)
 
-Kącik listów w „Moim Pisemku”. Redakcja odpowiada Basi z Żychc. [50](https://polona.pl/preview/3199e826-dad9-4cc2-ae5c-20a3c887e653)
+Kącik listów w „Moim Pisemku”. Redakcja odpowiada Basi z Żychc. [51](https://polona.pl/preview/3199e826-dad9-4cc2-ae5c-20a3c887e653)
 
 ### Święto lasu
 
-28 maja 1933 roku dzieci z Konarzyn, Żychc i Zielonej Huty poszły do lasu. Święto lasu prowadził leśniczy z Żychc, Teodor Chlebosz. [51](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_034_234_123_HD_011_216918) [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-3-2021.pdf)
+28 maja 1933 roku dzieci z Konarzyn, Żychc i Zielonej Huty poszły do lasu. Święto lasu prowadził leśniczy z Żychc, Teodor Chlebosz. [52](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_034_234_123_HD_011_216918) [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-3-2021.pdf)
 
 ### Słup z numerem 0.020
 
-W przeddzień Wigilii 1937 roku dziennikarz Jan Płażewski jechał autem z Chojnic do Żychc. Po lewej ręce miał Niemcy, po prawej Polskę. Droga była zasypana śniegiem. „Wyczuwa się tedy pewne dostojeństwo… Granica!”, zanotował. Przed Konarzynami stał słup z napisem „granica państwa 0.020”. Na wprost bariera. [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
+W przeddzień Wigilii 1937 roku dziennikarz Jan Płażewski jechał autem z Chojnic do Żychc. Po lewej ręce miał Niemcy, po prawej Polskę. Droga była zasypana śniegiem. „Wyczuwa się tedy pewne dostojeństwo… Granica!”, zanotował. Przed Konarzynami stał słup z napisem „granica państwa 0.020”. Na wprost bariera. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
 
 ![„Granica Państwa: 0.020”](assets/1937_granica.webp)
 
-„Dzień Bydgoski” jedzie z Chojnic do Żychc wzdłuż samej granicy. Na zdjęciu pomnik Piłsudskiego w Konarzynach. [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
+„Dzień Bydgoski” jedzie z Chojnic do Żychc wzdłuż samej granicy. Na zdjęciu pomnik Piłsudskiego w Konarzynach. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
 
 ### Sześćdziesiąt wagonów
 
-Płażewski oglądał w dworze portret księcia Józefa Poniatowskiego, zbroję i angielską porcelanę. Dużo pisał też o ziemniakach. Stąd miał iść „chyba największy eksport sadzeniaków”: około sześćdziesięciu wagonów rocznie, każdy po piętnaście ton, do Francji i Belgii. Odmiana nazywała się Industria. [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
+Płażewski oglądał w dworze portret księcia Józefa Poniatowskiego, zbroję i angielską porcelanę. Dużo pisał też o ziemniakach. Stąd miał iść „chyba największy eksport sadzeniaków”: około sześćdziesięciu wagonów rocznie, każdy po piętnaście ton, do Francji i Belgii. Odmiana nazywała się Industria. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
 
-Majątek był już mniejszy, bo część ziemi rozdzielono między osadników. Zostało około siedmiuset hektarów. Dwór miał własny prąd, owce, sto pięćdziesiąt sztuk bydła i dwieście świń na bekony. [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
+Majątek był już mniejszy, bo część ziemi rozdzielono między osadników. Zostało około siedmiuset hektarów. Dwór miał własny prąd, owce, sto pięćdziesiąt sztuk bydła i dwieście świń na bekony. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
 
 ![„Chyba największy eksport sadzeniaków”](assets/1937_ziemniaki.webp)
 
-Majątek w liczbach, z tej samej gazety. [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
+Majątek w liczbach, z tej samej gazety. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
 
 ### Rzeka, która zalewa łąki
 
-28 listopada 1938 roku w lokalu Brewki w Zielonej Chocinie zebrała się Spółka Wodna. Przewodniczył baron. Pięć lat regulowano rzekę Chocinę, za sto dwadzieścia tysięcy złotych. A ludzie skarżyli się, że dolny bieg jest zamulony i woda zalewa łąki. [53](https://polona.pl/preview/3dc4e35a-7ec8-48ad-8bc8-ea1daefa2063)
+28 listopada 1938 roku w lokalu Brewki w Zielonej Chocinie zebrała się Spółka Wodna. Przewodniczył baron. Pięć lat regulowano rzekę Chocinę, za sto dwadzieścia tysięcy złotych. A ludzie skarżyli się, że dolny bieg jest zamulony i woda zalewa łąki. [54](https://polona.pl/preview/3dc4e35a-7ec8-48ad-8bc8-ea1daefa2063)
 
-Edmund Brewka prowadził sklep w Konarzynach. Jego córka zapamiętała, jak zajechała tam konno najstarsza baronówna. Brewka wyszedł i obsłużył ją przed sklepem, więc nie musiała zsiadać. Robotnicy z majątku kupowali śledzie, bo były najtańsze. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+Edmund Brewka prowadził sklep w Konarzynach. Jego córka zapamiętała, jak zajechała tam konno najstarsza baronówna. Brewka wyszedł i obsłużył ją przed sklepem, więc nie musiała zsiadać. Robotnicy z majątku kupowali śledzie, bo były najtańsze. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
 ## 1939–1945 · Niby u siebie, a nie u siebie
 
-Baronowa Maria Lerchenfeld pisała w wojnę pamiętnik, choć Niemcy tego zabronili. Dzięki niej wiemy, co działo się w dworze niemal dzień po dniu. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
+Baronowa Maria Lerchenfeld pisała w wojnę pamiętnik, choć Niemcy tego zabronili. Dzięki niej wiemy, co działo się w dworze niemal dzień po dniu. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
 
 ### Dzieci na kufrach
 
-24 sierpnia 1939 roku zapakowano czterokonny wóz: pościel, maszynę do szycia, kufry. Na wierzchu usiadły trzy najmłodsze córki i kuzyn barona, Zygmunt Wolszlegier. Powoził Władek Pachulski, syn włodarza, czyli nadzorcy robotników. „Moje biedulki ruszały w świat”, zapisała matka. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+24 sierpnia 1939 roku zapakowano czterokonny wóz: pościel, maszynę do szycia, kufry. Na wierzchu usiadły trzy najmłodsze córki i kuzyn barona, Zygmunt Wolszlegier. Powoził Władek Pachulski, syn włodarza, czyli nadzorcy robotników. „Moje biedulki ruszały w świat”, zapisała matka. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
-Administrator prosił, żeby ktoś z rodziny został, bo ludzie się boją. Została Basia, dawna Czarna Róża. Matka zapisała, że Basia miała dwadzieścia jeden lat. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Według gazetki z 1932 roku miałaby najwyżej dwadzieścia. [50](https://polona.pl/preview/3199e826-dad9-4cc2-ae5c-20a3c887e653) Rację miała chyba matka. W 1926 roku szukała opiekunki do dwóch córek, ośmioletniej i trzyletniej. [48](https://polona.pl/preview/c4ab639a-779f-4724-ab46-4ce6cc6578a4) Ta starsza to zapewne Basia.
+Administrator prosił, żeby ktoś z rodziny został, bo ludzie się boją. Została Basia, dawna Czarna Róża. Matka zapisała, że Basia miała dwadzieścia jeden lat. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Według gazetki z 1932 roku miałaby najwyżej dwadzieścia. [51](https://polona.pl/preview/3199e826-dad9-4cc2-ae5c-20a3c887e653) Rację miała chyba matka. W 1926 roku szukała opiekunki do dwóch córek, ośmioletniej i trzyletniej. [49](https://polona.pl/preview/c4ab639a-779f-4724-ab46-4ce6cc6578a4) Ta starsza to zapewne Basia.
 
 ### Rowerami do Zielonej Huty
 
-1 września rano służbę na granicy koło Żychc miał strażnik Starsiak. Byli z nim żołnierze. Usłyszał strzały. Potem zobaczyli Niemców idących z Nowej Wsi. Wskoczyli na rowery i odjechali do Zielonej Huty. Nikogo już tam nie było. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-18-2025.pdf)
+1 września rano służbę na granicy koło Żychc miał strażnik Starsiak. Byli z nim żołnierze. Usłyszał strzały. Potem zobaczyli Niemców idących z Nowej Wsi. Wskoczyli na rowery i odjechali do Zielonej Huty. Nikogo już tam nie było. [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-18-2025.pdf)
 
 ### Ucieczka Basi
 
-Tego samego dnia Basia i administrator Bochiński uciekali konno. Pod nim zastrzelono konia. Jej koń utopił się w bagnie. Dalej szli pieszo przez Bory Tucholskie, przez środek frontu, głodni i zmarznięci. Raz Polacy, raz Niemcy brali ich za szpiegów. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+Tego samego dnia Basia i administrator Bochiński uciekali konno. Pod nim zastrzelono konia. Jej koń utopił się w bagnie. Dalej szli pieszo przez Bory Tucholskie, przez środek frontu, głodni i zmarznięci. Raz Polacy, raz Niemcy brali ich za szpiegów. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
 ### Kwitły dalie
 
-Matka wróciła po pięciu tygodniach. Z Chojnic jechała cztery godziny na workach z nawozem, potem szła godzinę pieszo. „Wokoło domu ślicznie kwitły dalie”, zapisała. Z jadalni wypadła Basia, za nią gosposia Kaczmarkowa. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+Matka wróciła po pięciu tygodniach. Z Chojnic jechała cztery godziny na workach z nawozem, potem szła godzinę pieszo. „Wokoło domu ślicznie kwitły dalie”, zapisała. Z jadalni wypadła Basia, za nią gosposia Kaczmarkowa. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
-Majątkiem rządził już niemiecki zarządca. Był to sąsiad zza jeziora, z majątku Neuhof. Basia powiedziała matce w tajemnicy, że ten zarządca nie cierpi Hitlera. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Był im życzliwy. Gdy Basię chciano zapędzić do kopania ziemniaków, powiedział, że jest w dworze pokojówką. „Cóż to będzie za życie niby u siebie, a nie u siebie?”, pytała matka. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf)
+Majątkiem rządził już niemiecki zarządca. Był to sąsiad zza jeziora, z majątku Neuhof. Basia powiedziała matce w tajemnicy, że ten zarządca nie cierpi Hitlera. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Był im życzliwy. Gdy Basię chciano zapędzić do kopania ziemniaków, powiedział, że jest w dworze pokojówką. „Cóż to będzie za życie niby u siebie, a nie u siebie?”, pytała matka. [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf)
 
 ### Na resztkach kapusty
 
-14 października matka przywiozła z Torunia trzy najmłodsze córki. Ogrodnik wracał z targu w Chojnicach, więc usiadły na niesprzedanej kapuście. Padało, a jeden kuc nie chciał ciągnąć. Dwadzieścia cztery kilometry zajęły im cztery godziny. Podjechały od kuchni. „Byłoby ironią zajeżdżać takim pojazdem przed dwór!” [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf)
+14 października matka przywiozła z Torunia trzy najmłodsze córki. Ogrodnik wracał z targu w Chojnicach, więc usiadły na niesprzedanej kapuście. Padało, a jeden kuc nie chciał ciągnąć. Dwadzieścia cztery kilometry zajęły im cztery godziny. Podjechały od kuchni. „Byłoby ironią zajeżdżać takim pojazdem przed dwór!” [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf)
 
 ### Gosposia mówi po polsku
 
-W domu matka i córki nie mogły używać frontowych drzwi. Miały chodzić przez kuchnię, ale w kuchni nie wolno im było się zatrzymywać. Matka nazwała to małym więzieniem. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf)
+W domu matka i córki nie mogły używać frontowych drzwi. Miały chodzić przez kuchnię, ale w kuchni nie wolno im było się zatrzymywać. Matka nazwała to małym więzieniem. [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf)
 
-Gosposia umiała po niemiecku. Uparła się jednak mówić tylko po polsku i odmawiała żołnierzom jedzenia. Chcieli ją za to rozstrzelać. Uratowali ją zarządca i Basia, która dodała gosposi dziesięć lat. Matka znała tę historię od Basi, bo stało się to przed jej powrotem. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf)
+Gosposia umiała po niemiecku. Uparła się jednak mówić tylko po polsku i odmawiała żołnierzom jedzenia. Chcieli ją za to rozstrzelać. Uratowali ją zarządca i Basia, która dodała gosposi dziesięć lat. Matka znała tę historię od Basi, bo stało się to przed jej powrotem. [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf)
 
 ### Dzieci na czatach
 
-Radia nie wolno było słuchać. Baronowa włączała je, kiedy zarządca wyjeżdżał, a w salonie nie było żadnego oficera. Dzieci stały wtedy na czatach. [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-13-2024.pdf) W grudniu zarządca zamknął radio na klucz. Baronowa miała drugi klucz. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
+Radia nie wolno było słuchać. Baronowa włączała je, kiedy zarządca wyjeżdżał, a w salonie nie było żadnego oficera. Dzieci stały wtedy na czatach. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-13-2024.pdf) W grudniu zarządca zamknął radio na klucz. Baronowa miała drugi klucz. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
 
-W listopadzie gosposia sprzedała po cichu tucznika. Świnia piszczała i trzy razy wyskoczyła rzeźnikowi z wozu. „Drżeliśmy ze strachu, że cała sprawa się wyda”, zapisała baronowa. Zarządca nic nie powiedział. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
+W listopadzie gosposia sprzedała po cichu tucznika. Świnia piszczała i trzy razy wyskoczyła rzeźnikowi z wozu. „Drżeliśmy ze strachu, że cała sprawa się wyda”, zapisała baronowa. Zarządca nic nie powiedział. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
 
 ### Wigilia
 
-W grudniu Niemcy zabronili zabijać drób i pisać pamiętniki. Baronowa robiła jedno i drugie. Basia też miała pamiętnik. Zarządcy powiedziała, że go spaliła. „Gdy mnie zapyta, powiem to samo”, zapisała matka. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Po kryjomu zabito pięć kaczek i pięć indyczek. Z jeziora Niemcy wyłowili jedenaście [centnarów](https://adamzorib.github.io/czarne/slownik.html#cetnar) leszczy, czyli ponad pół tony, i wywieźli do Niemiec. Trochę ryb zostawili dworowi. W Wigilię na stole był leszcz z łazankami. „Najsmutniejsza w moim życiu i życiu mych dzieci”. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
+W grudniu Niemcy zabronili zabijać drób i pisać pamiętniki. Baronowa robiła jedno i drugie. Basia też miała pamiętnik. Zarządcy powiedziała, że go spaliła. „Gdy mnie zapyta, powiem to samo”, zapisała matka. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Po kryjomu zabito pięć kaczek i pięć indyczek. Z jeziora Niemcy wyłowili jedenaście [centnarów](https://adamzorib.github.io/czarne/slownik.html#cetnar) leszczy, czyli ponad pół tony, i wywieźli do Niemiec. Trochę ryb zostawili dworowi. W Wigilię na stole był leszcz z łazankami. „Najsmutniejsza w moim życiu i życiu mych dzieci”. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
 
 ### Dwadzieścia złotych
 
-10 stycznia 1940 roku przyszedł kapitan niemieckiej policji. Rodzina miała się wyprowadzić do dwunastej. Matka poprosiła o zwłokę. Dostała dwa dni. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-15-2024.pdf)
+10 stycznia 1940 roku przyszedł kapitan niemieckiej policji. Rodzina miała się wyprowadzić do dwunastej. Matka poprosiła o zwłokę. Dostała dwa dni. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-15-2024.pdf)
 
-12 stycznia był wielki mróz. Ludzie przychodzili się żegnać. Niektórzy chcieli zatrzymać dzieci u siebie. Jedna osadniczka proponowała pokój. Dawny szofer, Kazimierz Jaskólski, wcisnął baronowej dwadzieścia złotych. Wstydził się dać je od siebie, więc powiedział, że przysyła je gorzelany, czyli kierownik gorzelni. O dwunastej wyjechały. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-15-2024.pdf)
+12 stycznia był wielki mróz. Ludzie przychodzili się żegnać. Niektórzy chcieli zatrzymać dzieci u siebie. Jedna osadniczka proponowała pokój. Dawny szofer, Kazimierz Jaskólski, wcisnął baronowej dwadzieścia złotych. Wstydził się dać je od siebie, więc powiedział, że przysyła je gorzelany, czyli kierownik gorzelni. O dwunastej wyjechały. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-15-2024.pdf)
 
 ### Wujek Leski
 
-Barona szukało Gestapo. Ukrywał się w Warszawie jako Leski. Najmłodsza córka, Gabriela, musiała mówić do ojca „wujku”. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Do Żychc już nie wrócił. Po wojnie zajmował się tym, na czym się znał: był głównym hodowcą ziemniaka w majątku Podole Wielkie. Umarł w 1955 roku. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
+Barona szukało Gestapo. Ukrywał się w Warszawie jako Leski. Najmłodsza córka, Gabriela, musiała mówić do ojca „wujku”. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Do Żychc już nie wrócił. Po wojnie zajmował się tym, na czym się znał: był głównym hodowcą ziemniaka w majątku Podole Wielkie. Umarł w 1955 roku. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
 
 ### Leśniczy
 
-Teodor Chlebosz, ten od święta lasu, dowodził w Konarzynach oddziałem „Gryfa Pomorskiego”, tajnej polskiej organizacji. Budował bunkry. Aresztowano go w kwietniu 1944 roku. Z obozu Stutthof wrócił w marcu 1945. [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-3-2021.pdf)
+Teodor Chlebosz, ten od święta lasu, dowodził w Konarzynach oddziałem „Gryfa Pomorskiego”, tajnej polskiej organizacji. Budował bunkry. Aresztowano go w kwietniu 1944 roku. Z obozu Stutthof wrócił w marcu 1945. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-3-2021.pdf)
 
-Po wojnie nękała go z kolei polska bezpieka. Wstąpił do partii, żeby nie stracić pracy. Po dwóch latach go wyrzucono i odebrano mu broń. Umarł w 1956 roku. Miał pięćdziesiąt siedem lat. [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-3-2021.pdf)
+Po wojnie nękała go z kolei polska bezpieka. Wstąpił do partii, żeby nie stracić pracy. Po dwóch latach go wyrzucono i odebrano mu broń. Umarł w 1956 roku. Miał pięćdziesiąt siedem lat. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-3-2021.pdf)
 
 ### Linka
 
-Władysław Tyborczyk pracował na majątku od 1928 roku. W wojnę należał do „Gryfa”. Ukrywał się najpierw w lesie, potem w budynkach gospodarczych dworu. W październiku 1944 roku wydał go pracownik majątku, którego po wojnie za to ukarano. Niemiecki policjant Mazur strzelał do Tyborczyka i chybił. Potem przyłożył mu broń do głowy, ale broń się zacięła. Założono mu linkę na szyję i tak poprowadzono do Konarzyn. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
+Władysław Tyborczyk pracował na majątku od 1928 roku. W wojnę należał do „Gryfa”. Ukrywał się najpierw w lesie, potem w budynkach gospodarczych dworu. W październiku 1944 roku wydał go pracownik majątku, którego po wojnie za to ukarano. Niemiecki policjant Mazur strzelał do Tyborczyka i chybił. Potem przyłożył mu broń do głowy, ale broń się zacięła. Założono mu linkę na szyję i tak poprowadzono do Konarzyn. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
 
-Dostał wyrok śmierci, zamieniony na dożywotnie ciężkie roboty. Pracował przy umocnieniach na Helu. Gdy wkroczyła Armia Czerwona, prowadzono go z innymi do Sopotu, żeby wywieźć na Sybir. Uciekł z pomocą polskiego milicjanta i wrócił do Żychc. Został gajowym, a od 1946 do 1977 roku był listonoszem w Gdańsku. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
+Dostał wyrok śmierci, zamieniony na dożywotnie ciężkie roboty. Pracował przy umocnieniach na Helu. Gdy wkroczyła Armia Czerwona, prowadzono go z innymi do Sopotu, żeby wywieźć na Sybir. Uciekł z pomocą polskiego milicjanta i wrócił do Żychc. Został gajowym, a od 1946 do 1977 roku był listonoszem w Gdańsku. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
 
-Mazur stanął przed sądem w październiku 1961 roku. Sąd uznał, że brał udział w pięciu takich obławach. W czterech zginął człowiek, piąta to ta z Żychc. Trzy sprawy umorzono z powodu amnestii. Zostały dwie: zabicie Stefana Pałubickiego w Mielnie i próba zabicia Tyborczyka. Mazur dostał karę śmierci. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) Czy wyrok wykonano, nie wiemy.
+Mazur stanął przed sądem w październiku 1961 roku. Sąd uznał, że brał udział w pięciu takich obławach. W czterech zginął człowiek, piąta to ta z Żychc. Trzy sprawy umorzono z powodu amnestii. Zostały dwie: zabicie Stefana Pałubickiego w Mielnie i próba zabicia Tyborczyka. Mazur dostał karę śmierci. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) Czy wyrok wykonano, nie wiemy.
 
 ## 1945–1989 · Od pegeeru do instytutu ziemniaka
 
-Z majątku zrobiono gospodarstwo państwowe. Baron odszedł, ziemniaki zostały. [66](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003790_1966_018) [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
+Z majątku zrobiono gospodarstwo państwowe. Baron odszedł, ziemniaki zostały. [67](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003790_1966_018) [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
 
 ### Obóz w Żychcach
 
-Pod koniec lutego 1945 roku Niemcy bronili się na linii Zielona Huta, Żychce, Nowa Wieś. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) W 1945 roku był w Żychcach tymczasowy obóz pracy dla Niemców. Pracowała w nim Maria Bonin. W tym samym roku zmarła na tyfus. Jej grób jako jedyny ocalał na cmentarzu ewangelickim, na wzgórzu przy jeziorze. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf)
+Pod koniec lutego 1945 roku Niemcy bronili się na linii Zielona Huta, Żychce, Nowa Wieś. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) W 1945 roku był w Żychcach tymczasowy obóz pracy dla Niemców. Pracowała w nim Maria Bonin. W tym samym roku zmarła na tyfus. Jej grób jako jedyny ocalał na cmentarzu ewangelickim, na wzgórzu przy jeziorze. [65](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf)
 
 ### Śmigło na strychu
 
-W latach pięćdziesiątych rozbierano jeden z budynków gospodarczych. Na strychu leżało drewniane śmigło berlińskiej firmy Garuda, z 1915 roku. [65](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-21-2026.pdf) Skąd się tam wzięło, nie wiemy.
+W latach pięćdziesiątych rozbierano jeden z budynków gospodarczych. Na strychu leżało drewniane śmigło berlińskiej firmy Garuda, z 1915 roku. [66](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-21-2026.pdf) Skąd się tam wzięło, nie wiemy.
 
 ### Kucharka i garnki
 
-W 1955 roku pobrało się dwoje pracowników tutejszego gospodarstwa. Ona gotowała w zakładowej kuchni, on zaglądał do garnków. Tak opowiadali po pięćdziesięciu latach. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81946)
+W 1955 roku pobrało się dwoje pracowników tutejszego gospodarstwa. Ona gotowała w zakładowej kuchni, on zaglądał do garnków. Tak opowiadali po pięćdziesięciu latach. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81946)
 
-[PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) miał kiedyś 692 hektary, około siedemdziesięciu pracowników i 240 sztuk bydła. Roku wspomnienie nie podaje. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) W 1966 roku połączono go ze Stacją Hodowlano-Badawczą w Zamartem. Podlegała ona instytutowi, który zajmował się hodowlą roślin. [66](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003790_1966_018) Później w Żychcach działał Zakład Doświadczalny Ziemniaka. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672) [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3839)
+[PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) miał kiedyś 692 hektary, około siedemdziesięciu pracowników i 240 sztuk bydła. Roku wspomnienie nie podaje. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) W 1966 roku połączono go ze Stacją Hodowlano-Badawczą w Zamartem. Podlegała ona instytutowi, który zajmował się hodowlą roślin. [67](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003790_1966_018) Później w Żychcach działał Zakład Doświadczalny Ziemniaka. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672) [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3839)
 
 ### Zaczęło się od sklepu
 
-Oprócz wsi przy dworze była jeszcze druga część, dziś zwana Żychckie Osady. Powstała w 1936 roku, gdy dzielono majątek. W 1982 roku było tam trzydzieści gospodarstw. Sklepu nie było nigdy. Po chleb szło się ponad dwa kilometry. „Patrzysz, że czas w pole jechać, a w domu nie ma ani kawałka chleba”, wspominał gospodarz. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
+Oprócz wsi przy dworze była jeszcze druga część, dziś zwana Żychckie Osady. Powstała w 1936 roku, gdy dzielono majątek. W 1982 roku było tam trzydzieści gospodarstw. Sklepu nie było nigdy. Po chleb szło się ponad dwa kilometry. „Patrzysz, że czas w pole jechać, a w domu nie ma ani kawałka chleba”, wspominał gospodarz. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
 
-Jesienią 1981 roku mieszkańcy zwołali zebranie. Postanowili zbudować sklep sami. Młodzi dodali, że obok będzie świetlica. Jeszcze przed zimą w jeden dzień wykopano i zalano fundamenty. Każdy przepracował średnio dwanaście dni. Najlepszy murarz dał czterdzieści, choć budował wtedy własny dom. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
+Jesienią 1981 roku mieszkańcy zwołali zebranie. Postanowili zbudować sklep sami. Młodzi dodali, że obok będzie świetlica. Jeszcze przed zimą w jeden dzień wykopano i zalano fundamenty. Każdy przepracował średnio dwanaście dni. Najlepszy murarz dał czterdzieści, choć budował wtedy własny dom. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
 
-Otwarcie zapowiedziano na lipcowe święto. Dziesięć dni wcześniej przyjechali goście z województwa. Zobaczyli gołe mury i wątpili, że to się uda. Udało się, bo pracowano też nocami. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672) Gazeta z 1985 roku podaje daty o rok wcześniejsze. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398)
+Otwarcie zapowiedziano na lipcowe święto. Dziesięć dni wcześniej przyjechali goście z województwa. Zobaczyli gołe mury i wątpili, że to się uda. Udało się, bo pracowano też nocami. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672) Gazeta z 1985 roku podaje daty o rok wcześniejsze. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398)
 
 ### Lista sklepowej
 
-W 1982 roku w sklepach brakowało wielu rzeczy. Sklepowa miała listę z nazwiskami i zaznaczała, kto już coś dostał. „W ten sposób dzielę w miarę równo”, mówiła. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
+W 1982 roku w sklepach brakowało wielu rzeczy. Sklepowa miała listę z nazwiskami i zaznaczała, kto już coś dostał. „W ten sposób dzielę w miarę równo”, mówiła. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
 
-Nie wszystko się jednak udało. Trzy lata później jeden z rolników w Osadach wciąż nosił wodę. Obiecany wodociąg miał iść najpierw do innych wsi. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3405)
+Nie wszystko się jednak udało. Trzy lata później jeden z rolników w Osadach wciąż nosił wodę. Obiecany wodociąg miał iść najpierw do innych wsi. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3405)
 
 ## Od 1990 roku · Dwór na przystanku
 
-W 2021 roku Żychce miały 361 mieszkańców, o piętnastu mniej niż w 2002. [75](https://www.polskawliczbach.pl/wies_Zychce)
+W 2021 roku Żychce miały 361 mieszkańców, o piętnastu mniej niż w 2002. [76](https://www.polskawliczbach.pl/wies_Zychce)
 
 ### Szesnaście tysięcy prosiąt
 
-Pod koniec 2001 roku firma Poldanor chciała zbudować koło Żychc fermę na szesnaście tysięcy prosiąt. Mieszkańcy gminy bali się smrodu i skażenia wód gruntowych. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71648) [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649) Protestowała też sąsiednia gmina Chojnice. Jej wójt mówił o „śmierdzącym pomniku XXI wieku”. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649) W Garbku petycję przeciw fermie podpisali prawie wszyscy dorośli. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390) Jak skończył się spór, jeszcze nie ustaliliśmy.
+Pod koniec 2001 roku firma Poldanor chciała zbudować koło Żychc fermę na szesnaście tysięcy prosiąt. Mieszkańcy gminy bali się smrodu i skażenia wód gruntowych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71648) [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649) Protestowała też sąsiednia gmina Chojnice. Jej wójt mówił o „śmierdzącym pomniku XXI wieku”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649) W Garbku petycję przeciw fermie podpisali prawie wszyscy dorośli. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390) Jak skończył się spór, jeszcze nie ustaliliśmy.
 
 ### Rury i lampy
 
-W 2021 roku gmina dostała pieniądze na wymianę 769 metrów starych rur wodociągowych. [77](https://www.konarzyny.pl/inwestycje/przebudowa-glownego-wodociagu-zasislajacego-miescowosc-zychce-odtworzenie-nawierzchni-chodnika-po-wykonaniu-robot-budowa-punktu-czerpania-wody-do-celow-p-poz/) Dostała też pieniądze na lampy, we wsi i przy ścieżce rowerowej do Osad. [78](https://www.konarzyny.pl/inwestycje/budowa-oswietlenia-ulicznego-z-miejscowosci-zychce-oraz-oswietlenia-sciezki-rowerowej-do-miejscowosci-zychckie-osady/) Były to pieniądze dla miejsc, w których zlikwidowano pegeery. [77](https://www.konarzyny.pl/inwestycje/przebudowa-glownego-wodociagu-zasislajacego-miescowosc-zychce-odtworzenie-nawierzchni-chodnika-po-wykonaniu-robot-budowa-punktu-czerpania-wody-do-celow-p-poz/)
+W 2021 roku gmina dostała pieniądze na wymianę 769 metrów starych rur wodociągowych. [78](https://www.konarzyny.pl/inwestycje/przebudowa-glownego-wodociagu-zasislajacego-miescowosc-zychce-odtworzenie-nawierzchni-chodnika-po-wykonaniu-robot-budowa-punktu-czerpania-wody-do-celow-p-poz/) Dostała też pieniądze na lampy, we wsi i przy ścieżce rowerowej do Osad. [79](https://www.konarzyny.pl/inwestycje/budowa-oswietlenia-ulicznego-z-miejscowosci-zychce-oraz-oswietlenia-sciezki-rowerowej-do-miejscowosci-zychckie-osady/) Były to pieniądze dla miejsc, w których zlikwidowano pegeery. [78](https://www.konarzyny.pl/inwestycje/przebudowa-glownego-wodociagu-zasislajacego-miescowosc-zychce-odtworzenie-nawierzchni-chodnika-po-wykonaniu-robot-budowa-punktu-czerpania-wody-do-celow-p-poz/)
 
 ### Przystanek z baronem
 
-W 2024 roku ściany dwóch przystanków wyklejono zdjęciami. Jest na nich dawny dwór Lerchenfeldów, park i jezioro. Obok jest informacja o instytucie ziemniaka. We wrześniu w świetlicy opowiadano o historii wsi. [76](https://www.konarzyny.pl/inwestycje/2024-aktywne-solectwo-pomorskie/)
+W 2024 roku ściany dwóch przystanków wyklejono zdjęciami. Jest na nich dawny dwór Lerchenfeldów, park i jezioro. Obok jest informacja o instytucie ziemniaka. We wrześniu w świetlicy opowiadano o historii wsi. [77](https://www.konarzyny.pl/inwestycje/2024-aktywne-solectwo-pomorskie/)
 
 ### „Szkoda o tym mówić”
 
-W 2016 roku Gabriela Niemojowska, najmłodsza córka barona, wspominała Żychce w swoim mieszkaniu w Sopocie. Ojciec zabrał ją raz na jezioro i złapał wielkiego suma. Kilka lat wcześniej pojechała zobaczyć dom. „Ruina i błoto w koło, nawet tego wielkiego komina już nie było”. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Zmarła w 2022 roku. [82](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
+W 2016 roku Gabriela Niemojowska, najmłodsza córka barona, wspominała Żychce w swoim mieszkaniu w Sopocie. Ojciec zabrał ją raz na jezioro i złapał wielkiego suma. Kilka lat wcześniej pojechała zobaczyć dom. „Ruina i błoto w koło, nawet tego wielkiego komina już nie było”. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Zmarła w 2022 roku. [83](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
 
 ### Czego nie wiemy
 
-Nie wiemy, kiedy zbudowano dwór ani co z niego dziś zostało. Gazeta z 1937 roku pisała, że dwór ma ponad trzysta lat, ale nie podała dowodu. [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792) Nie wiemy, gdzie stała szkoła i kiedy ją zamknięto. Jej kronika się zachowała, ale jeszcze jej nie czytaliśmy. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Nie znamy nazwisk wszystkich osadników z 1936 roku. Nie znaleźliśmy też umowy, na mocy której Heros von Borcke kupił majątek. W 1893 roku wydał książkę, w której opisał wizytę księcia. Znamy ją tylko z artykułu. [80](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+Nie wiemy, kiedy zbudowano dwór ani co z niego dziś zostało. Gazeta z 1937 roku pisała, że dwór ma ponad trzysta lat, ale nie podała dowodu. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792) Nie wiemy, gdzie stała szkoła i kiedy ją zamknięto. Jej kronika się zachowała, ale jeszcze jej nie czytaliśmy. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Nie znamy nazwisk wszystkich osadników z 1936 roku. Nie znaleźliśmy też umowy, na mocy której Heros von Borcke kupił majątek. W 1893 roku wydał książkę, w której opisał wizytę księcia. Znamy ją tylko z artykułu. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
 ## Kalendarium
 
@@ -400,73 +404,73 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **12 VI 1866** — Pierwszy termin sprzedaży majątku. [18](https://www.digitale-sammlungen.de/de/view/bsb10486491?page=190)
 
-**1867** — Heros von Borcke kupuje Żychce. [20](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+**1867** — Heros von Borcke kupuje Żychce. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
-**7 IX 1875** — Książę Fryderyk Karol w gościnie u Borckego. [80](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+**7 IX 1875** — Książę Fryderyk Karol w gościnie u Borckego. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
-**20 X 1876** — Dzięgiel głosuje w Żychcach. [28](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=984)
+**20 X 1876** — Dzięgiel głosuje w Żychcach. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=984)
 
-**IV 1878** — Borcke w zarządzie prowincji. [25](https://www.digitale-sammlungen.de/de/view/bsb11364465?page=53)
+**IV 1878** — Borcke w zarządzie prowincji. [26](https://www.digitale-sammlungen.de/de/view/bsb11364465?page=53)
 
-**około 1880** — Constantin von Petersdorff kupuje majątek. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
+**około 1880** — Constantin von Petersdorff kupuje majątek. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
 
-**15 XI 1886** — Palacz Kujawski przysięga fałszywie. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689363/page/n1/mode/1up)
+**15 XI 1886** — Palacz Kujawski przysięga fałszywie. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689363/page/n1/mode/1up)
 
-**1887** — Szkoła ewangelicka ma 58 uczniów, uczy Ernst Gohr. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+**1887** — Szkoła ewangelicka ma 58 uczniów, uczy Ernst Gohr. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
-**28 II 1893** — Ogłoszenie o drodze, którą gospodarz chce zaorać. [35](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=177)
+**28 II 1893** — Ogłoszenie o drodze, którą gospodarz chce zaorać. [36](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=177)
 
-**1894** — Muzeum pisze o wypchanych zwierzętach dla szkoły. [36](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301)
+**1894** — Muzeum pisze o wypchanych zwierzętach dla szkoły. [37](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301)
 
-**17 VI 1900** — Napad na sklep w Konarzynach. Wśród skazanych dwaj ludzie z Żychc. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
+**17 VI 1900** — Napad na sklep w Konarzynach. Wśród skazanych dwaj ludzie z Żychc. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
 
-**1 XII 1905** — Spis pyta o język. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
+**1 XII 1905** — Spis pyta o język. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
 
-**3 XII 1918** — Umiera major Adolf von Petersdorff. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
+**3 XII 1918** — Umiera major Adolf von Petersdorff. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
 
-**III 1920** — Komisja przyznaje Żychce Polsce. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+**III 1920** — Komisja przyznaje Żychce Polsce. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
-**1922** — Majątek kupuje Tadeusz Lerchenfeld. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
+**1922** — Majątek kupuje Tadeusz Lerchenfeld. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
 
-**4 III 1925** — Wojewoda w dworze, potem w Konarzynach. [46](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
+**4 III 1925** — Wojewoda w dworze, potem w Konarzynach. [47](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
 
-**1 XII 1925** — Szkoła ma 62 dzieci i dwóch nauczycieli. [47](https://polona.pl/preview/57566861-a888-42e8-a21e-d64af1b670f9)
+**1 XII 1925** — Szkoła ma 62 dzieci i dwóch nauczycieli. [48](https://polona.pl/preview/57566861-a888-42e8-a21e-d64af1b670f9)
 
-**17 IX 1932** — Czarna Róża szuka Stokrotki. [50](https://polona.pl/preview/3199e826-dad9-4cc2-ae5c-20a3c887e653)
+**17 IX 1932** — Czarna Róża szuka Stokrotki. [51](https://polona.pl/preview/3199e826-dad9-4cc2-ae5c-20a3c887e653)
 
-**28 V 1933** — Święto lasu. [51](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_034_234_123_HD_011_216918)
+**28 V 1933** — Święto lasu. [52](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_034_234_123_HD_011_216918)
 
-**1936** — Z podziału majątku powstają Żychckie Osady. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
+**1936** — Z podziału majątku powstają Żychckie Osady. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
 
-**23 XII 1937** — Dziennikarz jedzie wzdłuż granicy. [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
+**23 XII 1937** — Dziennikarz jedzie wzdłuż granicy. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
 
-**28 XI 1938** — Zebranie Spółki Wodnej. [53](https://polona.pl/preview/3dc4e35a-7ec8-48ad-8bc8-ea1daefa2063)
+**28 XI 1938** — Zebranie Spółki Wodnej. [54](https://polona.pl/preview/3dc4e35a-7ec8-48ad-8bc8-ea1daefa2063)
 
-**24 VIII 1939** — Dzieci wyjeżdżają na kufrach. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+**24 VIII 1939** — Dzieci wyjeżdżają na kufrach. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
-**1 IX 1939** — Basia ucieka konno. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+**1 IX 1939** — Basia ucieka konno. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
-**14 X 1939** — Baronowa przywozi dzieci do domu. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf)
+**14 X 1939** — Baronowa przywozi dzieci do domu. [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf)
 
-**12 I 1940** — Rodzina musi opuścić dwór. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-15-2024.pdf)
+**12 I 1940** — Rodzina musi opuścić dwór. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-15-2024.pdf)
 
-**17 IV 1944** — Niemcy aresztują leśniczego Chlebosza. [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-3-2021.pdf)
+**17 IV 1944** — Niemcy aresztują leśniczego Chlebosza. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-3-2021.pdf)
 
-**3 X 1944** — Niemcy chwytają Władysława Tyborczyka. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
+**3 X 1944** — Niemcy chwytają Władysława Tyborczyka. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
 
-**28 II 1945** — Front koło Żychc. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+**28 II 1945** — Front koło Żychc. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
-**14 VII 1955** — Umiera Tadeusz Lerchenfeld. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
+**14 VII 1955** — Umiera Tadeusz Lerchenfeld. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
 
-**30 X 1961** — Sąd skazuje policjanta Mazura na śmierć. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
+**30 X 1961** — Sąd skazuje policjanta Mazura na śmierć. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
 
-**1966** — PGR połączony ze stacją w Zamartem. [66](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003790_1966_018)
+**1966** — PGR połączony ze stacją w Zamartem. [67](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003790_1966_018)
 
-**VII 1982** — Otwarcie sklepu w Osadach. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
+**VII 1982** — Otwarcie sklepu w Osadach. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
 
-**XII 2001** — Protest przeciw fermie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649)
+**XII 2001** — Protest przeciw fermie. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649)
 
-**2024** — Zdjęcia dworu i parku na przystankach. [76](https://www.konarzyny.pl/inwestycje/2024-aktywne-solectwo-pomorskie/)
+**2024** — Zdjęcia dworu i parku na przystankach. [77](https://www.konarzyny.pl/inwestycje/2024-aktywne-solectwo-pomorskie/)
 
 ## Liczby, nazwy, osoby
 
@@ -476,15 +480,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1867 | 570 | Podano przy spisie z 1871 roku. [40](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
-| 1871 | 545 | 56 domów. W samych Żychcach 264 osoby w 26 domach. [40](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
-| 1885 | 535 | 382 katolików, 153 ewangelików. [41](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) |
-| 1895 | 571 | 403 katolików, 168 ewangelików. [42](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
-| 1905 | 588 | 460 katolików, 128 ewangelików. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
-| 1910 | 619 | 384 osoby z językiem polskim, 235 z niemieckim. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) |
-| 1921 | 561 | 535 katolików, 26 ewangelików. Sam dwór z folwarkiem i cegielnią: 317 osób. [45](https://archive.org/details/skorowidzmiejsco11pola) |
-| 2002 | 376 | Spis powszechny. [75](https://www.polskawliczbach.pl/wies_Zychce) |
-| 2021 | 361 | Spis powszechny. [75](https://www.polskawliczbach.pl/wies_Zychce) |
+| 1867 | 570 | Podano przy spisie z 1871 roku. [41](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
+| 1871 | 545 | 56 domów. W samych Żychcach 264 osoby w 26 domach. [41](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
+| 1885 | 535 | 382 katolików, 153 ewangelików. [42](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) |
+| 1895 | 571 | 403 katolików, 168 ewangelików. [43](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
+| 1905 | 588 | 460 katolików, 128 ewangelików. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
+| 1910 | 619 | 384 osoby z językiem polskim, 235 z niemieckim. [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) |
+| 1921 | 561 | 535 katolików, 26 ewangelików. Sam dwór z folwarkiem i cegielnią: 317 osób. [46](https://archive.org/details/skorowidzmiejsco11pola) |
+| 2002 | 376 | Spis powszechny. [76](https://www.polskawliczbach.pl/wies_Zychce) |
+| 2021 | 361 | Spis powszechny. [76](https://www.polskawliczbach.pl/wies_Zychce) |
 
 ### Imiona i nazwiska
 
@@ -582,11 +586,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Gdzie szukać śladów rodziny?
 
-Szukaj zestawu *Sichts, Kreis Schlochau*. W starszych papierach są też formy *Zychce*, *Sichtz* i *Szickczie*. Po kaszubsku wieś to *Żëchce*. [84](https://www.openstreetmap.org/#map=15/53.8451/17.3587)
+Szukaj zestawu *Sichts, Kreis Schlochau*. W starszych papierach są też formy *Zychce*, *Sichtz* i *Szickczie*. Po kaszubsku wieś to *Żëchce*. [85](https://www.openstreetmap.org/#map=15/53.8451/17.3587)
 
-W Żychcach był urząd stanu cywilnego. W 1874 roku prowadził go Heros von Borcke. [23](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) Katolicy należeli do parafii w [Konarzynach](https://adamzorib.github.io/konarzyny/), ewangelicy do [Sąpolna](https://adamzorib.github.io/sapolno/). [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) Do dóbr liczono też osady, między innymi Rowistę, Popielewo, Kępinę i Jonki. [45](https://archive.org/details/skorowidzmiejsco11pola) Gdzie dziś leżą księgi, najlepiej zapytać w archiwum i w parafii.
+W Żychcach był urząd stanu cywilnego. W 1874 roku prowadził go Heros von Borcke. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) Katolicy należeli do parafii w [Konarzynach](https://adamzorib.github.io/konarzyny/), ewangelicy do [Sąpolna](https://adamzorib.github.io/sapolno/). [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) Do dóbr liczono też osady, między innymi Rowistę, Popielewo, Kępinę i Jonki. [46](https://archive.org/details/skorowidzmiejsco11pola) Gdzie dziś leżą księgi, najlepiej zapytać w archiwum i w parafii.
 
-Wspólne dla wszystkich miejscowości pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [86](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich miejscowości pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [87](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -598,35 +602,35 @@ Dotknij punktu na mapie, aby poznać jego związek z Żychcami. Możesz przeł�
 
 ### Żychce (Sichts)
 
-W 1905 roku 588 mieszkańców razem z osadami. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
+W 1905 roku 588 mieszkańców razem z osadami. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
 
 ### Jezioro Życheckie (Sichtser See)
 
-W grudniu 1939 roku Niemcy wyłowili stąd jedenaście centnarów leszczy. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
+W grudniu 1939 roku Niemcy wyłowili stąd jedenaście centnarów leszczy. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
 
 ### Konarzyny (Groß Konarczyn)
 
-Parafia i gmina. Baron z Żychc był tu wójtem. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
+Parafia i gmina. Baron z Żychc był tu wójtem. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
 
 ### Żychckie Osady ()
 
-Osada powstała w 1936 roku z podziału majątku. W 1982 roku miała trzydzieści gospodarstw. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
+Osada powstała w 1936 roku z podziału majątku. W 1982 roku miała trzydzieści gospodarstw. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
 
 ### Zielona Huta (Grünhütte)
 
-1 września 1939 roku strażnik graniczny i żołnierze przyjechali tu na rowerach. Nikogo już nie zastali. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-18-2025.pdf)
+1 września 1939 roku strażnik graniczny i żołnierze przyjechali tu na rowerach. Nikogo już nie zastali. [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-18-2025.pdf)
 
 ### Dzięgiel (Dziengel)
 
-W 1876 roku mieszkańcy musieli głosować w Żychcach. Komisja sejmu w Berlinie uznała potem, że to było niezgodne z przepisami. [28](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=984)
+W 1876 roku mieszkańcy musieli głosować w Żychcach. Komisja sejmu w Berlinie uznała potem, że to było niezgodne z przepisami. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=984)
 
 ### Zielona Chocina (Grünchotzen)
 
-W 1938 roku w lokalu Brewki zebrała się Spółka Wodna. [53](https://polona.pl/preview/3dc4e35a-7ec8-48ad-8bc8-ea1daefa2063)
+W 1938 roku w lokalu Brewki zebrała się Spółka Wodna. [54](https://polona.pl/preview/3dc4e35a-7ec8-48ad-8bc8-ea1daefa2063)
 
 ### Rowista (Rowista)
 
-Osada, która należała do dóbr. W 1921 roku miała 83 mieszkańców. [45](https://archive.org/details/skorowidzmiejsco11pola)
+Osada, która należała do dóbr. W 1921 roku miała 83 mieszkańców. [46](https://archive.org/details/skorowidzmiejsco11pola)
 
 ### Sąpolno (Sampohl)
 
@@ -634,9 +638,9 @@ Stąd w 1326 roku szło się drogą do Żychc. [1](https://polona.pl/preview/a
 
 ### Nowa Wieś (Neuguth)
 
-Po 1920 roku leżała już w Niemczech. Stąd szli żołnierze 1 września 1939 roku. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-18-2025.pdf)
+Po 1920 roku leżała już w Niemczech. Stąd szli żołnierze 1 września 1939 roku. [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-18-2025.pdf)
 
-**Kroniki okolicy** [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Polnica](https://adamzorib.github.io/polnica/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Rudniki](https://adamzorib.github.io/rudniki/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Żychce na mapie z 1940 roku
 
@@ -644,29 +648,29 @@ Idziemy znad jeziora, przez dwór, na skrzyżowanie. Część miejsc może być 
 
 ### Dawna granica ()
 
-Linia z kresek i kropek na lewym skraju mapy. Od 1920 roku za nią były Niemcy. [83](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
+Linia z kresek i kropek na lewym skraju mapy. Od 1920 roku za nią były Niemcy. [84](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
 
 ### Jezioro (Sichtser See)
 
-W 1937 roku łowiono tu węgorza, leszcza, sandacza i sieję. [52](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
+W 1937 roku łowiono tu węgorza, leszcza, sandacza i sieję. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
 
 ### Dwór i podwórze ()
 
-Długie budynki wokół podwórza, obok park. [83](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) W październiku 1939 roku matka z córkami podjechała tu od kuchni. [57](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf)
+Długie budynki wokół podwórza, obok park. [84](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) W październiku 1939 roku matka z córkami podjechała tu od kuchni. [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf)
 
 ### Skrzyżowanie ()
 
-Tu schodzą się drogi z Konarzyn, z lasu i z Osad. [83](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
+Tu schodzą się drogi z Konarzyn, z lasu i z Osad. [84](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
 
 ## Sichts im Kreis Schlochau
 
 Żychce, deutsch Sichts, wird 1326 als Dorf „Zychcza“ an der Grenze der Güter Sampohl und Konarzyn erwähnt. [1](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) 1570 zahlten zehn adlige Besitzer Steuern, acht von ihnen nannten sich nach dem Dorf. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573) 1644 übergab der Schlochauer Hauptmann Jakob Weiher dem Michael Schüdig einen abgebrannten Krug „in dem dorffe Sigze“. [8](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-1867 kaufte Heros von Borcke das Gut. Er hatte im Amerikanischen Bürgerkrieg auf der Seite der Südstaaten gekämpft. [20](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Um 1880 folgte die Familie von Petersdorff. [59](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) 1920 kam Sichts zu Polen, die Grenze verlief am Westufer des Sees. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) [83](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) 1922 erwarb Baron Tadeusz Lerchenfeld das Gut. [54](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) Seine Frau Maria beschrieb in ihrem Tagebuch den Herbst 1939 und die Vertreibung am 12. Januar 1940. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-15-2024.pdf)
+1867 kaufte Heros von Borcke das Gut. Er hatte im Amerikanischen Bürgerkrieg auf der Seite der Südstaaten gekämpft. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Um 1880 folgte die Familie von Petersdorff. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) 1920 kam Sichts zu Polen, die Grenze verlief am Westufer des Sees. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) [84](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) 1922 erwarb Baron Tadeusz Lerchenfeld das Gut. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) Seine Frau Maria beschrieb in ihrem Tagebuch den Herbst 1939 und die Vertreibung am 12. Januar 1940. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-15-2024.pdf)
 
-Einwohner des Gutsbezirks: 545 im Jahr 1871, 588 im Jahr 1905 und 619 im Jahr 1910. [40](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) 1905 sprachen 331 Polnisch und 256 Deutsch. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
+Einwohner des Gutsbezirks: 545 im Jahr 1871, 588 im Jahr 1905 und 619 im Jahr 1910. [41](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) 1905 sprachen 331 Polnisch und 256 Deutsch. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
 
-Zur Familienforschung: Standesamt Sichts, katholische Pfarrei Konarzyn, evangelische Pfarrei Sampohl. [23](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
+Zur Familienforschung: Standesamt Sichts, katholische Pfarrei Konarzyn, evangelische Pfarrei Sampohl. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
 
 ## Źródła i opracowania
 
@@ -729,206 +733,212 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 19. [Königlich Preußischer Staats-Anzeiger, 14 II 1867](https://www.digitale-sammlungen.de/de/view/bsb10486498?page=638) · DE  
    „Nothwendiger Verkauf”: dobra Sichts nr 2 i gospodarstwo nr 11 mają iść pod młotek 27 VI 1867 dla podziału spadku. — Odczyt ze skanu · XII 2026
 
-20. [„Osorya” nr 2/2021, artykuł o Herosie von Borcke](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) · PL  
+20. [Königlich Preußischer Staats-Anzeiger, 28 VII 1866, lista strat](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=154) · DE  
+   „Musk. Adam Roschek aus Sichts”, rana głowy. — Odczyt ze skanu · XII 2026
+
+21. [„Osorya” nr 2/2021, artykuł o Herosie von Borcke](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) · PL  
    S. 1–2: kupno Żychc w 1867 roku, 1653,30 ha, sprzedaż Petersdorffom po śmierci ojca w 1878 roku. — Opracowanie wtórne · odczyt XII 2026
 
-21. [Nationalzeitung (Berlin), III kwartał 1867](https://www.digitale-sammlungen.de/de/view/bsb10932793?page=1045) · DE  
+22. [Nationalzeitung (Berlin), III kwartał 1867](https://www.digitale-sammlungen.de/de/view/bsb10932793?page=1045) · DE  
    „Hr. Rittmeister a. D. Heros v. Borcke mit Frl. Magdalena Honig (Sichts–Gralow)”. Dnia numeru nie ustalono. — Odczyt ze skanu · XII 2026
 
-22. [Militär-Wochenblatt, 2 X 1867](https://www.digitale-sammlungen.de/de/view/bsb10526059?page=632) · DE  
+23. [Militär-Wochenblatt, 2 X 1867](https://www.digitale-sammlungen.de/de/view/bsb10526059?page=632) · DE  
    Zawarte małżeństwa: „Frl. Magdalena Honig mit dem Rittm. a. D. v. Borcke (Sichts)”. — Odczyt ze skanu · XII 2026
 
-23. [Amtsblatt für den Regierungsbezirk Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) · DE  
+24. [Amtsblatt für den Regierungsbezirk Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404) · DE  
    Okręg 26 Sichts: urzędnikiem stanu cywilnego jest wójt i właściciel dóbr v. Borcke, zastępcą rachmistrz Klaucke. Zmiana zastępcy w 1875: bsb11313993, obraz 187 (tekst maszynowy). — Odczyt ze skanu · XII 2026
 
-24. [Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder, 1877](https://www.digitale-sammlungen.de/de/view/bsb11355752?page=184) · DE  
+25. [Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder, 1877](https://www.digitale-sammlungen.de/de/view/bsb11355752?page=184) · DE  
    Lista członków: „Rittmeister v. Borcke auf Sichts. Honig auf Sampohl”. — Odczyt ze skanu · XII 2026
 
-25. [Verhandlungen des Westpreußischen Provinzial-Landtages, 1878](https://www.digitale-sammlungen.de/de/view/bsb11364465?page=53) · DE  
+26. [Verhandlungen des Westpreußischen Provinzial-Landtages, 1878](https://www.digitale-sammlungen.de/de/view/bsb11364465?page=53) · DE  
    Pierwszy sejmik Prus Zachodnich, 9–13 IV 1878: „Herr von Borcke-Sichts” wybrany do dziewięcioosobowego wydziału prowincji (Provinzial-Ausschuss), wybór przyjął. Powtórzone w sprawozdaniu z 1879 roku: bsb11382150, obraz 196. — Odczyt ze skanu · XII 2026
 
-26. [Amtsblatt für den Regierungsbezirk Marienwerder, 1880](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=222) · DE  
+27. [Amtsblatt für den Regierungsbezirk Marienwerder, 1880](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=222) · DE  
    Ogłoszenie z Gdańska z 6 IV 1880: posłowie prowincjonalni, którzy ubyli od marca 1879 do marca 1880. Człuchów: v. Borcke, Sichts; w jego miejsce v. Münchow, Gotzkau. — Odczyt ze skanu · XII 2026
 
-27. [Deutsches Adelsblatt, 1885](https://www.digitale-sammlungen.de/de/view/bsb11499992?page=282) · DE  
+28. [Deutsches Adelsblatt, 1885](https://www.digitale-sammlungen.de/de/view/bsb11499992?page=282) · DE  
    „Frl. Tony Honig mit dem Rittmeister a. D. Hrn. Heros v. Borcke-Giesenbrügge, Gralow”. — Odczyt ze skanu · XII 2026
 
-28. [Pruska Izba Deputowanych, druk nr 283, sprawozdanie komisji wyborczej z 15 III 1878](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=984) · DE  
+29. [Pruska Izba Deputowanych, druk nr 283, sprawozdanie komisji wyborczej z 15 III 1878](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=984) · DE  
    Obrazy 984–985 (s. 21): komisja uznaje wybór elektorów w okręgach 21 (Sichts) i 46 za nieważny; obraz 986 (tekst maszynowy): mandaty posłów utrzymane, wniosek o poprawę okręgów. Protest i odpowiedź landrata: obrazy 976 i 980 (tekst maszynowy). — Odczyt ze skanu · XII 2026
 
-29. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) · DE  
+30. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) · DE  
    S. 119, nr 31: „Sichts. 1klass. evang. Schule, 1 Lehrer, 58 Schüler”, patron Honig z Sąpolna, nauczyciel Ernst Gohr. — Odczyt ze skanu · XII 2026
 
-30. [Amtsblatt für den Regierungsbezirk Marienwerder, 1888](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=209) · DE  
+31. [Amtsblatt für den Regierungsbezirk Marienwerder, 1888](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=209) · DE  
    Gohr zastępcą urzędnika stanu cywilnego w miejsce zmarłego nauczyciela Marundego. — Odczyt ze skanu · XII 2026
 
-31. [Die Presse (Toruń), nr 218, IX 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533) · DE  
+32. [Die Presse (Toruń), nr 218, IX 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533) · DE  
    Odejście na emeryturę nauczyciela Gohra, dawniej w Sichts i Groß Konarzyn: praca o drodze burz, muzeum, czaszka tura znad Chociny. — Tekst rozpoznany maszynowo · XII 2026
 
-32. [Danziger Zeitung, nr 16451, 12 V 1887](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689363/page/n1/mode/1up) · DE  
+33. [Danziger Zeitung, nr 16451, 12 V 1887](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689363/page/n1/mode/1up) · DE  
    „[Schwurgericht]”: palacz Kujawski i gorzelnik Zube z Sichts skazani za krzywoprzysięstwo. — Odczyt ze skanu · XII 2026
 
-33. [Ergebnisse der Niederschlags-Beobachtungen im Jahre 1892, Berlin 1894](https://www.digitale-sammlungen.de/de/view/bsb11521874?page=42) · DE  
+34. [Ergebnisse der Niederschlags-Beobachtungen im Jahre 1892, Berlin 1894](https://www.digitale-sammlungen.de/de/view/bsb11521874?page=42) · DE  
    Stacja opadowa Sichts, 155 m, obserwator „Rittergutspächter Reichenau”. W tomie obserwacji wydanym w 1892 roku (bsb11521842, obraz 26) zapisany jako „Rittergutsbesitzer”. — Odczyt ze skanu · XII 2026
 
-34. [Ergebnisse der Niederschlags-Beobachtungen in den Jahren 1895 und 1896, Berlin 1899](https://www.digitale-sammlungen.de/de/view/bsb11795961?page=57) · DE  
+35. [Ergebnisse der Niederschlags-Beobachtungen in den Jahren 1895 und 1896, Berlin 1899](https://www.digitale-sammlungen.de/de/view/bsb11795961?page=57) · DE  
    S. LIII: stacja opadowa Sichts, 155 m, działa od października 1889 roku, obserwator „Lehrer Gohr”. Podano stronę tylko dla 1895 roku. — Odczyt ze skanu · XII 2026
 
-35. [Amtsblatt für den Regierungsbezirk Marienwerder, 1893](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=177) · DE  
+36. [Amtsblatt für den Regierungsbezirk Marienwerder, 1893](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=177) · DE  
    Ogłoszenie o drodze z Niepszczołąga do Zielonej Chociny, Sichts, 28 II 1893, „Der Amtsvorsteher. Reichenau”. — Odczyt ze skanu · XII 2026
 
-36. [Verhandlungen des Westpreußischen Provinzial-Landtages, 17, 1894: sprawozdanie muzeum w Gdańsku](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301) · DE  
+37. [Verhandlungen des Westpreußischen Provinzial-Landtages, 17, 1894: sprawozdanie muzeum w Gdańsku](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301) · DE  
    S. 187: szkoły ludowe, które „w tym roku” dostały wypchane zwierzęta, wśród nich „Sichts bei Gr. Konarczyn”. — Odczyt ze skanu · XII 2026
 
-37. [Westpreussisches Güter-Adressbuch, 1903](https://archive.org/details/WestPrussia-AddressBooks) · DE  
+38. [Westpreussisches Güter-Adressbuch, 1903](https://archive.org/details/WestPrussia-AddressBooks) · DE  
    S. 146–147: Sichts, 1000 ha, gorzelnia i cegielnia; właściciel Constantin v. Petersdorff z Buddendorfu, na miejscu Adolf v. Petersdorff. — Tekst rozpoznany maszynowo · XII 2026
 
-38. [Thorner Zeitung, nr 247, 21 X 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) · DE  
+39. [Thorner Zeitung, nr 247, 21 X 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) · DE  
    Proces o zajścia w Konarzynach 17 VI 1900: robotnik Adam Rokowski z Sichts i Walter Ziemer z cegielni Sichts. — Tekst rozpoznany maszynowo · XII 2026
 
-39. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+40. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks pruskich list strat z miejscem Sichts, powiat Schlochau. Indeks, nie skan; data to data listy. — Sprawdzono ze źródłem · XII 2026
 
-40. [Gemeinden und Gutsbezirke des Preussischen Staats, spis z 1 XII 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
+41. [Gemeinden und Gutsbezirke des Preussischen Staats, spis z 1 XII 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
    Nr 172, obszar dworski Sichts: 545 osób, w 1867 roku 570. — Odczyt ze skanu · XII 2026
 
-41. [Gemeindelexikon, Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) · DE  
+42. [Gemeindelexikon, Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) · DE  
    Nr 136 (obrazy 178–179): 535 osób, 153 ewangelików, 382 katolików, 2757 ha. — Odczyt ze skanu · XII 2026
 
-42. [Gemeindelexikon, Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) · DE  
+43. [Gemeindelexikon, Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) · DE  
    Nr 136 (obrazy 178–179): 571 osób, 168 ewangelików, 403 katolików, 2131,7 ha. — Odczyt ze skanu · XII 2026
 
-43. [Gemeindelexikon, Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) · DE  
+44. [Gemeindelexikon, Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) · DE  
    S. 116–117, nr 138: 588 osób; 128 ewangelików, wszyscy z językiem niemieckim; 460 katolików: 128 niemiecki, 331 polski, 1 dwa języki. — Odczyt ze skanu · XII 2026
 
-44. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) · DE  
+45. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) · DE  
    Nr 138 (n65–n66): 619 osób, 235 z językiem niemieckim, 384 z polskim, kaszubskiego nie zapisano. — Odczyt ze skanu · XII 2026
 
-45. [Skorowidz miejscowości Rzeczypospolitej Polskiej, t. XI: Województwo pomorskie, 1926](https://archive.org/details/skorowidzmiejsco11pola) · PL  
+46. [Skorowidz miejscowości Rzeczypospolitej Polskiej, t. XI: Województwo pomorskie, 1926](https://archive.org/details/skorowidzmiejsco11pola) · PL  
    S. 15, poz. 38: obszar dworski Żychce 30 IX 1921: 55 budynków, 561 osób, z rozbiciem na osady — Odczyt ze skanu · XII 2026
 
-46. [Dziennik Pomorski (Chojnice), nr 55, 7 marca 1925](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004) · PL  
+47. [Dziennik Pomorski (Chojnice), nr 55, 7 marca 1925](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004) · PL  
    S. 1: objazd wojewody; w środę 4 marca z Borzyszków na majątek barona w Żychcach, potem Konarzyny i sztandar Sokoła; baron mówi w imieniu okolicy — Odczyt ze skanu · XII 2026
 
-47. [Szkoły powszechne Rzeczypospolitej Polskiej w roku szkolnym 1925/26, stan z 1 grudnia 1925](https://polona.pl/preview/57566861-a888-42e8-a21e-d64af1b670f9) · PL  
+48. [Szkoły powszechne Rzeczypospolitej Polskiej w roku szkolnym 1925/26, stan z 1 grudnia 1925](https://polona.pl/preview/57566861-a888-42e8-a21e-d64af1b670f9) · PL  
    S. 367, powiat Chojnice, poz. 110 Żychce: 2 izby, 2 nauczycieli, 62 dzieci i ich droga do szkoły — Odczyt ze skanu · XII 2026
 
-48. [Kurjer Poznański, nr 322, 16 lipca 1926](https://polona.pl/preview/c4ab639a-779f-4724-ab46-4ce6cc6578a4) · PL  
+49. [Kurjer Poznański, nr 322, 16 lipca 1926](https://polona.pl/preview/c4ab639a-779f-4724-ab46-4ce6cc6578a4) · PL  
    Ogłoszenie baronowej Lerchenfeld z Żychc: opiekunka do dwóch dziewczynek, 8 i 3 lata — Odczyt ze skanu · XII 2026
 
-49. [Dziennik Pomorski (Chojnice), nr 33, 10 lutego 1928](https://archive.org/details/kpbc.umk.pl.KM_01052_1928_033_269706) · PL  
+50. [Dziennik Pomorski (Chojnice), nr 33, 10 lutego 1928](https://archive.org/details/kpbc.umk.pl.KM_01052_1928_033_269706) · PL  
    Gazeta kpi z politycznych planów barona — Tekst rozpoznany maszynowo · XII 2026
 
-50. [Moje Pisemko, R. 30, nr 38, 17 września 1932](https://polona.pl/preview/3199e826-dad9-4cc2-ae5c-20a3c887e653) · PL  
+51. [Moje Pisemko, R. 30, nr 38, 17 września 1932](https://polona.pl/preview/3199e826-dad9-4cc2-ae5c-20a3c887e653) · PL  
    Kącik listów: „Czarna Róża” (Basia Lerchenfeld, lat 13, Żychce) chce korespondować ze Stokrotką — Odczyt ze skanu · XII 2026
 
-51. [Dzień Pomorski, nr 123, 31 maja 1933](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_034_234_123_HD_011_216918) · PL  
+52. [Dzień Pomorski, nr 123, 31 maja 1933](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_034_234_123_HD_011_216918) · PL  
    Święto lasu szkół z Konarzyn, Żychc i Zielonej Huty w leśnictwie Żychce — Tekst rozpoznany maszynowo · XII 2026
 
-52. [Dzień Bydgoski, nr 296, 24–26 grudnia 1937](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792) · PL  
+53. [Dzień Bydgoski, nr 296, 24–26 grudnia 1937](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792) · PL  
    S. 12, Jan Płażewski, „Granica Państwa: 0.020” i „Żychce – Tadeusz Lerchenfeld”: jazda wzdłuż granicy, dwór, majątek w liczbach, portret barona — Odczyt ze skanu · XII 2026
 
-53. [Pielgrzym (Pelplin), nr 149, 13 grudnia 1938](https://polona.pl/preview/3dc4e35a-7ec8-48ad-8bc8-ea1daefa2063) · PL  
+54. [Pielgrzym (Pelplin), nr 149, 13 grudnia 1938](https://polona.pl/preview/3dc4e35a-7ec8-48ad-8bc8-ea1daefa2063) · PL  
    Łąki nad Chociną z rozliczenia z majętnością Żychce; zebranie Spółki Wodnej w Zielonej Chocinie pod przewodnictwem barona — Odczyt ze skanu · XII 2026
 
-54. [Krzysztof Tyborski, biogram Tadeusza Lerchenfelda, „Osorya. Pismo Gminy Konarzyny” nr 1 (1) 2021](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) · PL  
+55. [Krzysztof Tyborski, biogram Tadeusza Lerchenfelda, „Osorya. Pismo Gminy Konarzyny” nr 1 (1) 2021](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) · PL  
    S. 2–3: życie barona, kupno Żychc w 1922, urząd wójta, okupacja i lata po wojnie; w tym samym numerze Władysław Tyborczyk i wyrok na policjanta Mazura z 1961 roku — Opracowanie wtórne · odczyt XII 2026
 
-55. [Wspomnienia Gabrieli Niemojowskiej z d. Lerchenfeld, „Osorya” nr 2 (5) 2022](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) · PL  
+56. [Wspomnienia Gabrieli Niemojowskiej z d. Lerchenfeld, „Osorya” nr 2 (5) 2022](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) · PL  
    Dzieciństwo w Żychcach, sum, polowanie, „wujek Leski”, dzisiejszy widok majątku — Opracowanie wtórne · odczyt XII 2026
 
-56. [Wspomnienia baronowej Marii Lerchenfeld, oprac. Ewelina Tyborska, cz. 1, „Osorya” nr 3–4 (10–11) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) · PL  
+57. [Wspomnienia baronowej Marii Lerchenfeld, oprac. Ewelina Tyborska, cz. 1, „Osorya” nr 3–4 (10–11) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) · PL  
    S. 48–50: wyjazd z Żychc w sierpniu 1939 i pierwsze dni wojny (zapiski z epoki w przedruku) — Opracowanie wtórne · odczyt XII 2026
 
-57. [Wspomnienia baronowej Marii Lerchenfeld, cz. 2, „Osorya” nr 1 (12) 2024](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) · PL  
+58. [Wspomnienia baronowej Marii Lerchenfeld, cz. 2, „Osorya” nr 1 (12) 2024](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) · PL  
    S. 31–33: powrót do Żychc jesienią 1939 (zapiski z epoki w przedruku); w tym samym numerze s. 8–10 rodzina Honig z Sąpolna i dwie żony Herosa von Borckego — Opracowanie wtórne · odczyt XII 2026
 
-58. [Wspomnienia baronowej Marii Lerchenfeld, cz. 3, „Osorya” nr 2 (13) 2024](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-13-2024.pdf) · PL  
+59. [Wspomnienia baronowej Marii Lerchenfeld, cz. 3, „Osorya” nr 2 (13) 2024](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-13-2024.pdf) · PL  
    S. 34–37: październik 1939 w zajętym dworze (zapiski z epoki w przedruku) — Opracowanie wtórne · odczyt XII 2026
 
-59. [Wspomnienia baronowej Marii Lerchenfeld, cz. 4, „Osorya” nr 3 (14) 2024](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) · PL  
+60. [Wspomnienia baronowej Marii Lerchenfeld, cz. 4, „Osorya” nr 3 (14) 2024](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) · PL  
    S. 26–33: jesień i Wigilia 1939; w tym samym numerze s. 9–11 rodzina von Petersdorff — Opracowanie wtórne · odczyt XII 2026
 
-60. [Wspomnienia baronowej Marii Lerchenfeld, cz. 5, „Osorya” nr 4 (15) 2024](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-15-2024.pdf) · PL  
+61. [Wspomnienia baronowej Marii Lerchenfeld, cz. 5, „Osorya” nr 4 (15) 2024](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-15-2024.pdf) · PL  
    Ok. s. 38–41: wyrzucenie z dworu w styczniu 1940 i droga do Torunia (zapiski z epoki w przedruku) — Opracowanie wtórne · odczyt XII 2026
 
-61. [Artykuły o granicy 1920, froncie 1945 i życiu gminy, „Osorya” nr 3–4 (10–11) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) · PL  
+62. [Artykuły o granicy 1920, froncie 1945 i życiu gminy, „Osorya” nr 3–4 (10–11) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) · PL  
    Komisja graniczna w marcu 1920; front 28 II 1945 na linii Zielona Huta – Żychce – Nowa Wieś; PGR Żychce; sklep Brewki — Opracowanie wtórne · odczyt XII 2026
 
-62. [Artykuł o Straży Granicznej, „Osorya” nr 3 (18) 2025](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-18-2025.pdf) · PL  
+63. [Artykuł o Straży Granicznej, „Osorya” nr 3 (18) 2025](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-18-2025.pdf) · PL  
    S. 6–7: strażnicy na służbie koło Żychc 1 września 1939 — Opracowanie wtórne · odczyt XII 2026
 
-63. [Biogram Teodora Chlebosza, „Osorya” nr 3 (3) 2021](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-3-2021.pdf) · PL  
+64. [Biogram Teodora Chlebosza, „Osorya” nr 3 (3) 2021](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-3-2021.pdf) · PL  
    S. 1–4: leśniczy z leśnictwa Żychce, komendant „Gryfa Pomorskiego”, Stutthof, lata po wojnie — Opracowanie wtórne · odczyt XII 2026
 
-64. [Artykuł o cmentarzach ewangelickich, „Osorya” nr 4 (7) 2022](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf) · PL  
+65. [Artykuł o cmentarzach ewangelickich, „Osorya” nr 4 (7) 2022](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf) · PL  
    Ok. s. 11–13: obóz pracy dla Niemców w Żychcach w 1945, grób Marii Bonin, cmentarz nad jeziorem — Opracowanie wtórne · odczyt XII 2026
 
-65. [Artykuł o śmigle z Żychc, „Osorya” nr 2 (21) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-21-2026.pdf) · PL  
+66. [Artykuł o śmigle z Żychc, „Osorya” nr 2 (21) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-21-2026.pdf) · PL  
    Śmigło firmy Garuda z 1915 r. znalezione na strychu w latach 50. — Opracowanie wtórne · odczyt XII 2026
 
-66. [Dziennik Urzędowy WRN w Bydgoszczy, nr 18, 1966](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003790_1966_018) · PL  
+67. [Dziennik Urzędowy WRN w Bydgoszczy, nr 18, 1966](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003790_1966_018) · PL  
    § 15: PGR Żychce (utworzone zarządzeniem z 31 III 1958) połączone 30 VI 1966 ze stacją w Zamartem — Odczyt ze skanu · XII 2026
 
-67. [Głos Pomorza, nr 201 (9453), 13 października 1982](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672) · PL  
+68. [Głos Pomorza, nr 201 (9453), 13 października 1982](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672) · PL  
    Janina Kruk, „Zaczęło się od sklepu”: budowa sklepu ze świetlicą w Żychckich Osadach — Tekst rozpoznany maszynowo · XII 2026
 
-68. [Głos Pomorza, nr 112 (10238), 14 maja 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398) · PL  
+69. [Głos Pomorza, nr 112 (10238), 14 maja 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398) · PL  
    Czyny społeczne w gminie: sklep i droga do Żychc — Tekst rozpoznany maszynowo · XII 2026
 
-69. [Głos Pomorza, nr 119 (10245), maj 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3405) · PL  
+70. [Głos Pomorza, nr 119 (10245), maj 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3405) · PL  
    Irena Boguszewska: rolnik z Żychc-Osad nosi wodę; wodociąg poszedł gdzie indziej — Tekst rozpoznany maszynowo · XII 2026
 
-70. [Głos Pomorza, nr 292 (11024), grudzień 1987](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3839) · PL  
+71. [Głos Pomorza, nr 292 (11024), grudzień 1987](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3839) · PL  
    Ogłoszenie Zakładu Doświadczalnego Ziemniaka, Gospodarstwo Żychce: zootechnik, mieszkanie — Tekst rozpoznany maszynowo · XII 2026
 
-71. [Dziennik Bałtycki, wydanie lokalne, 14 grudnia 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71648) · PL  
+72. [Dziennik Bałtycki, wydanie lokalne, 14 grudnia 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71648) · PL  
    Mieszkańcy gminy Konarzyny nie chcą fermy na 16 tysięcy prosiąt, boją się skażenia wód gruntowych — Tekst rozpoznany maszynowo · XII 2026
 
-72. [Dziennik Bałtycki, wydanie lokalne, 21 grudnia 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649) · PL  
+73. [Dziennik Bałtycki, wydanie lokalne, 21 grudnia 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649) · PL  
    Zarząd gminy Chojnice protestuje przeciw fermie w Żychcach; wniosek o warunki zabudowy, obawy mieszkańców — Tekst rozpoznany maszynowo · XII 2026
 
-73. [Dziennik Bałtycki, wydanie lokalne, 15 lutego 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390) · PL  
+74. [Dziennik Bałtycki, wydanie lokalne, 15 lutego 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390) · PL  
    Garbek: petycję przeciw fermie w Żychcach podpisali prawie wszyscy dorośli mieszkańcy — Tekst rozpoznany maszynowo · XII 2026
 
-74. [Dziennik Człuchowski, 29 lipca 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81946) · PL  
+75. [Dziennik Człuchowski, 29 lipca 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81946) · PL  
    Złote gody: małżonkowie poznali się w PGR Żychce — Tekst rozpoznany maszynowo · XII 2026
 
-75. [Polska w liczbach: Żychce (dane GUS), odczyt 2026](https://www.polskawliczbach.pl/wies_Zychce) · PL  
+76. [Polska w liczbach: Żychce (dane GUS), odczyt 2026](https://www.polskawliczbach.pl/wies_Zychce) · PL  
    376 mieszkańców w 2002, 361 w 2021; mieszkania i ich wyposażenie w 2002 — Opracowanie wtórne · odczyt XII 2026
 
-76. [Gmina Konarzyny: „2024 Aktywne Sołectwo Pomorskie – Żychce”, 29 kwietnia 2024 i dalej](https://www.konarzyny.pl/inwestycje/2024-aktywne-solectwo-pomorskie/) · PL  
+77. [Gmina Konarzyny: „2024 Aktywne Sołectwo Pomorskie – Żychce”, 29 kwietnia 2024 i dalej](https://www.konarzyny.pl/inwestycje/2024-aktywne-solectwo-pomorskie/) · PL  
    Przystanki ze zdjęciami dworu Lerchenfeldów, parku i instytutu ziemniaka; prelekcja 27 IX 2024 w świetlicy — Sprawdzono ze źródłem · XII 2026
 
-77. [Gmina Konarzyny: przebudowa głównego wodociągu w Żychcach, 19 lipca 2021](https://www.konarzyny.pl/inwestycje/przebudowa-glownego-wodociagu-zasislajacego-miescowosc-zychce-odtworzenie-nawierzchni-chodnika-po-wykonaniu-robot-budowa-punktu-czerpania-wody-do-celow-p-poz/) · PL  
+78. [Gmina Konarzyny: przebudowa głównego wodociągu w Żychcach, 19 lipca 2021](https://www.konarzyny.pl/inwestycje/przebudowa-glownego-wodociagu-zasislajacego-miescowosc-zychce-odtworzenie-nawierzchni-chodnika-po-wykonaniu-robot-budowa-punktu-czerpania-wody-do-celow-p-poz/) · PL  
    Wymiana 769 m rur azbestowo-cementowych z lat 60.; dofinansowanie dla miejsc po dawnych PGR — Sprawdzono ze źródłem · XII 2026
 
-78. [Gmina Konarzyny: oświetlenie Żychc i ścieżki rowerowej do Żychckich Osad, 19 lipca 2021](https://www.konarzyny.pl/inwestycje/budowa-oswietlenia-ulicznego-z-miejscowosci-zychce-oraz-oswietlenia-sciezki-rowerowej-do-miejscowosci-zychckie-osady/) · PL  
+79. [Gmina Konarzyny: oświetlenie Żychc i ścieżki rowerowej do Żychckich Osad, 19 lipca 2021](https://www.konarzyny.pl/inwestycje/budowa-oswietlenia-ulicznego-z-miejscowosci-zychce-oraz-oswietlenia-sciezki-rowerowej-do-miejscowosci-zychckie-osady/) · PL  
    Lampy we wsi i wzdłuż ścieżki do Osad — Sprawdzono ze źródłem · XII 2026
 
-79. [Thorner Zeitung, nr 8, 10 I 1901, wiadomość z Chojnic z 7 stycznia](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) · DE  
+80. [Thorner Zeitung, nr 8, 10 I 1901, wiadomość z Chojnic z 7 stycznia](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) · DE  
    Drugi wyrok na robotnika z cegielni w Żychcach: tydzień więzienia za dwa uderzenia laską. — Tekst rozpoznany maszynowo · odczyt XII 2026
 
-80. [Daniel Adamczyk, Przyjacielska wizyta księcia Fryderyka Karola w Żychcach, „Osorya” nr 1 (20) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf) · PL  
+81. [Daniel Adamczyk, Przyjacielska wizyta księcia Fryderyka Karola w Żychcach, „Osorya” nr 1 (20) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf) · PL  
    Od s. 4. Artykuł streszcza i cytuje książkę Herosa von Borckego „Mit Prinz Friedrich Karl”, Berlin 1893. Samej książki nie czytaliśmy. — Sprawdzono ze źródłem · XII 2026
 
-81. [Heros von Borcke, Zwei Jahre im Sattel und am Feinde, tom 1, Berlin 1877](https://archive.org/details/zweijahreimsatt00borcgoog) · DE  
+82. [Heros von Borcke, Zwei Jahre im Sattel und am Feinde, tom 1, Berlin 1877](https://archive.org/details/zweijahreimsatt00borcgoog) · DE  
    Karta tytułowa i przedmowy: przekład z angielskiego, tłumacz podpułkownik Kaehler. Tekstu książki nie czytaliśmy. — Odczyt ze skanu · XII 2026
 
-82. [„Osorya” nr 3 (6) 2022](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf) · PL  
+83. [„Osorya” nr 3 (6) 2022](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf) · PL  
    Wiadomość o śmierci Gabrieli Niemojowskiej z domu Lerchenfeld 14 czerwca 2022 roku. — Sprawdzono ze źródłem · XII 2026
 
-83. [Meßtischblatt 1∶25 000, arkusz 2170 Sampohl, 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) · MAPA  
+84. [Meßtischblatt 1∶25 000, arkusz 2170 Sampohl, 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) · MAPA  
    Sichts nad jeziorem Sichtser See, dwór z parkiem, linia dawnej granicy na zachodnim brzegu. Egzemplarz z kolekcji Uniwersytetu Alberty. Mapa okolicy jest złożona z tego arkusza i z sąsiednich. — Odczyt ze skanu · XII 2026
 
-84. [OpenStreetMap, mapa Żychc i okolicy](https://www.openstreetmap.org/#map=15/53.8451/17.3587) · MAPA  
+85. [OpenStreetMap, mapa Żychc i okolicy](https://www.openstreetmap.org/#map=15/53.8451/17.3587) · MAPA  
    Dzisiejsze nazwy jezior i osad, nazwa kaszubska wsi, naniesione przez wolontariuszy. © autorzy OpenStreetMap, licencja ODbL. — Sprawdzono ze źródłem · XII 2026
 
-85. [Heros von Borcke, fotografia z XIX wieku, odbitka E. O. Wigginsa zastrzeżona w 1914 roku, Biblioteka Kongresu, domena publiczna](https://commons.wikimedia.org/wiki/File:Heros-Borcke-2.jpg) · FOTO  
+86. [Heros von Borcke, fotografia z XIX wieku, odbitka E. O. Wigginsa zastrzeżona w 1914 roku, Biblioteka Kongresu, domena publiczna](https://commons.wikimedia.org/wiki/File:Heros-Borcke-2.jpg) · FOTO  
    Mężczyzna z wąsami i brodą, w krótkiej kurtce wojskowej, z szablą i kapeluszem w ręce. — Sprawdzono ze źródłem · XII 2026
 
-86. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+87. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich miejscowości z portalu. — Sprawdzono ze źródłem · XII 2026
+
+88. [„Osorya” nr 1 (1), 2021](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) · PL  
+   Obchody odsieczy wiedeńskiej w 1933 roku i aleja lip w Brzeźnie, baron Tadeusz Lerchenfeld. — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
