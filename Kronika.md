@@ -460,13 +460,13 @@ W 2021 roku Żychce miały 361 mieszkańców, o piętnastu mniej niż w 2002
 
 Pod koniec 2001 roku firma Poldanor chciała zbudować koło Żychc fermę na szesnaście tysięcy prosiąt. Mieszkańcy gminy bali się smrodu i skażenia wód gruntowych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71648) [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649) Protestowała też sąsiednia gmina Chojnice. Jej wójt mówił o „śmierdzącym pomniku XXI wieku”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649) W Garbku petycję przeciw fermie podpisali prawie wszyscy dorośli. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390) Jak skończył się spór, jeszcze nie ustaliliśmy.
 
-### Rury i lampy
-
-W 2021 roku gmina dostała pieniądze na wymianę 769 metrów starych rur wodociągowych. [78](https://www.konarzyny.pl/inwestycje/przebudowa-glownego-wodociagu-zasislajacego-miescowosc-zychce-odtworzenie-nawierzchni-chodnika-po-wykonaniu-robot-budowa-punktu-czerpania-wody-do-celow-p-poz/) Dostała też pieniądze na lampy, we wsi i przy ścieżce rowerowej do Osad. [79](https://www.konarzyny.pl/inwestycje/budowa-oswietlenia-ulicznego-z-miejscowosci-zychce-oraz-oswietlenia-sciezki-rowerowej-do-miejscowosci-zychckie-osady/) Były to pieniądze dla miejsc, w których zlikwidowano pegeery. [78](https://www.konarzyny.pl/inwestycje/przebudowa-glownego-wodociagu-zasislajacego-miescowosc-zychce-odtworzenie-nawierzchni-chodnika-po-wykonaniu-robot-budowa-punktu-czerpania-wody-do-celow-p-poz/)
-
 ### „Szkoda o tym mówić”
 
 W 2016 roku Gabriela Niemojowska, najmłodsza córka barona, wspominała Żychce w swoim mieszkaniu w Sopocie. Ojciec zabrał ją raz na jezioro i złapał wielkiego suma. Kilka lat wcześniej pojechała zobaczyć dom. „Ruina i błoto w koło, nawet tego wielkiego komina już nie było”. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Zmarła w 2022 roku. [83](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
+
+### Rury i lampy
+
+W 2021 roku gmina dostała pieniądze na wymianę 769 metrów starych rur wodociągowych. [78](https://www.konarzyny.pl/inwestycje/przebudowa-glownego-wodociagu-zasislajacego-miescowosc-zychce-odtworzenie-nawierzchni-chodnika-po-wykonaniu-robot-budowa-punktu-czerpania-wody-do-celow-p-poz/) Dostała też pieniądze na lampy, we wsi i przy ścieżce rowerowej do Osad. [79](https://www.konarzyny.pl/inwestycje/budowa-oswietlenia-ulicznego-z-miejscowosci-zychce-oraz-oswietlenia-sciezki-rowerowej-do-miejscowosci-zychckie-osady/) Były to pieniądze dla miejsc, w których zlikwidowano pegeery. [78](https://www.konarzyny.pl/inwestycje/przebudowa-glownego-wodociagu-zasislajacego-miescowosc-zychce-odtworzenie-nawierzchni-chodnika-po-wykonaniu-robot-budowa-punktu-czerpania-wody-do-celow-p-poz/)
 
 ### Przystanek z baronem
 
