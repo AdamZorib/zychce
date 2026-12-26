@@ -140,6 +140,12 @@ W październiku 1876 roku wybierano posłów. Mieszkańcom Dzięgla kazano gł
 
 W marcu 1878 roku komisja uznała, że głosowanie w obwodzie Żychc i w obwodzie Zielonej Chociny było nieważne. Wybrano w nich dziewięciu elektorów, czyli ludzi, którzy dopiero wybierali posłów. Posłom to nie zaszkodziło. Większość mieli i bez tych głosów, więc komisja radziła uznać ich wybór. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=984)
 
+### Żywność za szesnaście tysięcy marek
+
+W 1877 roku na północy powiatu był głód i tyfus. Gazeta wymieniła okręgi Lipnica, Zielona Chocina, Borowy Młyn, Borzyszkowy i Brzeźno. Mieszkało tam około siedmiu tysięcy ludzi. Powiat przeznaczył dla nich żywność za mniej więcej szesnaście tysięcy marek. Rozdzielali ją dwaj właściciele ziemscy: Borcke z Żychc i Zierold, najpewniej z Konarzynek. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PP5ZWGIBPHM2IFDXXWHQGQ4GIQEO26LS?issuepage=2)
+
+We wrześniu tyfus już słabł, ale zbiory znowu przepadły. Części pól w ogóle nie obsiano, bo zabrakło ziarna i sadzeniaków. Przyjechał najwyższy urzędnik prowincji, von Horn. Naradzał się z Borckem i Zieroldem, a potem ruszył obejrzeć wsie. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PP5ZWGIBPHM2IFDXXWHQGQ4GIQEO26LS?issuepage=2) Czy państwo pomogło, gazeta jeszcze nie wiedziała. O pieniądzach dla chorych piszemy w kronice [Borowego Młyna](https://adamzorib.github.io/borowy-mlyn/).
+
 ### Dwie siostry
 
 Około 1880 roku Borcke wyjechał. W sejmiku prowincji zastąpił go pan von Münchow z [Gockowa](https://adamzorib.github.io/gockowo/). [27](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=222) Majątek kupił wtedy Constantin von Petersdorff. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Żona Borckego, Magdalena, zmarła w 1883 roku. Dwa lata później wdowiec ożenił się z jej młodszą siostrą, Tony. [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) [28](https://www.digitale-sammlungen.de/de/view/bsb11499992?page=282) Ich brat Konrad Honig miał sąsiednie [Sąpolno](https://adamzorib.github.io/sapolno/). [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) Borcke umarł w Berlinie w 1895 roku, od skutków rany sprzed trzydziestu dwóch lat. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
@@ -208,6 +214,12 @@ Pan von Petersdorff z Żychc pyta o odmianę ziemniaka „Weltwunder”. [98](
 
 Rok później Petersdorff był na krótkiej liście tych, którzy chcieli sprawdzać nawozy na piaszczystej ziemi. W planie były łubin, żyto i ziemniaki. [99](https://www.digitale-sammlungen.de/de/view/bsb11795089?page=182) Czy próby się odbyły, nie wiemy. Czterdzieści lat później z Żychc wysyłano ziemniaki do Francji i Belgii. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
 
+### Kasa dla sąsiadów
+
+Na początku 1896 roku wpisano do rejestru kasę oszczędności i pożyczek z siedzibą w Sąpolnie. Mogli do niej należeć mieszkańcy Żychc, Sąpolna, Konarzyn, Konarzynek, [Dąbrowy](https://adamzorib.github.io/dabrowa/), Nowej Wsi i Ciecholew. Kto wstąpił, odpowiadał za długi kasy całym majątkiem. Kierował nią pastor Georg Endemann z Sąpolna. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G2YRPUJSNTGHNBRP5PAPA7CTD6WMC2VL?issuepage=35)
+
+W lipcu 1904 roku na czele rady nadzorczej stanął nauczyciel Käwert z Żychc. Zastąpił nauczyciela z Sąpolna, który się wyprowadził. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBSO4CF4LNRSLHS4CCONCVCONPOTOSKG?issuepage=24) Ilu ludzi z Żychc wzięło pożyczkę, nie wiemy.
+
 ### Kury, papugi i ramka
 
 13 listopada 1898 roku w Chojnicach otwarto wystawę drobiu, pierwszą, jaką urządziło tamtejsze towarzystwo hodowców. Były kury, wielkie gęsi, kaczki, gołębie, kanarki i papugi. Pani von Petersdorff z Żychc dostała nagrodę: elegancką ramkę na obraz. Takie same ramki dostały jeszcze trzy osoby. Dał je Schütt, właściciel fabryki z Czerska. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_268_259333/page/n1) Za co była nagroda, gazeta nie napisała.
@@ -228,6 +240,16 @@ Karczmarz polował też na ziemi szwagra, Kuhna. Szwagier mu pozwolił, ale mia�
 
 Sąd Rzeszy uchylił ten wyrok. Uznał, że prawo do polowania może mieć człowiek, ale nie dwór. Sprawę odesłał do sądu w Grudziądzu. Obrońca mówił tam, że w Żychcach nie zawiadomiono ludzi, kto ma to prawo, więc nie ma go nikt. Sąd uznał, że tej sprawy nie wyjaśniono. Świadkowie też nie umieli powiedzieć, czy karczmarz polował bezprawnie. 23 listopada 1900 roku go uniewinniono. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_277_260968/page/n2)
 
+### Duże kaczki z Żychc
+
+W październiku 1905 roku pani von Petersdorff ogłosiła, że sprzedaje do hodowli „duże kaczki z Żychc”. Były niebieskie albo czarne. Pochodziły od kaczek z Rouen we Francji i od niebieskich szwedzkich. Kaczor z dwiema kaczkami kosztował dwanaście marek z opakowaniem i dowozem na stację w Sąpolnie. Kto odebrał ptaki we dworze, płacił dziesięć. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KZQ7QCQSQVX3C6UQ2Y3YJFPLM325BZDO?issuepage=8)
+
+![Duże kaczki z Żychc](assets/u_kaczki1905.webp)
+
+Ogłoszenie pani von Petersdorff w berlińskiej gazecie. Sichts to Żychce. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KZQ7QCQSQVX3C6UQ2Y3YJFPLM325BZDO?issuepage=8)
+
+W ogłoszeniu stało, że hodowla była nagradzana. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KZQ7QCQSQVX3C6UQ2Y3YJFPLM325BZDO?issuepage=8) Może chodziło o ramkę z wystawy w Chojnicach, ale tego nie wiemy.
+
 ### Dwa języki
 
 W 1905 roku dobra z osadami miały 588 mieszkańców. 331 podało język polski, 256 niemiecki, a jedna osoba dwa języki. Polski podali sami katolicy. Ale 128 katolików mówiło po niemiecku, dokładnie tylu, ilu było ewangelików. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) Pięć lat później polski zapisano u 384 osób, niemiecki u 235. Rubryka „kaszubski” została pusta. [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) Czy nikt tu nie mówił po kaszubsku, czy zapisano to jako polski, spis nie wyjaśnia.
@@ -235,6 +257,12 @@ W 1905 roku dobra z osadami miały 588 mieszkańców. 331 podało język pols
 ![Wiersz 138](assets/jezyk-1905.webp)
 
 Spis ludności: wyznanie i język mieszkańców Żychc. Złożone z dwóch stron tabeli. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
+
+### Dwór szuka ludzi
+
+Wojna trwała niecały miesiąc, gdy pani von Petersdorff dała ogłoszenie do berlińskiej gazety. Dwór potrzebował od zaraz kierownika dużej gorzelni. Kandydat nie mógł podlegać służbie w wojsku. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KZLJTEOIPE4CMVOP4JKNWHMYOAQKZ2B?issuepage=4)
+
+We wrześniu 1914 roku dwór szukał jeszcze drugiego zarządcy. Miał być energiczny i mieć co najmniej dwadzieścia cztery lata. Pensja wynosiła czterysta marek, najpewniej na rok. Najchętniej widziano syna gospodarza. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QMHUXZVDDQOE6FPIA3TPDVTZNYUCCZHM?issuepage=4) Kogo przyjęto, nie wiemy.
 
 ### Listy strat
 
@@ -248,9 +276,13 @@ Granica z Niemcami stanęła tuż za jeziorem. [84](http://maps.mapywig.org/m/G
 
 Adolf von Petersdorff, właściciel Żychc, służył w wojnę w sztabie w Gdańsku. W listopadzie 1918 roku, gdy w Niemczech wybuchła rewolucja, został ciężko poturbowany w zamieszkach. Umarł w Żychcach 3 grudnia. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
 
+Nekrolog brzmi inaczej. Rodzina napisała, że major zasnął spokojnie po krótkiej chorobie. O zamieszkach nie ma tam słowa. Pożegnanie w Żychcach wyznaczono na 5 grudnia w południe, a pogrzeb na 8 grudnia w Buddendorf koło Goleniowa, w majątku Herrmanna von Petersdorffa. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B2OYBRVW64KMO55Q3SQHEPJKWZ2P5OZH?issuepage=4) Czy umarł od pobicia, nie wiemy.
+
 ### Za jeziorem Niemcy
 
 W marcu 1920 roku międzynarodowa komisja przyznała Żychce Polsce, po protestach okolicznych Kaszubów. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Granica poszła tuż za zachodnim brzegiem jeziora. Majątek Neuhof, po polsku Nowy Dwór, został w Niemczech, tak jak pobliska [Nowa Wieś](https://adamzorib.github.io/nowa-wies/). [84](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
+
+2 kwietnia 1920 roku berlińska gazeta wydrukowała ogłoszenie dworu. Szukał głównego zarządcy, który sam poprowadzi około czterech tysięcy mórg. W nawiasie dodano: „teren zajęty”. Tak widział to niemiecki dwór. Najpewniej chodziło o ziemię, którą przejęła Polska. Kandydat miał znać „stosunki na wschodzie”. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HYBIIJA4SWC5G5BOPKBUEIVSPJFPL4NI?issuepage=4) Listy miały czekać na poczcie, najpewniej w Sąpolnie, które zostało w Niemczech. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HYBIIJA4SWC5G5BOPKBUEIVSPJFPL4NI?issuepage=4) Czy zarządca się znalazł, nie wiemy.
 
 W 1921 roku cały obszar dworski z osadami miał 561 mieszkańców. Siedmiu podało się za Niemców. [46](https://archive.org/details/skorowidzmiejsco11pola)
 
@@ -486,6 +518,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 X 1876** — Dzięgiel głosuje w Żychcach. [29](https://www.digitale-sammlungen.de/de/view/bsb11365840?page=984)
 
+**IX 1877** — Gazeta pisze o głodzie na północy powiatu. Żywność rozdzielał tam Borcke. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PP5ZWGIBPHM2IFDXXWHQGQ4GIQEO26LS?issuepage=2)
+
 **IV 1878** — Borcke w zarządzie prowincji. [26](https://www.digitale-sammlungen.de/de/view/bsb11364465?page=53)
 
 **około 1880** — Constantin von Petersdorff kupuje majątek. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
@@ -504,6 +538,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1895** — Petersdorff pyta o ziemniaka „Cud świata”. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
+**I 1896** — Kasa pożyczkowa dla Sąpolna, Żychc i sąsiadów. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G2YRPUJSNTGHNBRP5PAPA7CTD6WMC2VL?issuepage=35)
+
 **13 XI 1898** — Wystawa drobiu w Chojnicach. Nagroda dla pani von Petersdorff. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_268_259333/page/n1)
 
 **17 VI 1900** — Napad na sklep w Konarzynach. Wśród skazanych dwaj ludzie z Żychc. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
@@ -512,11 +548,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 XI 1900** — Sąd uniewinnia karczmarza, który wysłał do Berlina 123 sarny. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_277_260968/page/n2)
 
+**X 1905** — Pani von Petersdorff sprzedaje „duże kaczki z Żychc”. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KZQ7QCQSQVX3C6UQ2Y3YJFPLM325BZDO?issuepage=8)
+
 **1 XII 1905** — Spis pyta o język. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
+
+**25 VIII 1914** — Po wybuchu wojny dwór szuka kierownika gorzelni. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KZLJTEOIPE4CMVOP4JKNWHMYOAQKZ2B?issuepage=4)
 
 **3 XII 1918** — Umiera major Adolf von Petersdorff. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
 
 **III 1920** — Komisja przyznaje Żychce Polsce. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+
+**2 IV 1920** — Dwór szuka zarządcy przez gazetę w Berlinie. W nawiasie: „teren zajęty”. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HYBIIJA4SWC5G5BOPKBUEIVSPJFPL4NI?issuepage=4)
 
 **1922** — Majątek kupuje Tadeusz Lerchenfeld. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
 
@@ -1093,6 +1135,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 108. [„Der Gesellige”, Grudziądz, nr 142, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n5) · DE  
    Ogłoszenie: dwór w Żychcach wydzierżawia łowienie ryb i łąki — Odczyt ze skanu · XII 2026
+
+109. [Düsseldorfer Volksblatt, 10 IX 1877](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PP5ZWGIBPHM2IFDXXWHQGQ4GIQEO26LS?issuepage=2) · DE  
+   S. 2: głód i tyfus w pięciu okręgach powiatu człuchowskiego. — Tekst rozpoznany maszynowo · XII 2026
+
+110. [Deutscher Reichsanzeiger, 11 II 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G2YRPUJSNTGHNBRP5PAPA7CTD6WMC2VL?issuepage=35) · DE  
+   S. 35–36: wpis kasy pożyczkowej z siedzibą w Sąpolnie. — Tekst rozpoznany maszynowo · XII 2026
+
+111. [Deutscher Reichsanzeiger, 26 VII 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBSO4CF4LNRSLHS4CCONCVCONPOTOSKG?issuepage=24) · DE  
+   S. 24: nauczyciel z Żychc na czele rady nadzorczej kasy. — Tekst rozpoznany maszynowo · XII 2026
+
+112. [Deutsche Tageszeitung, 18 X 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KZQ7QCQSQVX3C6UQ2Y3YJFPLM325BZDO?issuepage=8) · DE  
+   S. 8: ogłoszenie o kaczkach z Żychc. — Odczyt ze skanu · XII 2026
+
+113. [Deutsche Tageszeitung, 25 VIII 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7KZLJTEOIPE4CMVOP4JKNWHMYOAQKZ2B?issuepage=4) · DE  
+   S. 4: ogłoszenie: potrzebny kierownik gorzelni. — Odczyt ze skanu · XII 2026
+
+114. [Deutsche Tageszeitung, 10 IX 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QMHUXZVDDQOE6FPIA3TPDVTZNYUCCZHM?issuepage=4) · DE  
+   S. 4: ogłoszenie: potrzebny drugi zarządca. — Odczyt ze skanu · XII 2026
+
+115. [Deutsche Tageszeitung, 6 XII 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B2OYBRVW64KMO55Q3SQHEPJKWZ2P5OZH?issuepage=4) · DE  
+   S. 4: nekrolog majora von Petersdorffa. — Odczyt ze skanu · XII 2026
+
+116. [Deutsche Tageszeitung, 2 IV 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HYBIIJA4SWC5G5BOPKBUEIVSPJFPL4NI?issuepage=4) · DE  
+   S. 4: ogłoszenie dworu w Żychcach z dopiskiem „teren zajęty”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
