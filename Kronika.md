@@ -1163,7 +1163,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 35–36: wpis kasy pożyczkowej z siedzibą w Sąpolnie. — Tekst rozpoznany maszynowo · XII 2026
 
 111. [Deutscher Reichsanzeiger, 26 VII 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBSO4CF4LNRSLHS4CCONCVCONPOTOSKG?issuepage=24) · DE  
-   S. 24: nauczyciel z Żychc na czele rady nadzorczej kasy. — Tekst rozpoznany maszynowo · XII 2026
+   S. 24: nauczyciel z Żychc na czele rady nadzorczej kasy. — Odczyt ze skanu · XII 2026
 
 112. [Deutsche Tageszeitung, 18 X 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KZQ7QCQSQVX3C6UQ2Y3YJFPLM325BZDO?issuepage=8) · DE  
    S. 8: ogłoszenie o kaczkach z Żychc. — Odczyt ze skanu · XII 2026
