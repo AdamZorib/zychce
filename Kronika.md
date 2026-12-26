@@ -190,6 +190,14 @@ Pan von Petersdorff z Żychc powiedział, że zastał tę roślinę już posadz
 
 W maju 1896 roku Petersdorff ogłosił w gazecie, że sprzedaje inną roślinę: wieloletni łubin, po marce za funt. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_110_257672/page/n13)
 
+### Ryby do wydzierżawienia
+
+W czerwcu 1895 roku von Petersdorff dał ogłoszenie do gazety. Dwór w Żychcach chciał oddać w dzierżawę łowienie ryb na swoich wodach, latem i zimą. Chętni mieli przyjść 24 czerwca o wpół do trzeciej do kancelarii. Następnego dnia, o tej samej godzinie, miał wydzierżawić łąki nad Chociną i w miejscu, które nazwano Zeßnitz. Tam trzeba było stawić się na łące. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n5) Kto wziął ryby, a kto łąki, nie wiemy.
+
+![„Sommer- u. Winterfischerei”](assets/u_ryby1895.webp)
+
+Po polsku: łowienie ryb latem i zimą. Ogłoszenie dworu w Żychcach z czerwca 1895 roku. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n5)
+
 ### Ziemniak „Cud świata”
 
 We wrześniu 1895 roku gazeta opisała zebranie rolników z powiatu. Pan von Petersdorff z Żychc zapytał, czy ktoś już sadził ziemniaki odmiany „Weltwunder”, czyli „Cud świata”. Chciał wiedzieć, czy mają dość skrobi. Pytał najpewniej z myślą o gorzelni. Rolnik z [Przechlewa](https://adamzorib.github.io/przechlewo/) odpowiedział, że skrobi jest mniej, ale plon tak duży, że się opłaca. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
@@ -404,6 +412,8 @@ Jesienią 1981 roku mieszkańcy zwołali zebranie. Postanowili zbudować sklep 
 
 Otwarcie zapowiedziano na lipcowe święto. Dziesięć dni wcześniej przyjechali goście z województwa. Zobaczyli gołe mury i wątpili, że to się uda. Udało się, bo pracowano też nocami. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672) Gazeta z 1985 roku podaje daty o rok wcześniejsze. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398)
 
+Ta sama gazeta z 1985 roku pisała też o drodze. W 1982 roku mieszkańcy [Kiełpina](https://adamzorib.github.io/kielpin/) w gminie Konarzyny w kilka miesięcy połączyli swoją wieś z Żychcami. Odcinek miał 1550 metrów. Teren równali i pobocza robili sami, własnymi ciągnikami. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398)
+
 ### Lista sklepowej
 
 W 1982 roku w sklepach brakowało wielu rzeczy. Sklepowa miała listę z nazwiskami i zaznaczała, kto już coś dostał. „W ten sposób dzielę w miarę równo”, mówiła. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
@@ -489,6 +499,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1894** — Muzeum pisze o wypchanych zwierzętach dla szkoły. [37](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301)
 
 **II 1895** — Gazeta: Petersdorff mówi rolnikom o roślinie, której nie jedzą zwierzęta. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_033_257263/page/n8)
+
+**24 VI 1895** — Termin dzierżawy łowienia ryb. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n5)
 
 **IX 1895** — Petersdorff pyta o ziemniaka „Cud świata”. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
@@ -1078,6 +1090,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [„Dziennik Bałtycki”, wydanie lokalne, 26 IV 2002, dodatek „Norda”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67582) · PL  
    Sylwetka Jerzego Dąbrowy-Januszewskiego, laureata Medalu Stolema. Matka: „Barbara z d. Lerchenfeld pochodziła z Żychc na Kaszubach”. O baronie artykuł nie wspomina — Tekst rozpoznany maszynowo · XII 2026
+
+108. [„Der Gesellige”, Grudziądz, nr 142, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n5) · DE  
+   Ogłoszenie: dwór w Żychcach wydzierżawia łowienie ryb i łąki — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
