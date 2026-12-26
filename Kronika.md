@@ -186,6 +186,14 @@ Rok później Petersdorff był na krótkiej liście tych, którzy chcieli sprawd
 
 W czerwcu 1900 roku grupa młodych mężczyzn napadła w Konarzynach na [sklep żydowskiego kupca](https://adamzorib.github.io/konarzyny/#sklep). Było to trzy miesiące po niewyjaśnionym zabójstwie gimnazjalisty w Chojnicach. Winą niesłusznie obarczano Żydów. W październiku sąd skazał za niszczenie mienia między innymi robotnika z Żychc i robotnika z tutejszej cegielni. Pierwszy dostał trzy i pół miesiąca więzienia, drugi cztery. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) W styczniu 1901 roku ten drugi dostał jeszcze tydzień, bo dwa razy uderzył laską syna kupca. [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) Gazeta napisała, że także w Konarzynach wołano „hep, hep!” i rzucano kamieniami. Tak wołano wtedy na Żydów. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
 
+### Sto dwadzieścia trzy sarny
+
+Karczmarz Johann Gierschewski mieszkał niedaleko Żychc, w Nierostowie, które gazeta nazywa Nierostaw. Miał własną ziemię, a do tego dzierżawił polowania w kilku miejscach. Razem mógł polować na ponad 1800 hektarach. Od czerwca 1896 do grudnia 1898 roku wysłał do Berlina 123 sarny. Do tego sprzedawał zające i ptactwo. Doniósł na niego zarząd lasów państwowych. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_277_260968/page/n2)
+
+Karczmarz polował też na ziemi szwagra, Kuhna. Szwagier mu pozwolił, ale miał za mało ziemi, żeby samemu mieć prawo do polowania. Landratura w Człuchowie podała, że miał je tylko dwór w Żychcach. 7 lutego 1900 roku sąd w Chojnicach skazał karczmarza na sześć miesięcy więzienia. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_277_260968/page/n2)
+
+Sąd Rzeszy uchylił ten wyrok. Uznał, że prawo do polowania może mieć człowiek, ale nie dwór. Sprawę odesłał do sądu w Grudziądzu. Obrońca mówił tam, że w Żychcach nie zawiadomiono ludzi, kto ma to prawo, więc nie ma go nikt. Sąd uznał, że tej sprawy nie wyjaśniono. Świadkowie też nie umieli powiedzieć, czy karczmarz polował bezprawnie. 23 listopada 1900 roku go uniewinniono. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_277_260968/page/n2)
+
 ### Dwa języki
 
 W 1905 roku dobra z osadami miały 588 mieszkańców. 331 podało język polski, 256 niemiecki, a jedna osoba dwa języki. Polski podali sami katolicy. Ale 128 katolików mówiło po niemiecku, dokładnie tylu, ilu było ewangelików. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) Pięć lat później polski zapisano u 384 osób, niemiecki u 235. Rubryka „kaszubski” została pusta. [45](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) Czy nikt tu nie mówił po kaszubsku, czy zapisano to jako polski, spis nie wyjaśnia.
@@ -451,6 +459,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1895** — Petersdorff pyta o ziemniaka „Cud świata”. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 **17 VI 1900** — Napad na sklep w Konarzynach. Wśród skazanych dwaj ludzie z Żychc. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
+
+**23 XI 1900** — Sąd uniewinnia karczmarza, który wysłał do Berlina 123 sarny. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_277_260968/page/n2)
 
 **1 XII 1905** — Spis pyta o język. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
 
@@ -1006,6 +1016,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [Neuere Erfahrungen auf dem Gebiete des Düngerwesens, 1896, s. 172](https://www.digitale-sammlungen.de/de/view/bsb11795089?page=182) · DE  
    Lista chętnych do prób z nawozami na piaskach, na czwartym miejscu von Petersdorf z Żychc. — Odczyt ze skanu · XII 2026
+
+100. [„Der Gesellige”, Grudziądz, nr 277, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_277_260968/page/n2) · DE  
+   Rozprawa przeciw Johannowi Gierschewskiemu przed sądem w Grudziądzu, 23 listopada 1900 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
