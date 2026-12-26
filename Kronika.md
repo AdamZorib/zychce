@@ -310,6 +310,12 @@ Przez trzynaście lat był wójtem gminy Konarzyny. [55](https://www.konarzyny.p
 
 W 1933 roku baron urządził w [Brzeźnie Szlacheckim](https://adamzorib.github.io/brzezno-szlacheckie/#lipy1933) obchody 250 lat od bitwy pod Wiedniem. Z jego pomysłu posadzono tam aleję lip. [88](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf) Rośnie do dziś.
 
+### Odwołany napad
+
+30 grudnia 1924 roku gazeta z Chojnic podała, że w Wigilię napadnięto malarza, który pracował w majątku w Żychcach. Ktoś miał go uderzyć młotkiem i zabrać mu 800 złotych. Malarz miał leżeć całą noc w parku. [121](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_300_266056/page/n2)
+
+Tydzień później ta sama gazeta to odwołała. Napisała, że malarz wszystko zmyślił i że takich pieniędzy pewnie nigdy w życiu nie widział. [122](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_004_265853/page/n1) Innej relacji nie znamy.
+
 ### Lampiony dla wojewody
 
 4 marca 1925 roku wojewoda objeżdżał pogranicze. Był w Borzyszkowach, potem w dworze w Żychcach, a stamtąd ruszył do Konarzyn. Przed samochodami jechało dziewięciu jeźdźców. Przy ulicy stały dziewczęta w bieli, z chorągiewkami. Pod plebanią witał go baron. Potem na sali uczennice śpiewały po kaszubsku. Wieczorem wojewoda odjechał do Chojnic przy świetle setek lampionów. [47](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
@@ -579,6 +585,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2 IV 1920** — Dwór szuka zarządcy przez gazetę w Berlinie. W nawiasie: „teren zajęty”. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HYBIIJA4SWC5G5BOPKBUEIVSPJFPL4NI?issuepage=4)
 
 **1922** — Majątek kupuje Tadeusz Lerchenfeld. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
+
+**XII 1924** — Gazeta pisze o napadzie w Wigilię. Po tygodniu odwołuje tę wiadomość. [122](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_004_265853/page/n1)
 
 **4 III 1925** — Wojewoda w dworze, potem w Konarzynach. [47](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_055_266004)
 
@@ -1191,6 +1199,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Deutscher Reichsanzeiger, 2 IX 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) · DE  
    S. 19, wpis sądu w Człuchowie z 18 sierpnia: „Konitzer Fettviehverwerthungsgenossenschaft”. W radzie m.in. właściciel majątku Arthur Kluge z Pagelkau i dzierżawca majątku Adolf von Petersdorff z Sichts. — Odczyt ze skanu · XII 2026
+
+121. [Dziennik Pomorski, 30 XII 1924](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_300_266056/page/n2) · PL  
+   S. 3: napad na malarza w parku w Żychcach w Wigilię. — Odczyt ze skanu · XII 2026
+
+122. [Dziennik Pomorski, 6 I 1925](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_004_265853/page/n1) · PL  
+   S. 2: „Zmyślony napad”. Gazeta odwołuje wiadomość. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
