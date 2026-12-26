@@ -34,15 +34,15 @@ Umowa Marcina i Tomasza Żychckich z 16 października, streszczona po łacinie
 
 W 1621 roku Zofia Żychcka oddała swoje części Żychc za dwieście [florenów](https://adamzorib.github.io/czarne/slownik.html#floren). Oddała też to, co przypadło jej po zmarłym rodzeństwie, Krzysztofie i Elżbiecie. Rok później to samo zrobiła jej siostra Małgorzata. Dostała dwadzieścia florenów więcej. [5](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) Ich ojciec miał na imię Tomasz. Był to najpewniej ten od ogrodu, ale źródło tego nie mówi.
 
+### Kto płaci proboszczowi
+
+Wieś należała do parafii w Konarzynach. W 1629 roku spisano, kto ma płacić proboszczowi. Jan Żychcki miał dawać za pięć opustoszałych gospodarstw. Zrobił z nich [folwark](https://adamzorib.github.io/czarne/slownik.html#folwark). Na liście są też Zajcowie, Grzankowie i Krzysztof Rozek. Kościół w Konarzynach miał tu również kawałek roli i ogród „kole domostwa Zayczyny”. [6](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+
 ### Różek kupuje część wsi
 
 Większą część wsi miał Baltazar Doręgowski. W 1628 roku razem z żoną Katarzyną pozwał Jana Żychckiego. Twierdził, że Jan trzyma więcej ziemi, niż mu się należy. Sąd kazał ją zmierzyć. [5](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 W 1641 roku Doręgowski sprzedał swoje części za cztery tysiące florenów. Kupił je Wawrzyniec Żychcki, zwany Różkiem, z żoną Anną Wolszlegierówną. [7](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) Ziemia wróciła do rodziny, która nosiła nazwisko od wsi. W 1662 roku inny Żychcki, Michał, i jego żona Magdalena sprzedali Krokowskim swoją część Żychc i Chocynę. Dostali jedenaście tysięcy florenów. Jeszcze w tym samym roku Krokowscy oddali im Żychce w zastaw za cztery tysiące. [7](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
-
-### Kto płaci proboszczowi
-
-Wieś należała do parafii w Konarzynach. W 1629 roku spisano, kto ma płacić proboszczowi. Jan Żychcki miał dawać za pięć opustoszałych gospodarstw. Zrobił z nich [folwark](https://adamzorib.github.io/czarne/slownik.html#folwark). Na liście są też Zajcowie, Grzankowie i Krzysztof Rozek. Kościół w Konarzynach miał tu również kawałek roli i ogród „kole domostwa Zayczyny”. [6](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 ### Spalona karczma
 
@@ -96,13 +96,13 @@ Co najmniej od 1836 roku dobra miał Segler. [15](https://www.digitale-sammlung
 
 Johann Rudolph Baudner z Żychc chodził od miejsca do miejsca i sprzedawał szkło. W marcu 1859 roku sąd w Trzebiatowie na Pomorzu wydał za nim list gończy. Baudner miał trafić do aresztu za kradzież, ale po cichu zniknął z miasta. [101](https://www.digitale-sammlungen.de/de/view/bsb10795767?page=815)
 
-List opisał go tak: 28 lat, 5 stóp i 2 cale wzrostu, czyli około 162 centymetrów. Blond włosy i broda, niebieskie oczy, zdrowa cera. Znaków szczególnych brak. Urodził się w miejscu, które zapisano „Oskringlick”. [101](https://www.digitale-sammlungen.de/de/view/bsb10795767?page=815) Gdzie to było, nie wiemy. Czy naprawdę coś ukradł i czy go znaleziono, nie wiemy.
+List opisał go tak: 28 lat, 5 stóp i 2 cale wzrostu, czyli około 162 centymetrów. Blond włosy i broda, niebieskie oczy, zdrowa cera. Znaków szczególnych brak. Urodził się w miejscu, które zapisano „Oskringlick”. [101](https://www.digitale-sammlungen.de/de/view/bsb10795767?page=815) Nie wiemy, gdzie to było, czy Baudner naprawdę coś ukradł i czy go znaleziono.
 
 ![„Der Glashändler Johann Rudolph Baudner aus Sichts”](assets/u_szklarz1859.webp)
 
 Po polsku: handlarz szkłem Johann Rudolph Baudner z Żychc. List gończy z 12 marca. [101](https://www.digitale-sammlungen.de/de/view/bsb10795767?page=815)
 
-### 81 795 talarów
+### Majątek na sprzedaż
 
 Po śmierci Jakoba Seglera majątek wystawiono na sprzedaż. Sąd oszacował dobra „Zychce Nr. 2” na 81 795 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), 15 srebrnych groszy i 9 fenigów. Termin wyznaczono na 12 czerwca 1866 roku. [18](https://www.digitale-sammlungen.de/de/view/bsb10486491?page=190) Kupca najwyraźniej nie było, bo kilka miesięcy później ogłoszono drugi: 27 czerwca 1867 roku. [19](https://www.digitale-sammlungen.de/de/view/bsb10486498?page=638)
 
@@ -110,11 +110,13 @@ Po śmierci Jakoba Seglera majątek wystawiono na sprzedaż. Sąd oszacował dob
 
 Ogłoszenie sądu w Człuchowie. Dobra „Zychce Nr. 2” oszacowano na 81 795 talarów, 15 srebrnych groszy i 9 fenigów. [18](https://www.digitale-sammlungen.de/de/view/bsb10486491?page=190)
 
+### Ranny w głowę
+
 Latem 1866 roku Prusy walczyły z Austrią. 28 lipca na liście rannych wydrukowano: muszkieter Adam Roschek z Sichts, rana głowy. [20](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=154) Nazwisko brzmi jak przydomek Różek z 1641 roku. Czy to ta sama rodzina, nie wiemy.
 
 ### Heros von Borcke
 
-Właśnie w 1867 roku Żychce kupił Johann Heros von Borcke. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Najpewniej od Seglerów, ale umowy nie znaleźliśmy. Był po trzydziestce i miał prawie dwa metry wzrostu. Heros to było jedno z jego czterech imion. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Po niemiecku znaczy „bohater”.
+W 1867 roku Żychce kupił Johann Heros von Borcke. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Najpewniej od Seglerów, ale umowy nie znaleźliśmy. Był po trzydziestce i miał prawie dwa metry wzrostu. Heros to było jedno z jego czterech imion. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Po niemiecku znaczy „bohater”.
 
 W lutym 1862 roku ten pruski oficer popłynął do Ameryki, na wojnę Północy z Południem. Walczył po stronie Południa, które broniło niewolnictwa. Po drodze ostrzelano statek i stracił papiery. Nie znał angielskiego. Generał Stuart i tak go przyjął. 19 czerwca 1863 roku pod Middleburgiem kula przeszła mu przez kark i płuco. Przeżył. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
@@ -132,7 +134,7 @@ We wrześniu 1875 roku koło Chojnic ćwiczyła kawaleria. Na manewry przyjecha
 
 Zagadka wyjaśniła się tego samego dnia. Mieszkaniec tej samej wsi sprzedał duże raki gospodarzowi, u którego książę mieszkał w Chojnicach. Tak trafiły na stół księcia. Kiedy poznał całą historię, roześmiał się: „świeże raki, dobre raki!”. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
-7 września książę przyjechał do Żychc. Dom był niewielki i miał niskie sufity. W gabinecie wisiał portret księcia, a pod nim portret amerykańskiego generała Stuarta. Książę uznał, że powinno być odwrotnie. Berlińska firma, u której Borcke zamówił dania, nie przywiozła ich na czas. Jego żona Magdalena poradziła sobie sama. Na stół trafiły zupa z raków, szynka, pstrągi, z których każdy ważył trzy kilogramy, kuropatwy, lody i winogrona od teścia. Dania z Berlina przyjechały dopiero na kolację. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf) O kawie powiedział: „Taką kawę pije się tylko na Wschodzie i w Sichts”. Został do dziesiątej wieczorem. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+7 września książę przyjechał do Żychc. Dom był niewielki i miał niskie sufity. W gabinecie wisiał portret księcia, a pod nim portret amerykańskiego generała Stuarta. Książę uznał, że powinno być odwrotnie. Berlińska firma, u której Borcke zamówił dania, nie przywiozła ich na czas. Jego żona Magdalena poradziła sobie sama. Na stół trafiły zupa z raków, szynka, pstrągi, z których każdy ważył trzy kilogramy, kuropatwy, lody i winogrona od teścia. Dania z Berlina przyjechały dopiero na kolację. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf) O kawie książę powiedział: „Taką kawę pije się tylko na Wschodzie i w Sichts”. Został do dziesiątej wieczorem. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
 ### Głosowali nie tam, gdzie trzeba
 
@@ -150,9 +152,11 @@ Po polsku: wielka bieda. Początek wiadomości z 10 września 1877 roku. „Bo
 
 We wrześniu tyfus już słabł, ale zbiory znowu przepadły. Części pól w ogóle nie obsiano, bo zabrakło ziarna i sadzeniaków. Przyjechał najwyższy urzędnik prowincji, von Horn. Naradzał się z Borckem i Zieroldem, a potem ruszył obejrzeć wsie. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PP5ZWGIBPHM2IFDXXWHQGQ4GIQEO26LS?issuepage=2) Czy państwo pomogło, gazeta jeszcze nie wiedziała. O pieniądzach dla chorych piszemy w kronice [Borowego Młyna](https://adamzorib.github.io/borowy-mlyn/).
 
-### Dwie siostry
+### Borcke wyjeżdża
 
-Około 1880 roku Borcke wyjechał. W sejmiku prowincji zastąpił go pan von Münchow z [Gockowa](https://adamzorib.github.io/gockowo/). [27](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=222) Majątek kupił wtedy Constantin von Petersdorff. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Według „Osoryi” po dziesięciu latach oddał Żychce synowi Adolfowi. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Niemieckie źródła mówią co innego. W 1902 roku sąd zapisał Adolfa jako dzierżawcę majątku. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) W księdze dóbr z 1903 roku właścicielem jest wciąż ojciec. [38](https://archive.org/details/WestPrussia-AddressBooks) Żona Borckego, Magdalena, zmarła w 1883 roku. Dwa lata później wdowiec ożenił się z jej młodszą siostrą, Tony. [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) [28](https://www.digitale-sammlungen.de/de/view/bsb11499992?page=282) Ich brat Konrad Honig miał sąsiednie [Sąpolno](https://adamzorib.github.io/sapolno/). [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) Borcke umarł w Berlinie w 1895 roku, od skutków rany sprzed trzydziestu dwóch lat. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+Około 1880 roku Borcke wyjechał. W sejmiku prowincji zastąpił go pan von Münchow z [Gockowa](https://adamzorib.github.io/gockowo/). [27](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=222) Majątek kupił wtedy Constantin von Petersdorff. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Według „Osoryi” po dziesięciu latach oddał Żychce synowi Adolfowi. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Niemieckie źródła mówią co innego. W 1902 roku sąd zapisał Adolfa jako dzierżawcę majątku. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) W księdze dóbr z 1903 roku właścicielem jest wciąż ojciec. [38](https://archive.org/details/WestPrussia-AddressBooks)
+
+Żona Borckego, Magdalena, zmarła w 1883 roku. Dwa lata później wdowiec ożenił się z jej młodszą siostrą, Tony. [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) [28](https://www.digitale-sammlungen.de/de/view/bsb11499992?page=282) Ich brat Konrad Honig miał sąsiednie [Sąpolno](https://adamzorib.github.io/sapolno/). [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) Borcke umarł w Berlinie w 1895 roku, od skutków rany sprzed trzydziestu dwóch lat. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 ## 1880–1918 · Palacz, nauczyciel i czaszka tura
 
@@ -178,7 +182,7 @@ W 1887 roku w szkole było pięćdziesięcioro ośmioro uczniów, jedna klasa
 
 Od 1888 roku Gohr zastępował też urzędnika stanu cywilnego. [31](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=209) Mierzył deszcz dla instytutu w Berlinie. [35](https://www.digitale-sammlungen.de/de/view/bsb11795961?page=57) Napisał nawet pracę o tym, którędy burze wędrują nad jeziorami i nad zakolem Wisły. Dostał za nią pierwszą nagrodę. Czy pisał ją jeszcze w Żychcach, nie wiemy, bo potem uczył w Konarzynach i przez ponad dwadzieścia lat w Guttau pod Toruniem. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533)
 
-Nad rzeką Chociną znalazł czaszkę tura. To wielki dziki wół, który dawno wyginął. Czaszka trafiła do muzeum w Gdańsku. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533) Gdzie ją dokładnie znalazł i kiedy, gazeta nie podała.
+Nad rzeką Chociną znalazł czaszkę tura. To wielki dziki wół, który dawno wyginął. Czaszka trafiła do muzeum w Gdańsku. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533) Gdzie ją dokładnie znalazł i kiedy, gazeta nie podała. Gohr ustalił też, że w powiecie człuchowskim żyje żółw błotny. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533)
 
 ### Gospodarz zaorze drogę
 
@@ -216,7 +220,7 @@ We wrześniu 1895 roku gazeta opisała zebranie rolników z powiatu. Pan von P
 
 Pan von Petersdorff z Żychc pyta o odmianę ziemniaka „Weltwunder”. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
-Rok później Petersdorff był na krótkiej liście tych, którzy chcieli sprawdzać nawozy na piaszczystej ziemi. W planie były łubin, żyto i ziemniaki. [99](https://www.digitale-sammlungen.de/de/view/bsb11795089?page=182) Czy próby się odbyły, nie wiemy. Czterdzieści lat później z Żychc wysyłano ziemniaki do Francji i Belgii. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
+Rok później Petersdorff był na krótkiej liście tych, którzy chcieli sprawdzać nawozy na piaszczystej ziemi. W planie były łubin, żyto i ziemniaki. [99](https://www.digitale-sammlungen.de/de/view/bsb11795089?page=182) Czy próby się odbyły, nie wiemy.
 
 ### Kasa dla sąsiadów
 
@@ -326,11 +330,11 @@ Tydzień później ta sama gazeta to odwołała. Napisała, że malarz wszystko 
 
 ### Szesnaścioro z daleka
 
-W grudniu 1925 roku szkoła miała dwie sale, dwóch nauczycieli i sześćdziesięcioro dwoje dzieci. Uczono po polsku. Większość mieszkała blisko, ale szesnaścioro miało do szkoły ponad trzy kilometry. [48](https://polona.pl/preview/57566861-a888-42e8-a21e-d64af1b670f9) W jedną stronę.
+W grudniu 1925 roku szkoła miała dwie sale, dwóch nauczycieli i sześćdziesięcioro dwoje dzieci. Uczono po polsku. Większość mieszkała blisko, ale szesnaścioro miało do szkoły ponad trzy kilometry. [48](https://polona.pl/preview/57566861-a888-42e8-a21e-d64af1b670f9)
 
 ### Czarna Róża szuka Stokrotki
 
-We wrześniu 1932 roku „Moje Pisemko”, gazetka dla dzieci, odpowiedziało na listy. „Czarnej Róży” spodobała się powieść „Trzy Kamienie”. Redakcja się cieszyła. Pod spodem było ogłoszenie: „Czarna Róża (Basia Lerchenfeld, lat 13, Żychce, pow. Chojnice, pocz. Konarzyny) pragnie korespondować ze Stokrotką”. [51](https://polona.pl/preview/3199e826-dad9-4cc2-ae5c-20a3c887e653) Czy Stokrotka odpisała, nie wiemy. Basia wróci w tej kronice siedem lat później, na koniu.
+We wrześniu 1932 roku „Moje Pisemko”, gazetka dla dzieci, odpowiedziało na listy. „Czarnej Róży” spodobała się powieść „Trzy Kamienie”. Redakcja się cieszyła. Pod spodem było ogłoszenie: „Czarna Róża (Basia Lerchenfeld, lat 13, Żychce, pow. Chojnice, pocz. Konarzyny) pragnie korespondować ze Stokrotką”. [51](https://polona.pl/preview/3199e826-dad9-4cc2-ae5c-20a3c887e653) Czy Stokrotka odpisała, nie wiemy. Co stało się z Basią w 1939 roku, opisuje rozdział Ucieczka Basi.
 
 ![Czarna Róża](assets/1932_czarnaroza.webp)
 
@@ -361,6 +365,8 @@ Majątek w liczbach, z tej samej gazety. [53](https://archive.org/details/kpbc
 ### Rzeka, która zalewa łąki
 
 28 listopada 1938 roku w lokalu Brewki w Zielonej Chocinie zebrała się Spółka Wodna. Przewodniczył baron. Pięć lat regulowano rzekę Chocinę, za sto dwadzieścia tysięcy złotych. A ludzie skarżyli się, że dolny bieg jest zamulony i woda zalewa łąki. [54](https://polona.pl/preview/3dc4e35a-7ec8-48ad-8bc8-ea1daefa2063)
+
+### Baronówna przed sklepem
 
 Edmund Brewka prowadził sklep w Konarzynach. Jego córka zapamiętała, jak zajechała tam konno najstarsza baronówna. Brewka wyszedł i obsłużył ją przed sklepem, więc nie musiała zsiadać. Robotnicy z majątku kupowali śledzie, bo były najtańsze. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
@@ -416,19 +422,15 @@ W grudniu Niemcy zabronili zabijać drób i pisać pamiętniki. Baronowa robi�
 
 ### Wujek Leski
 
-Barona szukało Gestapo. Ukrywał się w Warszawie jako Leski. Najmłodsza córka, Gabriela, musiała mówić do ojca „wujku”. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Do Żychc już nie wrócił. Po wojnie zajmował się tym, na czym się znał: był głównym hodowcą ziemniaka w majątku Podole Wielkie. Umarł w 1955 roku. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
-
-W 2002 roku „Dziennik Bałtycki” opisał Jerzego Dąbrowę-Januszewskiego, dziennikarza i pisarza ze Słupska. Kaszubscy studenci przyznali mu Medal Stolema, nagrodę dla ludzi zasłużonych dla Kaszub. Urodził się w 1942 roku w Zemborzycach koło Lublina. Rodzina jego matki przebywała tam po ucieczce z Pomorza. Matka, Barbara z domu Lerchenfeld, pochodziła z Żychc. Dlatego, jak napisała gazeta, polubił te strony. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67582)
-
-Matka to najpewniej Basia, która w 1939 roku uciekała konno. Zgadzają się imię, nazwisko i wieś. Gazeta nie napisała jednak, że była córką barona.
+Barona szukało Gestapo. Ukrywał się w Warszawie jako Leski. Najmłodsza córka, Gabriela, musiała mówić do ojca „wujku”. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Do Żychc już nie wrócił. Po wojnie był głównym hodowcą ziemniaka w majątku Podole Wielkie. Umarł w 1955 roku. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
 
 ### Leśniczy
 
-Teodor Chlebosz, ten od święta lasu, dowodził w Konarzynach oddziałem „Gryfa Pomorskiego”, tajnej polskiej organizacji. Budował bunkry. Aresztowano go w kwietniu 1944 roku. Z obozu Stutthof wrócił w marcu 1945. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-3-2021.pdf)
+Leśniczy z Żychc Teodor Chlebosz, który w 1933 roku prowadził święto lasu, dowodził w Konarzynach oddziałem „Gryfa Pomorskiego”, tajnej polskiej organizacji. Budował bunkry. Aresztowano go w kwietniu 1944 roku. Z obozu Stutthof wrócił w marcu 1945. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-3-2021.pdf)
 
 Po wojnie nękała go z kolei polska bezpieka. Wstąpił do partii, żeby nie stracić pracy. Po dwóch latach go wyrzucono i odebrano mu broń. Umarł w 1956 roku. Miał pięćdziesiąt siedem lat. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-3-2021.pdf)
 
-### Linka
+### Tyborczyk i policjant Mazur
 
 Władysław Tyborczyk pracował na majątku od 1928 roku. W wojnę należał do „Gryfa”. Ukrywał się najpierw w lesie, potem w budynkach gospodarczych dworu. W październiku 1944 roku wydał go pracownik majątku, którego po wojnie za to ukarano. Niemiecki policjant Mazur strzelał do Tyborczyka i chybił. Potem przyłożył mu broń do głowy, ale broń się zacięła. Założono mu linkę na szyję i tak poprowadzono do Konarzyn. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
 
@@ -448,7 +450,7 @@ Pod koniec lutego 1945 roku Niemcy bronili się na linii Zielona Huta, Żychce,
 
 W latach pięćdziesiątych rozbierano jeden z budynków gospodarczych. Na strychu leżało drewniane śmigło berlińskiej firmy Garuda, z 1915 roku. [66](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-21-2026.pdf) Skąd się tam wzięło, nie wiemy.
 
-### Kucharka i garnki
+### Państwowe gospodarstwo
 
 W 1955 roku pobrało się dwoje pracowników tutejszego gospodarstwa. Ona gotowała w zakładowej kuchni, on zaglądał do garnków. Tak opowiadali po pięćdziesięciu latach. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81946)
 
@@ -462,7 +464,9 @@ Jesienią 1981 roku mieszkańcy zwołali zebranie. Postanowili zbudować sklep 
 
 Otwarcie zapowiedziano na lipcowe święto. Dziesięć dni wcześniej przyjechali goście z województwa. Zobaczyli gołe mury i wątpili, że to się uda. Udało się, bo pracowano też nocami. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672) Gazeta z 1985 roku podaje daty o rok wcześniejsze. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398)
 
-Ta sama gazeta z 1985 roku pisała też o drodze. W 1982 roku mieszkańcy [Kiełpina](https://adamzorib.github.io/kielpin/) w gminie Konarzyny w kilka miesięcy połączyli swoją wieś z Żychcami. Odcinek miał 1550 metrów. Teren równali i pobocza robili sami, własnymi ciągnikami. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398)
+### Droga do Kiełpina
+
+W 1982 roku mieszkańcy [Kiełpina](https://adamzorib.github.io/kielpin/) w gminie Konarzyny w kilka miesięcy połączyli swoją wieś z Żychcami. Odcinek miał 1550 metrów. Teren równali i pobocza robili sami, własnymi ciągnikami. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398)
 
 ### Lista sklepowej
 
@@ -482,11 +486,17 @@ Wójt Przechlewa odpowiadał, że firma nie pokazała wszystkich dokumentów o 
 
 Pod koniec 2001 roku firma Poldanor chciała zbudować koło Żychc fermę na szesnaście tysięcy prosiąt. Mieszkańcy gminy bali się smrodu i skażenia wód gruntowych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71648) [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649) Protestowała też sąsiednia gmina Chojnice. Jej wójt mówił o „śmierdzącym pomniku XXI wieku”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649) W Garbku petycję przeciw fermie podpisali prawie wszyscy dorośli. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390) Jak skończył się spór, jeszcze nie ustaliliśmy.
 
+### Pisarz, którego matka była z Żychc
+
+W 2002 roku „Dziennik Bałtycki” opisał Jerzego Dąbrowę-Januszewskiego, dziennikarza i pisarza ze Słupska. Kaszubscy studenci przyznali mu Medal Stolema, nagrodę dla ludzi zasłużonych dla Kaszub. Urodził się w 1942 roku w Zemborzycach koło Lublina. Rodzina jego matki przebywała tam po ucieczce z Pomorza. Matka, Barbara z domu Lerchenfeld, pochodziła z Żychc. Dlatego, jak napisała gazeta, polubił te strony. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67582)
+
+Matka to najpewniej Basia, która w 1939 roku uciekała konno. Zgadzają się imię, nazwisko i wieś. Gazeta nie napisała jednak, że była córką barona.
+
 ### Haft ze szkoły
 
 Wiosną 2007 roku w domu kultury w [Przechlewie](https://adamzorib.github.io/przechlewo/) pokazano, co kobiety z sekcji haftu zrobiły przez jesień i zimę. Najstarsza miała 85 lat. Wystawiła krzyżykowy haft Łemków, górali z Karpat. Sama pochodziła z Łemkowszczyzny. „Potem losy rzuciły ją do podchojnickich Żychc”, opowiadała instruktorka. Ten haft pamiętała jeszcze ze szkoły podstawowej. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82051)
 
-### Pod pionową ścianę
+### Biegacz z Żychc
 
 Biegacz Grzegorz Dorszyński z Człuchowa pochodzi z Żychc. W lipcu 2009 roku gazeta napisała o jego starcie w mistrzostwach Europy w biegach górskich w Austrii. Startowało 82 zawodników z 24 krajów. Był czterdziesty, najlepszy z pięciu Polaków. Według gazety żaden Polak nie zajął dotąd wyższego miejsca. Poprzedni rekord, 53. miejsce z 2003 roku, też należał do niego. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
 
@@ -506,7 +516,7 @@ W 2024 roku ściany dwóch przystanków wyklejono zdjęciami. Jest na nich daw
 
 ### Czego nie wiemy
 
-Nie wiemy, kiedy zbudowano dwór ani co z niego dziś zostało. Gazeta z 1937 roku pisała, że dwór ma ponad trzysta lat, ale nie podała dowodu. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792) Nie wiemy, gdzie stała szkoła i kiedy ją zamknięto. Jej kronika się zachowała, ale jeszcze jej nie czytaliśmy. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Nie znamy nazwisk wszystkich osadników z 1936 roku. Nie znaleźliśmy też umowy, na mocy której Heros von Borcke kupił majątek. W 1893 roku wydał książkę, w której opisał wizytę księcia. Znamy ją tylko z artykułu. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+Nie wiemy, kiedy zbudowano dwór ani co z niego dziś zostało. Gazeta z 1937 roku pisała, że dwór ma ponad trzysta lat, ale nie podała dowodu. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792) Nie wiemy, gdzie stała szkoła i kiedy ją zamknięto. Jej kronika się zachowała, ale jeszcze jej nie czytaliśmy. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Nie znamy nazwisk wszystkich osadników z 1936 roku. W 1893 roku Heros von Borcke wydał książkę, w której opisał wizytę księcia. Znamy ją tylko z artykułu. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
 ## Kalendarium
 
@@ -544,7 +554,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **12 VI 1866** — Pierwszy termin sprzedaży majątku. [18](https://www.digitale-sammlungen.de/de/view/bsb10486491?page=190)
 
+**28 VII 1866** — Adam Roschek z Żychc na liście rannych w wojnie z Austrią. [20](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=154)
+
 **1867** — Heros von Borcke kupuje Żychce. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+
+**1874** — Borcke jest wójtem i urzędnikiem stanu cywilnego. [24](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=404)
 
 **7 IX 1875** — Książę Fryderyk Karol w gościnie u Borckego. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
@@ -560,29 +574,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — Szkoła ewangelicka ma 58 uczniów, uczy Ernst Gohr. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
 
-**28 II 1893** — Ogłoszenie o drodze, którą gospodarz chce zaorać. [36](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=177)
-
 **1894** — Muzeum pisze o wypchanych zwierzętach dla szkoły. [37](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301)
 
-**II 1895** — Gazeta: Petersdorff mówi rolnikom o roślinie, której nie jedzą zwierzęta. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_033_257263/page/n8)
-
-**24 VI 1895** — Termin dzierżawy łowienia ryb. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_142_257385/page/n5)
-
-**IX 1895** — Petersdorff pyta o ziemniaka „Cud świata”. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
-
 **I 1896** — Kasa pożyczkowa dla Sąpolna, Żychc i sąsiadów. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G2YRPUJSNTGHNBRP5PAPA7CTD6WMC2VL?issuepage=35)
-
-**13 XI 1898** — Wystawa drobiu w Chojnicach. Nagroda dla pani von Petersdorff. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_268_259333/page/n1)
 
 **17 VI 1900** — Napad na sklep w Konarzynach. Wśród skazanych dwaj ludzie z Żychc. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
 
 **IX 1900** — Gazeta: w Żychcach uruchomiono telegraf. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_217_260894/page/n1)
 
 **23 XI 1900** — Sąd uniewinnia karczmarza, który wysłał do Berlina 123 sarny. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_277_260968/page/n2)
-
-**14 VI 1903** — Rój pszczół ściga źrebię na wybudowaniach pod Nierostowem. [118](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_143_164330/page/n4)
-
-**X 1905** — Pani von Petersdorff sprzedaje „duże kaczki z Żychc”. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KZQ7QCQSQVX3C6UQ2Y3YJFPLM325BZDO?issuepage=8)
 
 **1 XII 1905** — Spis pyta o język. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
 
@@ -626,6 +626,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 II 1945** — Front koło Żychc. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
+**1945** — Tymczasowy obóz pracy dla Niemców. Umiera w nim na tyfus Maria Bonin. [65](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf)
+
 **14 VII 1955** — Umiera Tadeusz Lerchenfeld. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
 
 **30 X 1961** — Sąd skazuje policjanta Mazura na śmierć. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
@@ -638,7 +640,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 2001** — Protest przeciw fermie. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649)
 
-**V 2007** — Gazeta o hafcie najstarszej uczestniczki sekcji z Przechlewa, którą losy rzuciły kiedyś do Żychc. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82051)
+**26 IV 2002** — Gazeta opisuje pisarza Jerzego Dąbrowę-Januszewskiego. Jego matka pochodziła z Żychc. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67582)
 
 **VII 2009** — Gazeta: Grzegorz Dorszyński czterdziesty w mistrzostwach Europy w biegach górskich. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
 
