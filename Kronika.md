@@ -210,7 +210,7 @@ Po polsku: łowienie ryb latem i zimą. Ogłoszenie dworu w Żychcach z czerw
 
 ### Ziemniak „Cud świata”
 
-We wrześniu 1895 roku gazeta opisała zebranie rolników z powiatu. Pan von Petersdorff z Żychc zapytał, czy ktoś już sadził ziemniaki odmiany „Weltwunder”, czyli „Cud świata”. Chciał wiedzieć, czy mają dość skrobi. Pytał najpewniej z myślą o gorzelni. Rolnik z [Przechlewa](https://adamzorib.github.io/przechlewo/) odpowiedział, że skrobi jest mniej, ale plon tak duży, że się opłaca. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+We wrześniu 1895 roku gazeta opisała zebranie rolników z powiatu. Pan von Petersdorff z Żychc zapytał, czy ktoś już sadził ziemniaki odmiany „Weltwunder”, czyli „Cud świata”. Chciał wiedzieć, czy mają dość skrobi. Pytał najpewniej z myślą o gorzelni. Rolnik z Przechlewa odpowiedział, że skrobi jest mniej, ale plon tak duży, że się opłaca. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 ![„Cud świata”](assets/u_weltwunder1895.webp)
 
@@ -482,6 +482,16 @@ Wójt Przechlewa odpowiadał, że firma nie pokazała wszystkich dokumentów o 
 
 Pod koniec 2001 roku firma Poldanor chciała zbudować koło Żychc fermę na szesnaście tysięcy prosiąt. Mieszkańcy gminy bali się smrodu i skażenia wód gruntowych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71648) [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649) Protestowała też sąsiednia gmina Chojnice. Jej wójt mówił o „śmierdzącym pomniku XXI wieku”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649) W Garbku petycję przeciw fermie podpisali prawie wszyscy dorośli. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390) Jak skończył się spór, jeszcze nie ustaliliśmy.
 
+### Haft ze szkoły
+
+Wiosną 2007 roku w domu kultury w [Przechlewie](https://adamzorib.github.io/przechlewo/) pokazano, co kobiety z sekcji haftu zrobiły przez jesień i zimę. Najstarsza miała 85 lat. Wystawiła krzyżykowy haft Łemków, górali z Karpat. Sama pochodziła z Łemkowszczyzny. „Potem losy rzuciły ją do podchojnickich Żychc”, opowiadała instruktorka. Ten haft pamiętała jeszcze ze szkoły podstawowej. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82051)
+
+### Pod pionową ścianę
+
+Biegacz Grzegorz Dorszyński z Człuchowa pochodzi z Żychc. W lipcu 2009 roku gazeta napisała o jego starcie w mistrzostwach Europy w biegach górskich w Austrii. Startowało 82 zawodników z 24 krajów. Był czterdziesty, najlepszy z pięciu Polaków. Według gazety żaden Polak nie zajął dotąd wyższego miejsca. Poprzedni rekord, 53. miejsce z 2003 roku, też należał do niego. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
+
+Trasa miała tylko 11,6 kilometra, ale start był na wysokości około 900 metrów, a meta na 2200. „Musieliśmy podbiec pod praktycznie pionową ścianę”, opowiadał o ostatnim kilometrze. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
+
 ### „Szkoda o tym mówić”
 
 W 2016 roku Gabriela Niemojowska, najmłodsza córka barona, wspominała Żychce w swoim mieszkaniu w Sopocie. Ojciec zabrał ją raz na jezioro i złapał wielkiego suma. Kilka lat wcześniej pojechała zobaczyć dom. „Ruina i błoto w koło, nawet tego wielkiego komina już nie było”. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Zmarła w 2022 roku. [83](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
@@ -627,6 +637,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IV 2000** — Gazeta o chlewniach, na które według spółki nie zgodziły się gminy. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59852)
 
 **XII 2001** — Protest przeciw fermie. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649)
+
+**V 2007** — Gazeta o hafcie najstarszej uczestniczki sekcji z Przechlewa, którą losy rzuciły kiedyś do Żychc. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82051)
+
+**VII 2009** — Gazeta: Grzegorz Dorszyński czterdziesty w mistrzostwach Europy w biegach górskich. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419)
 
 **2024** — Zdjęcia dworu i parku na przystankach. [77](https://www.konarzyny.pl/inwestycje/2024-aktywne-solectwo-pomorskie/)
 
@@ -1205,6 +1219,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [Dziennik Pomorski, 6 I 1925](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_004_265853/page/n1) · PL  
    S. 2: „Zmyślony napad”. Gazeta odwołuje wiadomość. — Odczyt ze skanu · XII 2026
+
+123. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82051) · PL  
+   S. 14: „Pokazały, co zrobiły najlepszego”, wystawa haftu w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
+
+124. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 24 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) · PL  
+   S. 14: „Z Polaków był najszybszy”, mistrzostwa Europy w biegach górskich. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
