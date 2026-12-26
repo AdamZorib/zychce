@@ -176,6 +176,10 @@ Od 1888 roku Gohr zastępował też urzędnika stanu cywilnego. [31](https://ww
 
 Nad rzeką Chociną znalazł czaszkę tura. To wielki dziki wół, który dawno wyginął. Czaszka trafiła do muzeum w Gdańsku. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533) Gdzie ją dokładnie znalazł i kiedy, gazeta nie podała.
 
+### Gospodarz zaorze drogę
+
+W lutym 1893 roku gospodarz Hasse z Jonek chciał zaorać kawałek drogi z Niepszczołąga do Zielonej Chociny. Ten kawałek szedł przez jego pole. Ludzie mieli odtąd jeździć przez Jonki. Wójt z Żychc, Reichenau, dał sąsiadom cztery tygodnie na sprzeciw. [36](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=177) Reichenau dzierżawił wtedy majątek. On też mierzył deszcz. [34](https://www.digitale-sammlungen.de/de/view/bsb11521874?page=42)
+
 ### Zwierzęta wracają wypchane
 
 Muzeum w Gdańsku robiło szkołom przysługę. Kto przysłał świeżą skórę zwierzęcia, dostawał ją z powrotem wypchaną, jeśli się dało. Za darmo. W sprawozdaniu z 1894 roku jest i szkoła z Żychc. [37](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301) Co przysłała, nie napisano. Zapewne zajął się tym Gohr, który uczył tu wtedy i współpracował z muzeum. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533)
@@ -183,10 +187,6 @@ Muzeum w Gdańsku robiło szkołom przysługę. Kto przysłał świeżą skór�
 ![„Ausgestopft zurück”](assets/ptaki-szkola-1894.webp)
 
 Muzeum w Gdańsku odsyła szkołom wypchane zwierzęta. W trzecim zdaniu są Żychce: „Sichts bei Gr. Konarczyn”. [37](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301)
-
-### Gospodarz zaorze drogę
-
-W lutym 1893 roku gospodarz Hasse z Jonek chciał zaorać kawałek drogi z Niepszczołąga do Zielonej Chociny. Ten kawałek szedł przez jego pole. Ludzie mieli odtąd jeździć przez Jonki. Wójt z Żychc, Reichenau, dał sąsiadom cztery tygodnie na sprzeciw. [36](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=177) Reichenau dzierżawił wtedy majątek. On też mierzył deszcz. [34](https://www.digitale-sammlungen.de/de/view/bsb11521874?page=42)
 
 ### Roślina, której nie chciały zwierzęta
 
@@ -464,13 +464,13 @@ Pod koniec 2001 roku firma Poldanor chciała zbudować koło Żychc fermę na s
 
 W 2021 roku gmina dostała pieniądze na wymianę 769 metrów starych rur wodociągowych. [78](https://www.konarzyny.pl/inwestycje/przebudowa-glownego-wodociagu-zasislajacego-miescowosc-zychce-odtworzenie-nawierzchni-chodnika-po-wykonaniu-robot-budowa-punktu-czerpania-wody-do-celow-p-poz/) Dostała też pieniądze na lampy, we wsi i przy ścieżce rowerowej do Osad. [79](https://www.konarzyny.pl/inwestycje/budowa-oswietlenia-ulicznego-z-miejscowosci-zychce-oraz-oswietlenia-sciezki-rowerowej-do-miejscowosci-zychckie-osady/) Były to pieniądze dla miejsc, w których zlikwidowano pegeery. [78](https://www.konarzyny.pl/inwestycje/przebudowa-glownego-wodociagu-zasislajacego-miescowosc-zychce-odtworzenie-nawierzchni-chodnika-po-wykonaniu-robot-budowa-punktu-czerpania-wody-do-celow-p-poz/)
 
-### Przystanek z baronem
-
-W 2024 roku ściany dwóch przystanków wyklejono zdjęciami. Jest na nich dawny dwór Lerchenfeldów, park i jezioro. Obok jest informacja o instytucie ziemniaka. We wrześniu w świetlicy opowiadano o historii wsi. [77](https://www.konarzyny.pl/inwestycje/2024-aktywne-solectwo-pomorskie/)
-
 ### „Szkoda o tym mówić”
 
 W 2016 roku Gabriela Niemojowska, najmłodsza córka barona, wspominała Żychce w swoim mieszkaniu w Sopocie. Ojciec zabrał ją raz na jezioro i złapał wielkiego suma. Kilka lat wcześniej pojechała zobaczyć dom. „Ruina i błoto w koło, nawet tego wielkiego komina już nie było”. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Zmarła w 2022 roku. [83](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
+
+### Przystanek z baronem
+
+W 2024 roku ściany dwóch przystanków wyklejono zdjęciami. Jest na nich dawny dwór Lerchenfeldów, park i jezioro. Obok jest informacja o instytucie ziemniaka. We wrześniu w świetlicy opowiadano o historii wsi. [77](https://www.konarzyny.pl/inwestycje/2024-aktywne-solectwo-pomorskie/)
 
 ### Czego nie wiemy
 
