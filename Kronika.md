@@ -92,13 +92,13 @@ Nauczyciela wybierał dwór. [94](https://www.digitale-sammlungen.de/de/view/bsb
 
 Co najmniej od 1836 roku dobra miał Segler. [15](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=749) Albert Segler z Żychc siedział w 1858 roku w Chojnicach za długi. W nocy na 19 października uciekł z aresztu. Zarzucono mu bunt i zniszczenie mienia. [17](https://www.digitale-sammlungen.de/de/view/bsb10687612?page=117) Kim był dla właściciela, ogłoszenie nie podaje.
 
-### 81 795 talarów
+### 81 795 talarów
 
-Po śmierci Jakoba Seglera majątek wystawiono na sprzedaż. Sąd oszacował dobra „Zychce Nr. 2” na 81 795 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), 15 srebrnych groszy i 9 fenigów. Termin wyznaczono na 12 czerwca 1866 roku. [18](https://www.digitale-sammlungen.de/de/view/bsb10486491?page=190) Kupca najwyraźniej nie było, bo kilka miesięcy później ogłoszono drugi: 27 czerwca 1867 roku. [19](https://www.digitale-sammlungen.de/de/view/bsb10486498?page=638)
+Po śmierci Jakoba Seglera majątek wystawiono na sprzedaż. Sąd oszacował dobra „Zychce Nr. 2” na 81 795 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), 15 srebrnych groszy i 9 fenigów. Termin wyznaczono na 12 czerwca 1866 roku. [18](https://www.digitale-sammlungen.de/de/view/bsb10486491?page=190) Kupca najwyraźniej nie było, bo kilka miesięcy później ogłoszono drugi: 27 czerwca 1867 roku. [19](https://www.digitale-sammlungen.de/de/view/bsb10486498?page=638)
 
 ![Dobra na sprzedaż](assets/sprzedaz-1866.webp)
 
-Ogłoszenie sądu w Człuchowie. Dobra „Zychce Nr. 2” oszacowano na 81 795 talarów, 15 srebrnych groszy i 9 fenigów. [18](https://www.digitale-sammlungen.de/de/view/bsb10486491?page=190)
+Ogłoszenie sądu w Człuchowie. Dobra „Zychce Nr. 2” oszacowano na 81 795 talarów, 15 srebrnych groszy i 9 fenigów. [18](https://www.digitale-sammlungen.de/de/view/bsb10486491?page=190)
 
 Latem 1866 roku Prusy walczyły z Austrią. 28 lipca na liście rannych wydrukowano: muszkieter Adam Roschek z Sichts, rana głowy. [20](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=154) Nazwisko brzmi jak przydomek Różek z 1641 roku. Czy to ta sama rodzina, nie wiemy.
 
@@ -772,7 +772,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Nr 3 ogłoszeń: „Der Oekonom Albert Segler, aus Sichts” uciekł z aresztu za długi w Chojnicach w nocy na 19 X 1858. — Odczyt ze skanu · XII 2026
 
 18. [Königlich Preußischer Staats-Anzeiger, 14 I 1866](https://www.digitale-sammlungen.de/de/view/bsb10486491?page=190) · DE  
-   Ogłoszenie sądu w Człuchowie z 1 XII 1865: dobra „Zychce Nr. 2” spadkobierców Jakoba Seglera, taksa 81 795 talarów, termin 12 VI 1866. — Odczyt ze skanu · XII 2026
+   Ogłoszenie sądu w Człuchowie z 1 XII 1865: dobra „Zychce Nr. 2” spadkobierców Jakoba Seglera, taksa 81 795 talarów, termin 12 VI 1866. — Odczyt ze skanu · XII 2026
 
 19. [Königlich Preußischer Staats-Anzeiger, 14 II 1867](https://www.digitale-sammlungen.de/de/view/bsb10486498?page=638) · DE  
    „Nothwendiger Verkauf”: dobra Sichts nr 2 i gospodarstwo nr 11 mają iść pod młotek 27 VI 1867 dla podziału spadku. — Odczyt ze skanu · XII 2026
