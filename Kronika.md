@@ -240,6 +240,14 @@ Karczmarz polował też na ziemi szwagra, Kuhna. Szwagier mu pozwolił, ale mia�
 
 Sąd Rzeszy uchylił ten wyrok. Uznał, że prawo do polowania może mieć człowiek, ale nie dwór. Sprawę odesłał do sądu w Grudziądzu. Obrońca mówił tam, że w Żychcach nie zawiadomiono ludzi, kto ma to prawo, więc nie ma go nikt. Sąd uznał, że tej sprawy nie wyjaśniono. Świadkowie też nie umieli powiedzieć, czy karczmarz polował bezprawnie. 23 listopada 1900 roku go uniewinniono. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_277_260968/page/n2)
 
+### Pszczoły i źrebię
+
+W niedzielę 14 czerwca 1903 roku na wybudowaniach pod Nierostowem pasło się źrebię gospodarza Douglasa. Nagle napadł je rój pszczół. Źrebię pognało przed siebie, wpadło do małego stawu i ugrzęzło. Wyciągnięto je żywe, ale z wielkim trudem. Czy przeżyło, gazeta jeszcze nie wiedziała. [118](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_143_164330/page/n4)
+
+![Źrebię w stawie](assets/u_zrebie1903.webp)
+
+Cała wiadomość z 17 czerwca 1903 roku. „Bienenschwarm” to rój pszczół. [118](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_143_164330/page/n4)
+
 ### Duże kaczki z Żychc
 
 W październiku 1905 roku pani von Petersdorff ogłosiła, że sprzedaje do hodowli „duże kaczki z Żychc”. Były niebieskie albo czarne. Pochodziły od kaczek z Rouen we Francji i od niebieskich szwedzkich. Kaczor z dwiema kaczkami kosztował dwanaście marek z opakowaniem i dowozem na stację w Sąpolnie. Kto odebrał ptaki we dworze, płacił dziesięć. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KZQ7QCQSQVX3C6UQ2Y3YJFPLM325BZDO?issuepage=8)
@@ -551,6 +559,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1900** — Gazeta: w Żychcach uruchomiono telegraf. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_217_260894/page/n1)
 
 **23 XI 1900** — Sąd uniewinnia karczmarza, który wysłał do Berlina 123 sarny. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_277_260968/page/n2)
+
+**14 VI 1903** — Rój pszczół ściga źrebię na wybudowaniach pod Nierostowem. [118](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_143_164330/page/n4)
 
 **X 1905** — Pani von Petersdorff sprzedaje „duże kaczki z Żychc”. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KZQ7QCQSQVX3C6UQ2Y3YJFPLM325BZDO?issuepage=8)
 
@@ -1168,6 +1178,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 117. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 IV 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59852) · PL  
    S. 3: zapowiedź zwolnień w spółce Poldanor, wypowiedzi członka zarządu i wójta Przechlewa o planowanych chlewniach w Dąbrowie i Żychcach. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [„Die Presse”, Toruń, nr 143, 21 VI 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_143_164330/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 17 czerwca: rój pszczół i źrebię Douglasa — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
