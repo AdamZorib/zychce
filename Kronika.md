@@ -144,6 +144,10 @@ W marcu 1878 roku komisja uznała, że głosowanie w obwodzie Żychc i w ob
 
 W 1877 roku na północy powiatu był głód i tyfus. Gazeta wymieniła okręgi Lipnica, Zielona Chocina, Borowy Młyn, Borzyszkowy i Brzeźno. Mieszkało tam około siedmiu tysięcy ludzi. Powiat przeznaczył dla nich żywność za mniej więcej szesnaście tysięcy marek. Rozdzielali ją dwaj właściciele ziemscy: Borcke z Żychc i Zierold, najpewniej z Konarzynek. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PP5ZWGIBPHM2IFDXXWHQGQ4GIQEO26LS?issuepage=2)
 
+![„Großer Nothstand”](assets/u_glod1877.webp)
+
+Po polsku: wielka bieda. Początek wiadomości z 10 września 1877 roku. „Borcke-Sichts” to Borcke z Żychc. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PP5ZWGIBPHM2IFDXXWHQGQ4GIQEO26LS?issuepage=2)
+
 We wrześniu tyfus już słabł, ale zbiory znowu przepadły. Części pól w ogóle nie obsiano, bo zabrakło ziarna i sadzeniaków. Przyjechał najwyższy urzędnik prowincji, von Horn. Naradzał się z Borckem i Zieroldem, a potem ruszył obejrzeć wsie. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PP5ZWGIBPHM2IFDXXWHQGQ4GIQEO26LS?issuepage=2) Czy państwo pomogło, gazeta jeszcze nie wiedziała. O pieniądzach dla chorych piszemy w kronice [Borowego Młyna](https://adamzorib.github.io/borowy-mlyn/).
 
 ### Dwie siostry
@@ -1153,7 +1157,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Ogłoszenie: dwór w Żychcach wydzierżawia łowienie ryb i łąki — Odczyt ze skanu · XII 2026
 
 109. [Düsseldorfer Volksblatt, 10 IX 1877](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PP5ZWGIBPHM2IFDXXWHQGQ4GIQEO26LS?issuepage=2) · DE  
-   S. 2: głód i tyfus w pięciu okręgach powiatu człuchowskiego. — Tekst rozpoznany maszynowo · XII 2026
+   S. 2: głód i tyfus w pięciu okręgach powiatu człuchowskiego. — Odczyt ze skanu · XII 2026
 
 110. [Deutscher Reichsanzeiger, 11 II 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G2YRPUJSNTGHNBRP5PAPA7CTD6WMC2VL?issuepage=35) · DE  
    S. 35–36: wpis kasy pożyczkowej z siedzibą w Sąpolnie. — Tekst rozpoznany maszynowo · XII 2026
