@@ -216,7 +216,7 @@ Rok później Petersdorff był na krótkiej liście tych, którzy chcieli sprawd
 
 ### Kasa dla sąsiadów
 
-Na początku 1896 roku wpisano do rejestru kasę oszczędności i pożyczek z siedzibą w Sąpolnie. Mogli do niej należeć mieszkańcy Żychc, Sąpolna, Konarzyn, Konarzynek, [Dąbrowy](https://adamzorib.github.io/dabrowa/), Nowej Wsi i Ciecholew. Kto wstąpił, odpowiadał za długi kasy całym majątkiem. Kierował nią pastor Georg Endemann z Sąpolna. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G2YRPUJSNTGHNBRP5PAPA7CTD6WMC2VL?issuepage=35)
+Na początku 1896 roku wpisano do rejestru kasę oszczędności i pożyczek z siedzibą w Sąpolnie. Mogli do niej należeć mieszkańcy Żychc, Sąpolna, Konarzyn, Konarzynek, Dąbrowy, Nowej Wsi i Ciecholew. Kto wstąpił, odpowiadał za długi kasy całym majątkiem. Kierował nią pastor Georg Endemann z Sąpolna. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G2YRPUJSNTGHNBRP5PAPA7CTD6WMC2VL?issuepage=35)
 
 W lipcu 1904 roku na czele rady nadzorczej stanął nauczyciel Käwert z Żychc. Zastąpił nauczyciela z Sąpolna, który się wyprowadził. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBSO4CF4LNRSLHS4CCONCVCONPOTOSKG?issuepage=24) Ilu ludzi z Żychc wzięło pożyczkę, nie wiemy.
 
@@ -458,6 +458,10 @@ W 2021 roku Żychce miały 361 mieszkańców, o piętnastu mniej niż w 2002
 
 ### Szesnaście tysięcy prosiąt
 
+W kwietniu 2000 roku gazeta opisała spór gmin z duńską firmą Poldanor, która hodowała świnie. Firma chciała postawić chlewnie w [Dąbrowie](https://adamzorib.github.io/dabrowa/) i w Żychcach. Rozmawiała o tym z gminami Przechlewo i Konarzyny. Według gazety wiosną 1999 roku samorządowcy dobrze oceniali te plany, ale potem pojawił się sprzeciw. Firma mówiła, że między innymi dlatego 30 osób prawdopodobnie straci pracę. Członek zarządu przypominał, że w obu wsiach świnie hodowano już w PGR i wtedy „nikomu nie przeszkadzały”. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59852)
+
+Wójt Przechlewa odpowiadał, że firma nie pokazała wszystkich dokumentów o ochronie środowiska. „Nie damy się szantażować”, powiedział. Na firmę narzekali prawie wszyscy wójtowie powiatu. Gazeta podała też, że w badaniach z lat 1994–1999 woda w Brdzie się nie pogorszyła. Co mówiła gmina Konarzyny, w której leżą Żychce, nie napisała. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59852)
+
 Pod koniec 2001 roku firma Poldanor chciała zbudować koło Żychc fermę na szesnaście tysięcy prosiąt. Mieszkańcy gminy bali się smrodu i skażenia wód gruntowych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71648) [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649) Protestowała też sąsiednia gmina Chojnice. Jej wójt mówił o „śmierdzącym pomniku XXI wieku”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649) W Garbku petycję przeciw fermie podpisali prawie wszyscy dorośli. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67390) Jak skończył się spór, jeszcze nie ustaliliśmy.
 
 ### „Szkoda o tym mówić”
@@ -597,6 +601,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1966** — PGR połączony ze stacją w Zamartem. [67](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003790_1966_018)
 
 **VII 1982** — Otwarcie sklepu w Osadach. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3672)
+
+**IV 2000** — Gazeta o chlewniach, na które według spółki nie zgodziły się gminy. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59852)
 
 **XII 2001** — Protest przeciw fermie. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71649)
 
@@ -1159,6 +1165,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 116. [Deutsche Tageszeitung, 2 IV 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HYBIIJA4SWC5G5BOPKBUEIVSPJFPL4NI?issuepage=4) · DE  
    S. 4: ogłoszenie dworu w Żychcach z dopiskiem „teren zajęty”. — Odczyt ze skanu · XII 2026
+
+117. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 IV 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59852) · PL  
+   S. 3: zapowiedź zwolnień w spółce Poldanor, wypowiedzi członka zarządu i wójta Przechlewa o planowanych chlewniach w Dąbrowie i Żychcach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
