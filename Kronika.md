@@ -92,6 +92,16 @@ Nauczyciela wybierał dwór. [94](https://www.digitale-sammlungen.de/de/view/bsb
 
 Co najmniej od 1836 roku dobra miał Segler. [15](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=749) Albert Segler z Żychc siedział w 1858 roku w Chojnicach za długi. W nocy na 19 października uciekł z aresztu. Zarzucono mu bunt i zniszczenie mienia. [17](https://www.digitale-sammlungen.de/de/view/bsb10687612?page=117) Kim był dla właściciela, ogłoszenie nie podaje.
 
+### Handlarz szkłem
+
+Johann Rudolph Baudner z Żychc chodził od miejsca do miejsca i sprzedawał szkło. W marcu 1859 roku sąd w Trzebiatowie na Pomorzu wydał za nim list gończy. Baudner miał trafić do aresztu za kradzież, ale po cichu zniknął z miasta. [101](https://www.digitale-sammlungen.de/de/view/bsb10795767?page=815)
+
+List opisał go tak: 28 lat, 5 stóp i 2 cale wzrostu, czyli około 162 centymetrów. Blond włosy i broda, niebieskie oczy, zdrowa cera. Znaków szczególnych brak. Urodził się w miejscu, które zapisano „Oskringlick”. [101](https://www.digitale-sammlungen.de/de/view/bsb10795767?page=815) Gdzie to było, nie wiemy. Czy naprawdę coś ukradł i czy go znaleziono, nie wiemy.
+
+![„Der Glashändler Johann Rudolph Baudner aus Sichts”](assets/u_szklarz1859.webp)
+
+Po polsku: handlarz szkłem Johann Rudolph Baudner z Żychc. List gończy z 12 marca. [101](https://www.digitale-sammlungen.de/de/view/bsb10795767?page=815)
+
 ### 81 795 talarów
 
 Po śmierci Jakoba Seglera majątek wystawiono na sprzedaż. Sąd oszacował dobra „Zychce Nr. 2” na 81 795 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), 15 srebrnych groszy i 9 fenigów. Termin wyznaczono na 12 czerwca 1866 roku. [18](https://www.digitale-sammlungen.de/de/view/bsb10486491?page=190) Kupca najwyraźniej nie było, bo kilka miesięcy później ogłoszono drugi: 27 czerwca 1867 roku. [19](https://www.digitale-sammlungen.de/de/view/bsb10486498?page=638)
@@ -172,6 +182,14 @@ Muzeum w Gdańsku odsyła szkołom wypchane zwierzęta. W trzecim zdaniu są �
 
 W lutym 1893 roku gospodarz Hasse z Jonek chciał zaorać kawałek drogi z Niepszczołąga do Zielonej Chociny. Ten kawałek szedł przez jego pole. Ludzie mieli odtąd jeździć przez Jonki. Wójt z Żychc, Reichenau, dał sąsiadom cztery tygodnie na sprzeciw. [36](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=177) Reichenau dzierżawił wtedy majątek. On też mierzył deszcz. [34](https://www.digitale-sammlungen.de/de/view/bsb11521874?page=42)
 
+### Roślina, której nie chciały zwierzęta
+
+W lutym 1895 roku gazeta opisała zebranie rolników z powiatu człuchowskiego. Pan Scheringer z Człuchowa zachwalał groszek leśny. Mówił, że ta roślina rośnie na najgorszym piasku i wytrzymuje każdą suszę. Raz posadzona, daje paszę, czyli karmę dla zwierząt, przez 20 do 50 lat. Radził jednak brać tylko odmianę uprawną. Dziko rosnąca szkodziła zwierzętom. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_033_257263/page/n8)
+
+Pan von Petersdorff z Żychc powiedział, że zastał tę roślinę już posadzoną. Zauważył, że nigdy nie jadły jej ani dzikie zwierzęta, ani bydło. Myślał, że to przez ostry smak. Uważał, że pomoże zmieszanie jej ze słomą. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_033_257263/page/n8)
+
+W maju 1896 roku Petersdorff ogłosił w gazecie, że sprzedaje inną roślinę: wieloletni łubin, po marce za funt. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_110_257672/page/n13)
+
 ### Ziemniak „Cud świata”
 
 We wrześniu 1895 roku gazeta opisała zebranie rolników z powiatu. Pan von Petersdorff z Żychc zapytał, czy ktoś już sadził ziemniaki odmiany „Weltwunder”, czyli „Cud świata”. Chciał wiedzieć, czy mają dość skrobi. Pytał najpewniej z myślą o gorzelni. Rolnik z [Przechlewa](https://adamzorib.github.io/przechlewo/) odpowiedział, że skrobi jest mniej, ale plon tak duży, że się opłaca. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
@@ -182,9 +200,17 @@ Pan von Petersdorff z Żychc pyta o odmianę ziemniaka „Weltwunder”. [98](
 
 Rok później Petersdorff był na krótkiej liście tych, którzy chcieli sprawdzać nawozy na piaszczystej ziemi. W planie były łubin, żyto i ziemniaki. [99](https://www.digitale-sammlungen.de/de/view/bsb11795089?page=182) Czy próby się odbyły, nie wiemy. Czterdzieści lat później z Żychc wysyłano ziemniaki do Francji i Belgii. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792)
 
+### Kury, papugi i ramka
+
+13 listopada 1898 roku w Chojnicach otwarto wystawę drobiu, pierwszą, jaką urządziło tamtejsze towarzystwo hodowców. Były kury, wielkie gęsi, kaczki, gołębie, kanarki i papugi. Pani von Petersdorff z Żychc dostała nagrodę: elegancką ramkę na obraz. Takie same ramki dostały jeszcze trzy osoby. Dał je Schütt, właściciel fabryki z Czerska. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_268_259333/page/n1) Za co była nagroda, gazeta nie napisała.
+
 ### Kamienie w Konarzynach
 
 W czerwcu 1900 roku grupa młodych mężczyzn napadła w Konarzynach na [sklep żydowskiego kupca](https://adamzorib.github.io/konarzyny/#sklep). Było to trzy miesiące po niewyjaśnionym zabójstwie gimnazjalisty w Chojnicach. Winą niesłusznie obarczano Żydów. W październiku sąd skazał za niszczenie mienia między innymi robotnika z Żychc i robotnika z tutejszej cegielni. Pierwszy dostał trzy i pół miesiąca więzienia, drugi cztery. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) W styczniu 1901 roku ten drugi dostał jeszcze tydzień, bo dwa razy uderzył laską syna kupca. [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) Gazeta napisała, że także w Konarzynach wołano „hep, hep!” i rzucano kamieniami. Tak wołano wtedy na Żydów. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
+
+### Poczta i telegraf
+
+W kwietniu 1895 roku gazeta podała, że w Żychcach zaczął działać mały punkt poczty. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_093_257323/page/n4) We wrześniu 1900 roku podała, że uruchomiono tu także telegraf. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_217_260894/page/n1) Gdzie stał aparat, nie napisano.
 
 ### Sto dwadzieścia trzy sarny
 
@@ -334,6 +360,10 @@ W grudniu Niemcy zabronili zabijać drób i pisać pamiętniki. Baronowa robi�
 
 Barona szukało Gestapo. Ukrywał się w Warszawie jako Leski. Najmłodsza córka, Gabriela, musiała mówić do ojca „wujku”. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Do Żychc już nie wrócił. Po wojnie zajmował się tym, na czym się znał: był głównym hodowcą ziemniaka w majątku Podole Wielkie. Umarł w 1955 roku. [55](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-1-2021.pdf)
 
+W 2002 roku „Dziennik Bałtycki” opisał Jerzego Dąbrowę-Januszewskiego, dziennikarza i pisarza ze Słupska. Kaszubscy studenci przyznali mu Medal Stolema, nagrodę dla ludzi zasłużonych dla Kaszub. Urodził się w 1942 roku w Zemborzycach koło Lublina. Rodzina jego matki przebywała tam po ucieczce z Pomorza. Matka, Barbara z domu Lerchenfeld, pochodziła z Żychc. Dlatego, jak napisała gazeta, polubił te strony. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67582)
+
+Matka to najpewniej Basia, która w 1939 roku uciekała konno. Zgadzają się imię, nazwisko i wieś. Gazeta nie napisała jednak, że była córką barona.
+
 ### Leśniczy
 
 Teodor Chlebosz, ten od święta lasu, dowodził w Konarzynach oddziałem „Gryfa Pomorskiego”, tajnej polskiej organizacji. Budował bunkry. Aresztowano go w kwietniu 1944 roku. Z obozu Stutthof wrócił w marcu 1945. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-3-2021.pdf)
@@ -436,6 +466,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 X 1858** — Albert Segler ucieka z aresztu w Chojnicach. [17](https://www.digitale-sammlungen.de/de/view/bsb10687612?page=117)
 
+**12 III 1859** — List gończy za handlarzem szkła z Żychc. [101](https://www.digitale-sammlungen.de/de/view/bsb10795767?page=815)
+
 **12 VI 1866** — Pierwszy termin sprzedaży majątku. [18](https://www.digitale-sammlungen.de/de/view/bsb10486491?page=190)
 
 **1867** — Heros von Borcke kupuje Żychce. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
@@ -456,9 +488,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1894** — Muzeum pisze o wypchanych zwierzętach dla szkoły. [37](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301)
 
+**II 1895** — Gazeta: Petersdorff mówi rolnikom o roślinie, której nie jedzą zwierzęta. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_033_257263/page/n8)
+
 **IX 1895** — Petersdorff pyta o ziemniaka „Cud świata”. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
+**13 XI 1898** — Wystawa drobiu w Chojnicach. Nagroda dla pani von Petersdorff. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_268_259333/page/n1)
+
 **17 VI 1900** — Napad na sklep w Konarzynach. Wśród skazanych dwaj ludzie z Żychc. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
+
+**IX 1900** — Gazeta: w Żychcach uruchomiono telegraf. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_217_260894/page/n1)
 
 **23 XI 1900** — Sąd uniewinnia karczmarza, który wysłał do Berlina 123 sarny. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_277_260968/page/n2)
 
@@ -1019,6 +1057,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [„Der Gesellige”, Grudziądz, nr 277, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_277_260968/page/n2) · DE  
    Rozprawa przeciw Johannowi Gierschewskiemu przed sądem w Grudziądzu, 23 listopada 1900 — Odczyt ze skanu · XII 2026
+
+101. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego rejencji koszalińskiej, nr 11, 16 III 1859](https://www.digitale-sammlungen.de/de/view/bsb10795767?page=815) · DE  
+   S. 191, nr 562. List gończy sądu w Trzebiatowie (Treptow a. R.) z 12 marca za handlarzem szkła „aus Sichts bei Konarsczin, Kreis Schlochau” — Odczyt ze skanu · XII 2026
+
+102. [„Der Gesellige”, Grudziądz, nr 33, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_033_257263/page/n8) · DE  
+   Sprawozdanie „Landwirthschaftlicher Kreisverein Schlochau”, część druga: wykład o groszku leśnym i uwagi pana „von Petersdorf-Sichts” — Odczyt ze skanu · XII 2026
+
+103. [„Der Gesellige”, Grudziądz, nr 93, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_093_257323/page/n4) · DE  
+   „In den Ortschaften Sichts (bei Groß-Konarszyn), Hohenfelde und Komierowo sind Posthülfestellen in Wirksamkeit getreten” — Odczyt ze skanu · XII 2026
+
+104. [„Der Gesellige”, Grudziądz, nr 110, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_110_257672/page/n13) · DE  
+   Ogłoszenie „von Petersdorff-Sichts, bei Gr. Konarczyn”: wieloletni łubin po marce za funt — Odczyt ze skanu · XII 2026
+
+105. [„Der Gesellige”, Grudziądz, nr 268, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_268_259333/page/n1) · DE  
+   Wiadomość z Chojnic z 13 listopada: wystawa drobiu i lista nagród — Odczyt ze skanu · XII 2026
+
+106. [„Der Gesellige”, Grudziądz, nr 217, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_217_260894/page/n1) · DE  
+   „In der Ortschaft Sichts (bei Zechlau) ist eine Telegraphenanstalt in Betrieb genommen worden” — Odczyt ze skanu · XII 2026
+
+107. [„Dziennik Bałtycki”, wydanie lokalne, 26 IV 2002, dodatek „Norda”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67582) · PL  
+   Sylwetka Jerzego Dąbrowy-Januszewskiego, laureata Medalu Stolema. Matka: „Barbara z d. Lerchenfeld pochodziła z Żychc na Kaszubach”. O baronie artykuł nie wspomina — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
