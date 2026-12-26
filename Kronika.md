@@ -76,7 +76,7 @@ Mapa z pomiarów z lat 1796–1802. Między Neuhoff, czyli Nowym Dworem, a Si
 
 ### Nauczyciel na dwa lata
 
-Szkoła w Żychcach działała co najmniej od 1841 roku. 22 lipca urząd zatrudnił w niej Joachima Kopala, katolika. Dostał umowę na dwa lata. [91](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=738) Pięć lat później uczył tu ewangelik, Ferdinand Freymark. Najpierw miał umowę na trzy lata, a po półtora roku dostał posadę na stałe. [92](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=394) [93](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=171)
+Szkoła w Żychcach działała co najmniej od 1841 roku. 22 lipca urząd zatrudnił w niej Joachima Kopala, katolika. Dostał umowę na dwa lata. [91](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=738) Pięć lat później uczył tu ewangelik, Ferdinand Freymark. Najpierw miał umowę na trzy lata, a po półtora roku dostał posadę na stałe. [92](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=394) [93](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=171) Kopal najpewniej uczył dalej gdzie indziej. W 1887 roku nauczyciel Joachim Kopal pracował w [Barkowie](https://adamzorib.github.io/barkowo/). [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up)
 
 ![Umowa na dwa lata](assets/u_kopal1841.webp)
 
@@ -132,7 +132,7 @@ We wrześniu 1875 roku koło Chojnic ćwiczyła kawaleria. Na manewry przyjecha
 
 Zagadka wyjaśniła się tego samego dnia. Mieszkaniec tej samej wsi sprzedał duże raki gospodarzowi, u którego książę mieszkał w Chojnicach. Tak trafiły na stół księcia. Kiedy poznał całą historię, roześmiał się: „świeże raki, dobre raki!”. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
-7 września książę przyjechał do Żychc. Dom był niewielki i miał niskie sufity. W gabinecie wisiał portret księcia, a pod nim portret amerykańskiego generała Stuarta. Książę uznał, że powinno być odwrotnie. O kawie powiedział: „Taką kawę pije się tylko na Wschodzie i w Sichts”. Został do dziesiątej wieczorem. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+7 września książę przyjechał do Żychc. Dom był niewielki i miał niskie sufity. W gabinecie wisiał portret księcia, a pod nim portret amerykańskiego generała Stuarta. Książę uznał, że powinno być odwrotnie. Berlińska firma, u której Borcke zamówił dania, nie przywiozła ich na czas. Jego żona Magdalena poradziła sobie sama. Na stół trafiły zupa z raków, szynka, pstrągi, z których każdy ważył trzy kilogramy, kuropatwy, lody i winogrona od teścia. Dania z Berlina przyjechały dopiero na kolację. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf) O kawie powiedział: „Taką kawę pije się tylko na Wschodzie i w Sichts”. Został do dziesiątej wieczorem. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
 ### Głosowali nie tam, gdzie trzeba
 
@@ -152,7 +152,7 @@ We wrześniu tyfus już słabł, ale zbiory znowu przepadły. Części pól w o
 
 ### Dwie siostry
 
-Około 1880 roku Borcke wyjechał. W sejmiku prowincji zastąpił go pan von Münchow z [Gockowa](https://adamzorib.github.io/gockowo/). [27](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=222) Majątek kupił wtedy Constantin von Petersdorff. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Żona Borckego, Magdalena, zmarła w 1883 roku. Dwa lata później wdowiec ożenił się z jej młodszą siostrą, Tony. [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) [28](https://www.digitale-sammlungen.de/de/view/bsb11499992?page=282) Ich brat Konrad Honig miał sąsiednie [Sąpolno](https://adamzorib.github.io/sapolno/). [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) Borcke umarł w Berlinie w 1895 roku, od skutków rany sprzed trzydziestu dwóch lat. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+Około 1880 roku Borcke wyjechał. W sejmiku prowincji zastąpił go pan von Münchow z [Gockowa](https://adamzorib.github.io/gockowo/). [27](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=222) Majątek kupił wtedy Constantin von Petersdorff. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Według „Osoryi” po dziesięciu latach oddał Żychce synowi Adolfowi. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Niemieckie źródła mówią co innego. W 1902 roku sąd zapisał Adolfa jako dzierżawcę majątku. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) W księdze dóbr z 1903 roku właścicielem jest wciąż ojciec. [38](https://archive.org/details/WestPrussia-AddressBooks) Żona Borckego, Magdalena, zmarła w 1883 roku. Dwa lata później wdowiec ożenił się z jej młodszą siostrą, Tony. [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) [28](https://www.digitale-sammlungen.de/de/view/bsb11499992?page=282) Ich brat Konrad Honig miał sąsiednie [Sąpolno](https://adamzorib.github.io/sapolno/). [58](https://www.konarzyny.pl/wp-content/uploads/2021/07/osorya-1-12-2024.pdf) Borcke umarł w Berlinie w 1895 roku, od skutków rany sprzed trzydziestu dwóch lat. [21](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 ## 1880–1918 · Palacz, nauczyciel i czaszka tura
 
@@ -292,7 +292,7 @@ Nekrolog brzmi inaczej. Rodzina napisała, że major zasnął spokojnie po krót
 
 ### Za jeziorem Niemcy
 
-W marcu 1920 roku międzynarodowa komisja przyznała Żychce Polsce, po protestach okolicznych Kaszubów. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Granica poszła tuż za zachodnim brzegiem jeziora. Majątek Neuhof, po polsku Nowy Dwór, został w Niemczech, tak jak pobliska [Nowa Wieś](https://adamzorib.github.io/nowa-wies/). [84](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
+W połowie lutego 1920 roku zaczęto wytyczać granicę w okolicy. Prace przerwano, bo Kaszubi protestowali. Według późnego opisu z „Osoryi” w marcu przyjechała międzynarodowa komisja i przyznała Żychce Polsce. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Dokumentu tej komisji nie znamy. Granica poszła tuż za zachodnim brzegiem jeziora. Majątek Neuhof, po polsku Nowy Dwór, został w Niemczech, tak jak pobliska [Nowa Wieś](https://adamzorib.github.io/nowa-wies/). [84](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
 
 2 kwietnia 1920 roku berlińska gazeta wydrukowała ogłoszenie dworu. Szukał głównego zarządcy, który sam poprowadzi około czterech tysięcy mórg. W nawiasie dodano: „teren zajęty”. Tak widział to niemiecki dwór. Najpewniej chodziło o ziemię, którą przejęła Polska. Kandydat miał znać „stosunki na wschodzie”. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HYBIIJA4SWC5G5BOPKBUEIVSPJFPL4NI?issuepage=4) Listy miały czekać na poczcie, najpewniej w Sąpolnie, które zostało w Niemczech. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HYBIIJA4SWC5G5BOPKBUEIVSPJFPL4NI?issuepage=4) Czy zarządca się znalazł, nie wiemy.
 
@@ -574,7 +574,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 XII 1918** — Umiera major Adolf von Petersdorff. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
 
-**III 1920** — Komisja przyznaje Żychce Polsce. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+**III 1920** — Według późnego opisu komisja przyznaje Żychce Polsce. [62](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
 **2 IV 1920** — Dwór szuka zarządcy przez gazetę w Berlinie. W nawiasie: „teren zajęty”. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HYBIIJA4SWC5G5BOPKBUEIVSPJFPL4NI?issuepage=4)
 
@@ -1185,6 +1185,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 118. [„Die Presse”, Toruń, nr 143, 21 VI 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_143_164330/page/n4) · DE  
    Wiadomość z powiatu człuchowskiego z 17 czerwca: rój pszczół i źrebię Douglasa — Odczyt ze skanu · XII 2026
+
+119. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n89/mode/1up) · DE  
+   S. 82, nr 3: Barkowo, 199 uczniów, nauczyciele Joachim Kopal i Wilhelm Raguse. — Odczyt ze skanu · XII 2026
+
+120. [Deutscher Reichsanzeiger, 2 IX 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) · DE  
+   S. 19, wpis sądu w Człuchowie z 18 sierpnia: „Konitzer Fettviehverwerthungsgenossenschaft”. W radzie m.in. właściciel majątku Arthur Kluge z Pagelkau i dzierżawca majątku Adolf von Petersdorff z Sichts. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
