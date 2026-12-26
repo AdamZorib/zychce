@@ -6,6 +6,8 @@ Kronika wsi, gmina Konarzyny, powiat chojnicki. Wydanie pierwsze z 25 grudnia 20
 
 Otwórz `index.html`. Kronika zawiera reprodukcje dokumentów, mapę z punktami, spacer po wsi, indeks osób i niemieckie streszczenie. Wybierz przypis, żeby przejść do opisu źródła. Krótszą wersję, opowiedzianą po kolei, otwiera plik `opowiesc.html`.
 
+Opowieść można też odsłuchać na stronie. Nagrania z katalogu `audio` czyta głos syntetyczny Google Chirp 3 HD (Algieba).
+
 Obie strony, ilustracje i kroje pisma działają lokalnie. Odsyłacze do bibliotek, archiwów i sąsiednich kronik wymagają internetu.
 
 Strona jest częścią serii [Ziemia Czarne](https://adamzorib.github.io/czarne/).
