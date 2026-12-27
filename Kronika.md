@@ -14,6 +14,14 @@ Najstarsza wzmianka, jaką znaleźliśmy, mówi o drodze. W 1326 roku opisywa
 
 Pierwszy znany nam człowiek z Żychc nazywał się Chocin. 1 stycznia 1366 roku założył wieś, ale inną: Ostrowite. Dwóm sołtysom, Jakubowi i Wawrzyńcowi, dał sześć [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) wolnej ziemi. Za to mieli w dwanaście lat osadzić ludzi na czterdziestu łanach. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-85)
+
+### Listy z Żychc
+
+W piętnastym wieku bywał tu najpewniej komtur, czyli krzyżacki zarządca zamku w Człuchowie. Co najmniej trzy listy do wielkiego mistrza wysłał z miejsca zapisanego jako „Sichcze” albo „Sichcz”. To najpewniej Żychce, po niemiecku Sichts. Powstały w styczniu 1428, w marcu 1432 i w marcu 1453 roku. [126](https://www.deutsche-digitale-bibliothek.de/item/SJEUNPPSBACZNIASCWZ75QIIREWTD5WM) [127](https://www.deutsche-digitale-bibliothek.de/item/WAW2SLCJGWA67ZFIPHFCDKN7EFVD34ZM) [128](https://www.deutsche-digitale-bibliothek.de/item/J6APD63LLWEKQ3FCDL2VDS27HVKOKE5Q) W ostatnim donosił o pogłosce, że cesarz zatwierdził związek miast i szlachty przeciw zakonowi. Po co tu przyjeżdżał, [opisy listów w katalogu archiwum](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-11881) nie mówią.
+
+W maju 1435 roku rabusie napadali na okręg człuchowski. W liście o nich wymieniono Steffana Damprowa, szlachcica, który mieszkał koło Żychc. [129](https://www.deutsche-digitale-bibliothek.de/item/LJY5YVM3XTBBXTTJFQATFBWQZXGEGTBC) Czy był jednym z nich, czy ich ofiarą, z opisu nie wynika.
+
 ### Dziesięciu właścicieli
 
 W 1570 roku podatek zapłacili Marcin, Wawrzyniec, Jan, Tomasz, Maciej, Jędrzej, Paweł i Wojciech. Wszyscy nazywali się od wsi. Do tego Marcin Boriskowski i Jan Kenszowski. Razem mieli czterdzieści sześć łanów, jedną karczmę, trzech zagrodników i dwóch rzemieślników. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573) Kto był czyim bratem, rejestr nie podaje.
@@ -529,6 +537,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1326** — Droga do „wsi zwanej Zychcza” w opisie granicy. [1](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 **1 I 1366** — Chocin z Żychc zakłada wieś Ostrowite. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**20 I 1428** — Komtur z Człuchowa pisze list z „Sichcze”, najpewniej z Żychc. [126](https://www.deutsche-digitale-bibliothek.de/item/SJEUNPPSBACZNIASCWZ75QIIREWTD5WM)
+
+**22 III 1453** — Ostatni znany nam list komtura z „Sichcze”. [128](https://www.deutsche-digitale-bibliothek.de/item/J6APD63LLWEKQ3FCDL2VDS27HVKOKE5Q)
 
 **1570** — Dziesięciu właścicieli płaci podatek. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573)
 
@@ -1237,6 +1249,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 125. [„Thorner Presse”, Toruń, nr 12, styczeń 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_012_154129/page/n2) · DE  
    Wiadomość z powiatu człuchowskiego z 11 stycznia: „Ein Allerhöchstes Gnadengeschenk”. — Odczyt ze skanu · XII 2026
 
+126. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 4893](https://www.deutsche-digitale-bibliothek.de/item/SJEUNPPSBACZNIASCWZ75QIIREWTD5WM) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, „Sichcze”, 20 I 1428, o opłacie dla arcybiskupa gnieźnieńskiego. — Opis w katalogu archiwum · XII 2026
+
+127. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 6015](https://www.deutsche-digitale-bibliothek.de/item/WAW2SLCJGWA67ZFIPHFCDKN7EFVD34ZM) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, „Sichcze”, 19 III 1432: spory z Pomorzem i gotowość okręgu do wojny. — Opis w katalogu archiwum · XII 2026
+
+128. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 11881](https://www.deutsche-digitale-bibliothek.de/item/J6APD63LLWEKQ3FCDL2VDS27HVKOKE5Q) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, „Sichcz”, 22 III 1453: pogłoska, że cesarz zatwierdził Związek. — Opis w katalogu archiwum · XII 2026
+
+129. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 6993](https://www.deutsche-digitale-bibliothek.de/item/LJY5YVM3XTBBXTTJFQATFBWQZXGEGTBC) · DE  
+   List komtura z Tucholi do wielkiego mistrza, 22 V 1435: rabusie w okręgu człuchowskim. Wśród nazwisk Steffan Damprow, szlachcic, który mieszka koło „Sichcze”. — Opis w katalogu archiwum · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Część gazet czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Lata 1939–1945 znamy głównie z biuletynu „Osorya” Stowarzyszenia Historycznego z Konarzyn, także z drukowanego tam pamiętnika Marii Lerchenfeld. Rękopisu nie widzieliśmy.
+**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Część gazet czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Lata 1939–1945 znamy głównie z biuletynu „Osorya” Stowarzyszenia Historycznego z Konarzyn, także z drukowanego tam pamiętnika Marii Lerchenfeld. Rękopisu nie widzieliśmy.**Jak zacytować** · A. Birosz, Kronika Żychc, w: Ziemia Czarne, https://adamzorib.github.io/zychce/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
