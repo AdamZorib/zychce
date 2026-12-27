@@ -516,7 +516,7 @@ W 2024 roku ściany dwóch przystanków wyklejono zdjęciami. Jest na nich daw
 
 ### Czego nie wiemy
 
-Nie wiemy, kiedy zbudowano dwór ani co z niego dziś zostało. Gazeta z 1937 roku pisała, że dwór ma ponad trzysta lat, ale nie podała dowodu. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792) Nie wiemy, gdzie stała szkoła i kiedy ją zamknięto. Jej kronika się zachowała, ale jeszcze jej nie czytaliśmy. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Nie znamy nazwisk wszystkich osadników z 1936 roku. W 1893 roku Heros von Borcke wydał książkę, w której opisał wizytę księcia. Znamy ją tylko z artykułu. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+Nie wiemy, kiedy zbudowano dwór. Kilka lat przed 2016 rokiem najmłodsza córka barona zastała tu ruinę. [56](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-5-2022.pdf) Co z niej dziś zostało, nie wiemy. Gazeta z 1937 roku pisała, że dwór ma ponad trzysta lat, ale nie podała dowodu. [53](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085475_255792) Nie wiemy, gdzie stała szkoła i kiedy ją zamknięto. Jej kronika się zachowała, ale jeszcze jej nie czytaliśmy. [60](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) Nie znamy nazwisk wszystkich osadników z 1936 roku. W 1893 roku Heros von Borcke wydał książkę, w której opisał wizytę księcia. Znamy ją tylko z artykułu. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
 ## Kalendarium
 
