@@ -184,6 +184,10 @@ Od 1888 roku Gohr zastępował też urzędnika stanu cywilnego. [31](https://ww
 
 Nad rzeką Chociną znalazł czaszkę tura. To wielki dziki wół, który dawno wyginął. Czaszka trafiła do muzeum w Gdańsku. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533) Gdzie ją dokładnie znalazł i kiedy, gazeta nie podała. Gohr ustalił też, że w powiecie człuchowskim żyje żółw błotny. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533)
 
+### Pieniądze od cesarza
+
+W styczniu 1889 roku gazeta z Torunia podała, że pobliskie Nierostowo dostało od cesarza 9000 marek. Wieś miała za nie zbudować nową szkołę. [125](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_012_154129/page/n2) Kiedy ją postawiono, gazeta jeszcze nie wiedziała.
+
 ### Gospodarz zaorze drogę
 
 W lutym 1893 roku gospodarz Hasse z Jonek chciał zaorać kawałek drogi z Niepszczołąga do Zielonej Chociny. Ten kawałek szedł przez jego pole. Ludzie mieli odtąd jeździć przez Jonki. Wójt z Żychc, Reichenau, dał sąsiadom cztery tygodnie na sprzeciw. [36](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=177) Reichenau dzierżawił wtedy majątek. On też mierzył deszcz. [34](https://www.digitale-sammlungen.de/de/view/bsb11521874?page=42)
@@ -573,6 +577,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 XI 1886** — Palacz Kujawski przysięga fałszywie. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689363/page/n1/mode/1up)
 
 **1887** — Szkoła ewangelicka ma 58 uczniów, uczy Ernst Gohr. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435)
+
+**I 1889** — Nierostowo dostaje od cesarza 9000 marek na szkołę. [125](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_012_154129/page/n2)
 
 **1894** — Muzeum pisze o wypchanych zwierzętach dla szkoły. [37](https://www.digitale-sammlungen.de/de/view/bsb11480796?page=301)
 
@@ -1227,6 +1233,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 124. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 24 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82419) · PL  
    S. 14: „Z Polaków był najszybszy”, mistrzostwa Europy w biegach górskich. — Odczyt ze skanu · XII 2026
+
+125. [„Thorner Presse”, Toruń, nr 12, styczeń 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_012_154129/page/n2) · DE  
+   Wiadomość z powiatu człuchowskiego z 11 stycznia: „Ein Allerhöchstes Gnadengeschenk”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
