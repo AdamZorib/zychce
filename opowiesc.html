@@ -40,7 +40,7 @@ h1{font-size:clamp(4rem,11vw,8.4rem);line-height:.98;letter-spacing:-.06em;margi
 .toc h2{font-size:1.9rem;text-align:center;margin-bottom:1.3rem}
 .toc ol{list-style:none;padding:0;max-width:760px;margin:auto;columns:2;column-gap:48px}
 .toc li{break-inside:avoid}.toc a{display:grid;grid-template-columns:3.4rem 1fr;gap:0 .3rem;padding:.5rem 0;border-bottom:1px solid #e4dac4}
-.toc .n{font:700 1.05rem/1.5 var(--serif);color:var(--gold)}.toc .t{font:1.02rem/1.4 var(--text);color:var(--dark)}.toc .w{grid-column:2;font-size:.8rem;color:#7a705c;letter-spacing:.03em}
+.toc .n{font:700 1.05rem/1.5 var(--serif);color:var(--gold)}.toc .t{font:1.02rem/1.4 var(--text);color:var(--dark)}.toc .w{grid-column:2;font-size:.8rem;color:#6a604d;letter-spacing:.03em}
 .toc a:hover .t{color:var(--gold)}
 main{padding-bottom:40px}
 .ch{width:min(90%,700px);margin:auto;padding:clamp(60px,8vw,96px) 0 0}
@@ -55,7 +55,7 @@ main{padding-bottom:40px}
 .ch:not(.epilog)>.chh+p:first-letter{font:700 4.5rem/.8 var(--serif);float:left;padding:.5rem .6rem 0 0;color:var(--dark)}
 .ch em{font-style:italic}
 sup.r{font:700 .66rem/0 DM,Arial,sans-serif;margin-left:2px;letter-spacing:.02em;white-space:nowrap}
-sup.r a{color:#a67138;padding:0 1px}sup.r a:hover{color:var(--dark);text-decoration:underline}
+sup.r a{color:#88551f;padding:0 1px}sup.r a:hover{color:var(--dark);text-decoration:underline}
 p.pull{font:italic 700 clamp(1.5rem,3.2vw,1.95rem)/1.35 var(--serif);color:var(--dark);text-align:center;border-block:1px solid var(--line);padding:1.5rem .5rem;margin:2.4rem 0;letter-spacing:-.02em;hyphens:none}
 blockquote{text-align:center;color:#674821;font:700 clamp(1.7rem,6vw,2.6rem) var(--serif);letter-spacing:.14em;border-block:1px solid var(--line);background:#f4efe2;padding:26px 8px;margin:34px 0}
 blockquote.cytat{font:italic 1.5rem/1.5 var(--text);letter-spacing:0;padding:28px 24px}
@@ -83,7 +83,7 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0;color:var
 .scan .detail img{display:block;min-width:100%;object-fit:fill}
 @media(max-width:600px){h1{font-size:17vw}.brand{font-size:clamp(1.09rem,5.2vw,1.44rem)}.top .wrap{gap:.44rem}.top .full{padding:.49rem .52rem}.top nav{gap:.62rem}.top nav a{white-space:nowrap}}@media(max-width:380px){.brand svg{display:none}.top nav{font-size:.77rem}} @media(max-width:600px){header h1{font-size:17vw}} figure img{height:auto}figure .detail{position:relative;overflow:hidden}figure .detail+.detail{margin-top:4px}</style><!--lektor--><style>
 .sluchaj{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.6rem;border:0;cursor:pointer;color:#fff;background:var(--dark,#193e33);border-radius:999px;padding:.8rem 1.5rem .8rem 1.1rem;font:700 1rem/1 DM,Arial,sans-serif}.sluchaj:hover{background:#2c5745}.sluchaj svg,.chplay svg{width:1.1em;height:1.1em;fill:currentColor;flex:none}
-.sluchaj{flex-wrap:wrap;justify-content:center;max-width:100%;text-align:left}.sluchaj span,.sluchaj small{white-space:nowrap}.sluchaj small{font:400 .86rem/1.2 DM,Arial,sans-serif;color:inherit;opacity:.85;text-transform:none;letter-spacing:0;margin:0}
+.sluchaj{flex-wrap:wrap;justify-content:center;max-width:100%;text-align:left}.sluchaj span{white-space:nowrap}.sluchaj small{font:400 .86rem/1.2 DM,Arial,sans-serif;color:inherit;opacity:.85;text-transform:none;letter-spacing:0;margin:0}
 .chplay{display:inline-flex;align-items:center;gap:.45rem;margin-top:1.1rem;cursor:pointer;background:none;border:1px solid #b9a682;border-radius:999px;color:var(--dark,#193e33);padding:.42rem .95rem .42rem .75rem;font:700 .86rem/1 DM,Arial,sans-serif}.chplay:hover,.chplay.on{background:var(--dark,#193e33);border-color:var(--dark,#193e33);color:#fff}
 #lektor{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--dark,#193e33);color:#f4efe2;box-shadow:0 -4px 18px #0003;padding:.6rem 0 calc(.6rem + env(safe-area-inset-bottom));font:.9rem/1.3 DM,Arial,sans-serif}
 #lektor[hidden]{display:none}
@@ -200,6 +200,17 @@ body.lektor-on{padding-bottom:84px}
 (function(){var b=document.getElementById('bar');function u(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+'%'}addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u()})();
 </script>
 <script data-goatcounter="https://ziemiaczarne.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!--lektura--><style>.wznow{margin:1.4rem auto 0;font-size:.95rem;line-height:1.5;color:#585649}.wznow a{color:var(--dark,#193e33);font-weight:700;text-decoration:underline;text-underline-offset:4px}.wznow button{border:0;background:none;padding:.35rem .5rem;margin-left:.3rem;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:4px}.beznagrania{margin-top:1rem;font-size:.92rem;color:#585649}@media print{.wznow,.beznagrania{display:none}}</style><script>(function(){var S="zychce",N="Żychce",K='ziemia-czarne.lektura.1',hero=document.querySelector('.hero .meta,.hero .duration'),R=[].slice.call(document.querySelectorAll('main section[id]')).filter(function(s){return s.querySelector('h2')&&!s.parentNode.closest('section')});
+if(!hero||!R.length)return;var W=hero.parentNode;
+if(!document.getElementById('lektor')){var g=document.createElement('p');g.className='beznagrania';g.textContent='Ta opowieść nie ma jeszcze nagrania.';W.appendChild(g)}
+function czytaj(){try{return JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){return{}}}
+function zapisz(f){try{var o=czytaj();f(o);localStorage.setItem(K,JSON.stringify(o))}catch(e){}}
+function tytul(s){var n=s.querySelector('.no'),x=n&&!/orn/.test(n.className)?n.textContent.trim()+'. ':'';return x+s.querySelector('h2').textContent.trim()}
+var z=czytaj()[S],stary=z&&R.filter(function(s){return s.id===z.id})[0];
+if(stary){var p=document.createElement('p'),a=document.createElement('a'),b=document.createElement('button');p.className='wznow';a.href='#'+stary.id;a.textContent='Wróć do rozdziału: '+tytul(stary);b.type='button';b.textContent='Zapomnij';b.setAttribute('aria-label','Zapomnij, gdzie skończono czytać');
+b.onclick=function(){zapisz(function(o){delete o[S]});p.remove();var m=document.querySelector('main');m.tabIndex=-1;m.focus({preventScroll:true})};p.appendChild(a);p.appendChild(b);W.appendChild(p)}
+var czeka=false,ost='';function gdzie(){czeka=false;var h=innerHeight*.45,s=R.filter(function(x){var r=x.getBoundingClientRect();return r.top<h&&r.bottom>h})[0];if(s&&s.id!==ost){ost=s.id;zapisz(function(o){o[S]={id:s.id,t:tytul(s),n:N,d:Date.now()}})}}
+addEventListener('scroll',function(){if(!czeka){czeka=true;requestAnimationFrame(gdzie)}},{passive:true})})();</script><!--/lektura-->
 <!--lektor--><div id="lektor" hidden role="region" aria-label="Lektor – odtwarzacz opowieści"><div class="wrap">
 <button id="lk-prev" type="button" aria-label="Poprzedni rozdział"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
 <button id="lk-play" type="button" aria-label="Odtwórz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>
@@ -215,20 +226,26 @@ var PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/><
 var lista=[];PLIKI.forEach(function(p){var s=document.getElementById(p[0]);if(!s)return;var t=s.querySelector('h2'),h=s.querySelector('.chh'),n=s.querySelector('.no');if(!h){h=document.createElement('div');t.parentNode.insertBefore(h,t.nextSibling)}
 var nr=n&&!/orn/.test(n.className)?n.textContent.trim()+'. ':'';lista.push({id:p[0],src:'audio/'+p[1]+'.m4a?v='+p[2],tyt:nr+t.textContent.trim(),sec:s,h:h})});
 if(!lista.length||!document.createElement('audio').canPlayType)return;
-var $=function(i){return document.getElementById(i)},box=$('lektor'),a=$('lk-audio'),bp=$('lk-play'),seek=$('lk-seek'),cur=-1,drag=false,SP=[1,1.25,1.5,0.85],sp=0;
+var $=function(i){return document.getElementById(i)},box=$('lektor'),a=$('lk-audio'),bp=$('lk-play'),seek=$('lk-seek'),cur=-1,drag=false,poz=0,skok=0,SP=[1,1.25,1.5,0.85],sp=0;
 function fmt(x){if(!isFinite(x))return'0:00';x=Math.floor(x);return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}
-function zapisz(){try{localStorage.setItem('lektor-zychce',JSON.stringify({id:lista[cur].id,t:a.currentTime,sp:sp}))}catch(e){}}
+function zapisz(){try{localStorage.setItem('lektor-zychce',JSON.stringify({id:lista[cur].id,t:a.readyState&&!a.error?a.currentTime:poz,sp:sp}))}catch(e){}}
 function stan(){var gra=!a.paused;bp.innerHTML=gra?PAUSE:PLAY;bp.setAttribute('aria-label',gra?'Wstrzymaj':'Odtwórz');
 lista.forEach(function(r,i){var on=i===cur&&gra;r.btn.classList.toggle('on',on);r.btn.innerHTML=(on?PAUSE:PLAY)+'<span>'+(on?'Wstrzymaj':'Posłuchaj rozdziału')+'</span>'})}
-function wczytaj(i,t,przewin){cur=i;var r=lista[i];a.src=r.src;a.playbackRate=SP[sp];if(t)a.addEventListener('loadedmetadata',function f(){a.removeEventListener('loadedmetadata',f);a.currentTime=t});
+function wczytaj(i,t,przewin){cur=i;var r=lista[i];a.src=r.src;a.playbackRate=SP[sp];skok=poz=t||0;
 $('lk-tyt').textContent=r.tyt;$('lk-prev').disabled=i===0;$('lk-next').disabled=i===lista.length-1;seek.value=0;$('lk-cur').textContent='0:00';$('lk-dur').textContent='0:00';
 box.hidden=false;document.body.classList.add('lektor-on');
 if('mediaSession' in navigator){try{navigator.mediaSession.metadata=new MediaMetadata({title:r.tyt,artist:'Żychce. Opowieść',album:'Ziemia Czarne'})}catch(e){}}
 if(przewin)r.sec.scrollIntoView()}
-function graj(i,t,przewin){if(i!==cur)wczytaj(i,t,przewin);var p=a.play();if(p&&p.catch)p.catch(function(){});}
+function blad(){if(cur<0)return;a.pause();$('lk-tyt').textContent='Nie można odtworzyć nagrania. Spróbuj ponownie.';stan()}
+function graj(i,t,przewin){if(i!==cur)wczytaj(i,t,przewin);else if(a.error)wczytaj(i,poz,przewin);
+box.hidden=false;document.body.classList.add('lektor-on');
+var p=a.play();if(p&&p.catch)p.catch(function(e){if(e.name!=='AbortError'&&i===cur)blad()})}
+a.addEventListener('error',blad);a.addEventListener('playing',function(){if(cur>=0)$('lk-tyt').textContent=lista[cur].tyt});
 function przelacz(i){if(i===cur){a.paused?graj(i):a.pause()}else graj(i,0,false)}
 lista.forEach(function(r,i){var b=document.createElement('button');b.type='button';b.className='chplay';r.btn=b;b.addEventListener('click',function(){przelacz(i)});r.h.appendChild(b)});
-var hero=document.querySelector('.hero .meta,.hero .duration');if(hero){var hb=document.createElement('button');hb.type='button';hb.className='sluchaj';hb.innerHTML=PLAY+'<span>Posłuchaj opowieści</span><small>czyta głos AI · 15 min</small>';
+var spis=[].filter.call(document.querySelectorAll('#spis a[href^="#"]'),function(x){return document.getElementById(decodeURIComponent(x.hash.slice(1)))}),brak=spis.filter(function(x){return !lista.some(function(r){return '#'+r.id===x.hash})}),zakres=brak.length?lista.length+' z '+spis.length+' rozdziałów':'wszystkie rozdziały';
+brak.forEach(function(x){var w=x.querySelector('.w')||x.appendChild(document.createElement('span'));w.appendChild(document.createTextNode(' · bez nagrania'))});
+var hero=document.querySelector('.hero .meta,.hero .duration');if(hero){var hb=document.createElement('button');hb.type='button';hb.className='sluchaj';hb.innerHTML=PLAY+'<span>Posłuchaj opowieści</span><small>czyta głos AI · '+zakres+' · 15 min</small>';
 hb.addEventListener('click',function(){var z=null;try{z=JSON.parse(localStorage.getItem('lektor-zychce'))}catch(e){}var i=0,t=0;if(z){lista.forEach(function(r,k){if(r.id===z.id){i=k;t=z.t||0}})}
 if(cur<0)graj(i,t,true);else if(a.paused)graj(cur)});var d=document.createElement('div');d.appendChild(hb);hero.parentNode.insertBefore(d,hero.nextSibling)}
 try{var z0=JSON.parse(localStorage.getItem('lektor-zychce'));if(z0&&z0.sp>=0&&z0.sp<SP.length)sp=z0.sp}catch(e){}
@@ -240,8 +257,8 @@ $('lk-speed').addEventListener('click',function(){sp=(sp+1)%SP.length;a.playback
 $('lk-close').addEventListener('click',function(){a.pause();zapisz();box.hidden=true;document.body.classList.remove('lektor-on')});
 seek.addEventListener('input',function(){drag=true;if(a.duration)$('lk-cur').textContent=fmt(seek.value/1000*a.duration)});
 seek.addEventListener('change',function(){if(a.duration)a.currentTime=seek.value/1000*a.duration;drag=false});
-var ost=0;a.addEventListener('timeupdate',function(){if(!drag&&a.duration){seek.value=a.currentTime/a.duration*1000;$('lk-cur').textContent=fmt(a.currentTime)}if(Math.abs(a.currentTime-ost)>5){ost=a.currentTime;zapisz()}});
-a.addEventListener('loadedmetadata',function(){$('lk-dur').textContent=fmt(a.duration);a.playbackRate=SP[sp]});
+var ost=0;a.addEventListener('timeupdate',function(){if(!skok&&!a.error)poz=a.currentTime;if(!drag&&a.duration){seek.value=a.currentTime/a.duration*1000;$('lk-cur').textContent=fmt(a.currentTime)}if(Math.abs(a.currentTime-ost)>5){ost=a.currentTime;zapisz()}});
+a.addEventListener('loadedmetadata',function(){if(skok){a.currentTime=skok;skok=0}$('lk-dur').textContent=fmt(a.duration);a.playbackRate=SP[sp]});
 a.addEventListener('play',stan);a.addEventListener('pause',function(){stan();if(cur>=0)zapisz()});
 a.addEventListener('ended',function(){if(cur<lista.length-1)graj(cur+1,0,true);else{a.currentTime=0;zapisz()}});
 if('mediaSession' in navigator){try{navigator.mediaSession.setActionHandler('previoustrack',function(){if(cur>0)graj(cur-1,0,true)});navigator.mediaSession.setActionHandler('nexttrack',function(){if(cur<lista.length-1)graj(cur+1,0,true)})}catch(e){}}

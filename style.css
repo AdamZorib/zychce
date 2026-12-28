@@ -128,6 +128,7 @@ dialog{background:var(--paper);width:min(620px,93vw);max-height:88dvh;max-width:
 @media(max-width:850px){.mtext{position:static;padding-top:0}.map .pin span{font-size:clamp(.68rem,2.95vw,.88rem)}}
 @media(max-width:735px){.vista img{object-position:72% 51%}.hero .intro h1{font-size:clamp(3.55rem,17.4vw,6.6rem)}}
 @media print{.mtext{position:static}.map{max-width:350px}.map .pin span{font-size:8pt}.neigh{display:none}}
+/* waskie ekrany (28 XII 2026): zadna tresc nie rozpycha strony */main{overflow-wrap:break-word}@media(max-width:735px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery .thumb{min-width:0;overflow-wrap:anywhere;hyphens:auto}.gallery .thumb img{max-width:100%}.cal>div>*{min-width:0}.cal>div>span{overflow-wrap:anywhere}}@media(max-width:420px){header .brand{min-width:0;white-space:normal;line-height:1.05}header .tools{flex-shrink:0}}
 
 .cal sup a{font-size:.77rem}
 /* podpisy na mapie okolicy, rozmieszczone automatycznie */
