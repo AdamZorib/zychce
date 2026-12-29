@@ -202,7 +202,9 @@ body.lektor-on{padding-bottom:84px}
 <script data-goatcounter="https://ziemiaczarne.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <!--lektura--><style>.wznow{margin:1.4rem auto 0;font-size:.95rem;line-height:1.5;color:#585649}.wznow a{color:var(--dark,#193e33);font-weight:700;text-decoration:underline;text-underline-offset:4px}.wznow button{border:0;background:none;padding:.35rem .5rem;margin-left:.3rem;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:4px}.beznagrania{margin-top:1rem;font-size:.92rem;color:#585649}@media print{.wznow,.beznagrania{display:none}}</style><script>(function(){var S="zychce",N="Żychce",K='ziemia-czarne.lektura.1',hero=document.querySelector('.hero .meta,.hero .duration'),R=[].slice.call(document.querySelectorAll('main section[id]')).filter(function(s){return s.querySelector('h2')&&!s.parentNode.closest('section')});
 if(!hero||!R.length)return;var W=hero.parentNode;
-if(!document.getElementById('lektor')){var g=document.createElement('p');g.className='beznagrania';g.textContent='Ta opowieść nie ma jeszcze nagrania.';W.appendChild(g)}
+function brak(){if(document.getElementById('lektor'))return;var g=document.createElement('p');g.className='beznagrania';g.textContent='Ta opowieść nie ma jeszcze nagrania.';W.insertBefore(g,W.querySelector('.wznow'))}
+// Odtwarzacz stoi w kodzie strony niżej, więc trzeba poczekać na całą stronę.
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',brak);else brak();
 function czytaj(){try{return JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){return{}}}
 function zapisz(f){try{var o=czytaj();f(o);localStorage.setItem(K,JSON.stringify(o))}catch(e){}}
 function tytul(s){var n=s.querySelector('.no'),x=n&&!/orn/.test(n.className)?n.textContent.trim()+'. ':'';return x+s.querySelector('h2').textContent.trim()}
